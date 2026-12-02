@@ -2333,3 +2333,23 @@ body.home-bauhaus .pl-track .plan .bh-more-btn{margin:4px 0 14px}
   body.home-bauhaus .bh-car-serv .serv-track{display:flex!important;flex-direction:row!important;flex:1 1 auto!important;width:auto!important;min-width:0!important;overflow-x:auto!important;overflow-y:hidden!important;gap:0!important;padding:8px 0 16px!important;scroll-snap-type:x mandatory!important;scrollbar-width:none!important;touch-action:auto!important;overscroll-behavior-x:contain!important}
   body.home-bauhaus .bh-car-serv .serv-track > *{flex:0 0 100%!important;width:100%!important;max-width:100%!important;margin:0!important;scroll-snap-align:start!important;touch-action:auto!important}
 }
+/* Tablas de comparación en celular: columna de etiquetas más angosta y las dos de datos parejas */
+@media (max-width:767px){
+  body.home-bauhaus .tablewrap table{table-layout:fixed;width:100%}
+  body.home-bauhaus .tablewrap thead th:first-child{width:30%}
+  body.home-bauhaus .tablewrap thead th:not(:first-child){width:35%}
+  body.home-bauhaus .tablewrap th,body.home-bauhaus .tablewrap td{padding:10px 8px;font-size:.85rem;line-height:1.35;overflow-wrap:anywhere}
+  body.home-bauhaus .tablewrap thead th{font-size:.75rem;letter-spacing:.03em}
+}
+/* Botones de turnos: texto corto en celular, completo en escritorio */
+body.home-bauhaus .b-short{display:none}
+@media (max-width:767px){
+  body.home-bauhaus .b-long{display:none}
+  body.home-bauhaus .b-short{display:inline}
+}
+/* Títulos de guías: nombre corto (igual al menú) en celular; completo en escritorio */
+body.home-bauhaus .bh-title .t-short{display:none}
+@media (max-width:767px){
+  body.home-bauhaus .bh-title .t-long{display:none}
+  body.home-bauhaus .bh-title .t-short{display:inline}
+}

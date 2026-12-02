@@ -8,7 +8,8 @@
         "title":  "Cerámica para principiantes: qué esperar en tu primera clase",
         "excerpt":  "Dura dos horas, no pide experiencia y los materiales ya están incluidos. Te contamos qué se hace, qué ropa conviene y qué pasa si tenés que mover tu turno.",
         "href":  "blog/ceramica-para-principiantes/",
-        "img640":  "assets/blog-primera-clase-de-ceramica--hero-640w.webp"
+        "img640":  "assets/blog-primera-clase-de-ceramica--hero-640w.webp",
+        "short":  "Cerámica para principiantes"
     },
     {
         "img":  "assets/blog-modelado-vs-torno--hero.webp",
@@ -19,7 +20,8 @@
         "title":  "Modelado o torneado: cuál elegir para empezar",
         "excerpt":  "Una técnica se hace con las manos sobre la mesa y la otra, con el barro girando en el torno. Qué piezas salen de cada una y para quién es cada plan.",
         "href":  "blog/modelado-o-torneado/",
-        "img640":  "assets/blog-modelado-vs-torno--hero-640w.webp"
+        "img640":  "assets/blog-modelado-vs-torno--hero-640w.webp",
+        "short":  "Modelado o torneado"
     },
     {
         "img":  "assets/blog-etapas-del-proceso-de-la-ceramica--hero.webp",
@@ -30,7 +32,8 @@
         "title":  "Cómo se hace una pieza de cerámica: paso a paso",
         "excerpt":  "Modelado o torno, estado cuero, estado hueso, bizcocho, esmaltado y segunda horneada: seis pasos, cada uno con su tiempo, que no se pueden apurar.",
         "href":  "blog/como-se-hace-la-ceramica/",
-        "img640":  "assets/blog-etapas-del-proceso-de-la-ceramica--hero-640w.webp"
+        "img640":  "assets/blog-etapas-del-proceso-de-la-ceramica--hero-640w.webp",
+        "short":  "Cómo se hace una pieza"
     },
     {
         "img":  "assets/blog-que-se-hace-en-torno--hero.webp",
@@ -41,7 +44,8 @@
         "title":  "Torno alfarero: qué se hace en una clase",
         "excerpt":  "Tazas, cuencos, platos, jarrones y macetas: las piezas redondas que mejor salen en el torno y cómo se centra, se abre y se levanta el barro.",
         "href":  "blog/torno-alfarero/",
-        "img640":  "assets/blog-que-se-hace-en-torno--hero-640w.webp"
+        "img640":  "assets/blog-que-se-hace-en-torno--hero-640w.webp",
+        "short":  "Torno alfarero"
     },
     {
         "img":  "assets/blog-opiniones-del-taller--hero.webp",
@@ -52,7 +56,8 @@
         "title":  "Lo que cuentan quienes ya vinieron",
         "excerpt":  "Las reseñas de Google de quienes pasaron por el taller.",
         "href":  "blog/opiniones-del-taller/",
-        "img640":  "assets/blog-opiniones-del-taller--hero-640w.webp"
+        "img640":  "assets/blog-opiniones-del-taller--hero-640w.webp",
+        "short":  "Opiniones"
     },
     {
         "img":  "assets/blog-horneado-temperatura-tiempos--hero.webp",
@@ -62,6 +67,7 @@
         "cat":  "Horneado",
         "title":  "Horno para cerámica: temperatura y tiempos de cocción",
         "excerpt":  "A qué temperatura se cuece la loza, qué pasa en el bizcocho y en la cocción final, y por qué no se saca la pieza caliente.",
-        "href":  "blog/horno-para-ceramica/"
+        "href":  "blog/horno-para-ceramica/",
+        "short":  "Horno para cerámica"
     }
 ]
