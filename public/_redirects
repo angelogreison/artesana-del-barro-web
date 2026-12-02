@@ -4,14 +4,14 @@ https://www.artesanadelbarro.com.ar/* https://artesanadelbarro.com.ar/:splat 301
 http://www.artesanadelbarro.com.ar/* https://artesanadelbarro.com.ar/:splat 301!
 
 # Paginas viejas del sitio anterior (.html) hacia las paginas nuevas
-/alfareria.html /servicios/clases-de-ceramica/alfareria-torno/ 301
+/alfareria.html /servicios/clases-de-ceramica/clases-de-alfareria/ 301
 /blog-ceramica.html /blog/ 301
 /blog.html /blog/ 301
 /clase-de-prueba-ceramica.html /servicios/clases-de-ceramica/clase-de-prueba/ 301
 /clase-de-prueba.html /servicios/clases-de-ceramica/clase-de-prueba/ 301
 /clases-de-ceramica-y-alfareria.html /servicios/clases-de-ceramica/ 301
-/clases-modelado-a-mano.html /servicios/clases-de-ceramica/modelado/ 301
-/clases-torno-alfarero.html /servicios/clases-de-ceramica/alfareria-torno/ 301
+/clases-modelado-a-mano.html /servicios/clases-de-ceramica/clases-de-modelado-a-mano/ 301
+/clases-torno-alfarero.html /servicios/clases-de-ceramica/clases-de-alfareria/ 301
 /contacto-y-ubicacion.html /contacto/ 301
 /contacto.html /contacto/ 301
 /etapas-de-la-ceramica.html /blog/como-se-hace-la-ceramica/ 301
@@ -20,7 +20,7 @@ http://www.artesanadelbarro.com.ar/* https://artesanadelbarro.com.ar/:splat 301!
 /horneado-de-piezas-para-ceramistas.html /servicios/horneado-ceramica/ 301
 /modelado-a-mano-vs-torno-alfarero.html /blog/modelado-o-torneado/ 301
 /modelado-manual-vs-torno-alfarero.html /blog/modelado-o-torneado/ 301
-/modelado.html /servicios/clases-de-ceramica/modelado/ 301
+/modelado.html /servicios/clases-de-ceramica/clases-de-modelado-a-mano/ 301
 /pautas-convivencia.html /pautas-convivencia/ 301
 /planes-y-horarios.html /servicios/planes-y-horarios/ 301
 /planes.html /servicios/planes-y-horarios/ 301
@@ -29,7 +29,7 @@ http://www.artesanadelbarro.com.ar/* https://artesanadelbarro.com.ar/:splat 301!
 /que-se-hace-en-torno.html /blog/torno-alfarero/ 301
 /regala-una-clase.html /servicios/clases-de-ceramica/regalar-una-clase/ 301
 /regalar-clase-de-ceramica.html /servicios/clases-de-ceramica/regalar-una-clase/ 301
-/torno-alfarero.html /servicios/clases-de-ceramica/alfareria-torno/ 301
+/torno-alfarero.html /servicios/clases-de-ceramica/clases-de-alfareria/ 301
 /etapas-de-las-ceramica.html /blog/como-se-hace-la-ceramica/ 301
 /etapas-de-ceramica.html /blog/como-se-hace-la-ceramica/ 301
 
@@ -39,11 +39,11 @@ http://www.artesanadelbarro.com.ar/* https://artesanadelbarro.com.ar/:splat 301!
 
 
 # Rutas renombradas para que coincidan con el H1 y el menú (301)
-/blog/etapas-del-proceso-de-la-ceramica/  /blog/como-se-hace-la-ceramica/  301
-/blog/modelado-vs-torno/  /blog/modelado-o-torneado/  301
-/blog/que-se-hace-en-torno/  /blog/torno-alfarero/  301
-/blog/primera-clase-de-ceramica/  /blog/ceramica-para-principiantes/  301
-/blog/horneado-temperatura-tiempos/  /blog/horno-para-ceramica/  301
-/servicios/horneado-de-piezas/  /servicios/horneado-ceramica/  301
-/clases-de-ceramica/alfareria-torno/  /clases-de-ceramica/clases-de-alfareria/  301
-/clases-de-ceramica/modelado/  /clases-de-ceramica/clases-de-modelado-a-mano/  301
+/blog/etapas-del-proceso-de-la-ceramica/ /blog/como-se-hace-la-ceramica/ 301
+/blog/modelado-vs-torno/ /blog/modelado-o-torneado/ 301
+/blog/que-se-hace-en-torno/ /blog/torno-alfarero/ 301
+/blog/primera-clase-de-ceramica/ /blog/ceramica-para-principiantes/ 301
+/blog/horneado-temperatura-tiempos/ /blog/horno-para-ceramica/ 301
+/servicios/horneado-de-piezas/ /servicios/horneado-ceramica/ 301
+/servicios/clases-de-ceramica/alfareria-torno/ /servicios/clases-de-ceramica/clases-de-alfareria/ 301
+/servicios/clases-de-ceramica/modelado/ /servicios/clases-de-ceramica/clases-de-modelado-a-mano/ 301
