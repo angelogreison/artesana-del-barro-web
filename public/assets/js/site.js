@@ -1,6 +1,21 @@
 /* Artesana del Barro · site.js (v6, desde cero). Sin dependencias. */
 (function () {
   'use strict';
+  /* Buscador: ejemplos de búsqueda que se alternan en el campo (search-q.rotar) */
+  (function () {
+    var q = document.getElementById('search-q');
+    if (!q) return;
+    var ej = ['Buscá precios', 'Buscá horarios', 'Buscá alfarería', 'Buscá regalos'];
+    var i = 0;
+    q.placeholder = ej[0];
+    setInterval(function () { i = (i + 1) % ej.length; q.placeholder = ej[i]; }, 2500);
+  })();
+  /* Móvil: las secciones del pie arrancan plegadas */
+  (function () {
+    if (window.matchMedia && window.matchMedia('(max-width:767px)').matches) {
+      document.querySelectorAll('details.foot-acc').forEach(function (d) { d.removeAttribute('open'); });
+    }
+  })();
   var WA = '5491156206435';
   /* ===== Conexión con Google Sheets (opcional) =====
      SHEET_CSV_URL: link de "Publicar en la web" (formato CSV) de la hoja de horarios y precios.
@@ -521,4 +536,24 @@
       window.open('https://wa.me/5491156206435?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener,noreferrer');
     });
   });
+})();
+/* Móvil: descripciones de tarjetas con botón "Ver más" (en escritorio no se usa) */
+(function () {
+  function setup() {
+    document.querySelectorAll('.feature-card .feature-desc, .bh-track .blog-card p').forEach(function (p) {
+      if (p.getAttribute('data-vm')) return;
+      p.setAttribute('data-vm', '1');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'bh-more-btn';
+      b.textContent = 'Ver más';
+      b.addEventListener('click', function () {
+        var open = p.classList.toggle('is-open');
+        b.textContent = open ? 'Ver menos' : 'Ver más';
+      });
+      p.insertAdjacentElement('afterend', b);
+    });
+  }
+  setup();
+  if (window.MutationObserver) new MutationObserver(setup).observe(document.body, { childList: true, subtree: true });
 })();
