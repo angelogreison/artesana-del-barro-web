@@ -1,0 +1,2119 @@
+/* ==========================================================================
+   Portada · maquetación Bauhaus (referencia: prompts.ninjasuite.ai/previews/bauhaus.html)
+   Colores: paleta "Artesana del Barro · Vibrante".
+   Se carga solo en index.html; todo cuelga de body.home-bauhaus.
+   ========================================================================== */
+
+body.home-bauhaus{
+  --bh-marfil:#DCCDB4;
+  --bh-chocolate:#382016;
+  --bh-rojo:#C94F36;
+  --bh-turquesa:#00B8C4;
+  --bh-azafran:#F2B705;
+  --bh-pistacho:#A2B96A;
+  --bh-arena:#FFF7E8;
+  --bh-font:'Montserrat',system-ui,sans-serif;
+  font-family:var(--bh-font);
+  font-weight:500;
+  line-height:1.6;
+  background:var(--bh-marfil);
+  color:var(--bh-chocolate);
+  overflow-x:hidden;
+}
+body.home-bauhaus h1,
+body.home-bauhaus h2,
+body.home-bauhaus h3{font-family:var(--bh-font);color:var(--bh-chocolate);letter-spacing:-.01em}
+body.home-bauhaus a:focus-visible,
+body.home-bauhaus button:focus-visible{outline:3px solid var(--bh-rojo);outline-offset:3px}
+body.home-bauhaus p{margin:0 0 1em}
+
+/* ---------- Contenedor ---------- */
+body.home-bauhaus .container{max-width:1280px;margin:0 auto;padding:0 16px}
+
+/* ---------- Cabecera (nav) ---------- */
+body.home-bauhaus .site-header{background:var(--bh-marfil);border-bottom:4px solid var(--bh-chocolate);position:sticky;top:0;z-index:100}
+body.home-bauhaus .bar .brand img{height:44px;width:auto}
+body.home-bauhaus .nav-desktop a{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem}
+body.home-bauhaus .nav-desktop a:hover{color:var(--bh-rojo)}
+body.home-bauhaus .infobar{background:var(--bh-chocolate);color:var(--bh-marfil)}
+body.home-bauhaus .infobar a,
+body.home-bauhaus .infobar .shortcuts a{color:var(--bh-marfil)}
+body.home-bauhaus .infobar .shortcuts a:hover{color:var(--bh-azafran)}
+body.home-bauhaus .burger{border:2px solid var(--bh-chocolate);background:#fff}
+body.home-bauhaus .burger span{background:var(--bh-chocolate)}
+
+/* ---------- Botones (como .btn de la referencia) ---------- */
+body.home-bauhaus .btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  min-height:0;
+  padding:16px 32px;
+  border:2px solid var(--bh-chocolate);
+  font-family:var(--bh-font);
+  font-weight:700;
+  font-size:.875rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  background:var(--bh-rojo);
+  color:#fff;
+  box-shadow:4px 4px 0 var(--bh-chocolate);
+  transition:transform .2s ease-out,box-shadow .2s ease-out,opacity .2s;
+}
+body.home-bauhaus .btn:hover{opacity:.9}
+body.home-bauhaus .btn:active{transform:translate(2px,2px);box-shadow:none}
+body.home-bauhaus .btn-secondary,
+body.home-bauhaus .btn.line,
+body.home-bauhaus .btn.white{background:#fff;color:var(--bh-chocolate)}
+body.home-bauhaus .bar-cta{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .more{color:var(--bh-chocolate);border-bottom:3px solid var(--bh-azafran)}
+body.home-bauhaus .more:hover{color:var(--bh-rojo);border-bottom-color:var(--bh-rojo)}
+body.home-bauhaus .wa-fab{border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate)}
+
+/* ---------- Hero: texto a la izquierda, composición de color a la derecha ---------- */
+body.home-bauhaus .hero{display:grid;grid-template-columns:1fr;background:var(--bh-marfil);color:var(--bh-chocolate);border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .hero::after{display:none}
+body.home-bauhaus .hero-left{position:relative;overflow:hidden;padding:48px 16px;width:100%}
+body.home-bauhaus .hero-media{position:absolute;inset:0;z-index:0;background:var(--bh-arena)}
+body.home-bauhaus .hero-media img,
+body.home-bauhaus .hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+body.home-bauhaus .hero-left::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(255,247,232,.7) 0%,rgba(255,247,232,.35) 60%,rgba(255,247,232,.08) 100%)}
+body.home-bauhaus .hero-copy{position:relative;z-index:2;max-width:1280px;margin:0 auto}
+body.home-bauhaus .hero-label{
+  display:inline-block;
+  background:var(--bh-chocolate);
+  color:var(--bh-marfil);
+  padding:8px 16px;
+  font-weight:700;
+  text-transform:uppercase;
+  letter-spacing:.1em;
+  font-size:.75rem;
+  margin-bottom:32px;
+}
+body.home-bauhaus .hero h1{font-size:2.5rem;font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.02em;margin-bottom:24px}
+body.home-bauhaus .hero-subtext{font-size:1.05rem;max-width:600px;margin-bottom:32px}
+body.home-bauhaus .hero-cta{display:flex;flex-wrap:wrap;gap:16px}
+body.home-bauhaus .hero-right{
+  position:relative;
+  background:var(--bh-turquesa);
+  border-top:4px solid var(--bh-chocolate);
+  padding:48px 16px;
+  min-height:420px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  overflow:hidden;
+}
+body.home-bauhaus .hero-visual{position:relative;width:420px;height:420px}
+body.home-bauhaus .hero-circle{
+  position:absolute;
+  width:340px;
+  height:340px;
+  top:0;
+  left:0;
+  z-index:1;
+  overflow:hidden;
+  border:4px solid var(--bh-chocolate);
+  border-radius:50%;
+  background:var(--bh-azafran);
+}
+body.home-bauhaus .hero-circle img,
+body.home-bauhaus .hero-circle video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+body.home-bauhaus .hero-square-rotated{position:absolute;width:200px;height:200px;background:var(--bh-rojo);border:4px solid var(--bh-chocolate);transform:rotate(45deg);top:130px;right:0;z-index:0}
+body.home-bauhaus .hero-square-center{position:absolute;width:100px;height:100px;background:#fff;border:4px solid var(--bh-chocolate);top:50%;left:50%;transform:translate(-50%,-50%);display:flex;align-items:center;justify-content:center;z-index:2}
+body.home-bauhaus .hero-triangle{width:0;height:0;border-left:30px solid transparent;border-right:30px solid transparent;border-bottom:50px solid var(--bh-chocolate)}
+
+/* ---------- Franja de cifras (como .stats) ---------- */
+body.home-bauhaus .bh-stats{background:var(--bh-azafran);border-bottom:4px solid var(--bh-chocolate);padding:48px 16px}
+body.home-bauhaus .bh-stats-grid{display:grid;grid-template-columns:1fr;max-width:1280px;margin:0 auto}
+body.home-bauhaus .bh-stat{padding:32px;text-align:center;border-bottom:2px solid var(--bh-chocolate)}
+body.home-bauhaus .bh-stat:last-child{border-bottom:0}
+body.home-bauhaus .bh-stat strong{display:block;font-size:2.5rem;font-weight:900;text-transform:uppercase;line-height:1;margin-bottom:8px}
+body.home-bauhaus .bh-stat span{display:block;font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;line-height:1.4}
+@media (min-width:640px){
+  body.home-bauhaus .bh-stats-grid{grid-template-columns:1fr 1fr}
+  body.home-bauhaus .bh-stat:nth-child(odd){border-right:2px solid var(--bh-chocolate)}
+  body.home-bauhaus .bh-stat:nth-child(2){border-bottom:2px solid var(--bh-chocolate)}
+  body.home-bauhaus .bh-stat:nth-child(3){border-bottom:0}
+}
+@media (min-width:1024px){
+  body.home-bauhaus .bh-stats-grid{grid-template-columns:repeat(4,1fr)}
+  body.home-bauhaus .bh-stat{border-bottom:0;border-right:2px solid var(--bh-chocolate)}
+  body.home-bauhaus .bh-stat:nth-child(2){border-bottom:0}
+  body.home-bauhaus .bh-stat:last-child{border-right:0}
+}
+
+/* ---------- Títulos de sección (como .section-title) ---------- */
+body.home-bauhaus .section-title{
+  font-size:2.5rem;
+  font-weight:900;
+  text-transform:uppercase;
+  line-height:.95;
+  letter-spacing:-.02em;
+  text-align:center;
+  margin-bottom:48px;
+}
+@media (min-width:768px){body.home-bauhaus .section-title{font-size:3rem}}
+@media (min-width:1024px){body.home-bauhaus .section-title{font-size:4rem}}
+
+/* ---------- Servicios (como .features) ---------- */
+body.home-bauhaus .features{padding:40px 16px 64px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .features-grid{display:grid;grid-template-columns:1fr;gap:32px;max-width:1280px;margin:0 auto}
+body.home-bauhaus .feature-card{position:relative;background:#fff;border:4px solid var(--bh-chocolate);padding:0 0 32px;box-shadow:8px 8px 0 var(--bh-chocolate);transition:transform .2s ease-out}
+body.home-bauhaus .feature-card:hover{transform:translateY(-4px)}
+body.home-bauhaus .feature-photo{margin:0 0 24px;border-bottom:4px solid var(--bh-chocolate);aspect-ratio:4/3;overflow:hidden;background:var(--bh-arena);display:block}
+body.home-bauhaus .feature-photo img{display:block;width:100%;height:100%;object-fit:cover}
+body.home-bauhaus .feature-card > .feature-icon,
+body.home-bauhaus .feature-card > .feature-title,
+body.home-bauhaus .feature-card > .feature-desc,
+body.home-bauhaus .feature-card > .feature-price{margin-left:32px;margin-right:32px}
+body.home-bauhaus .feature-decorator{position:absolute;top:16px;right:16px;width:14px;height:14px;border:2px solid var(--bh-chocolate);z-index:2;background:#fff}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-decorator{background:var(--bh-rojo);border-radius:50%}
+body.home-bauhaus .feature-card:nth-child(3n+2) .feature-decorator{background:var(--bh-turquesa)}
+body.home-bauhaus .feature-card:nth-child(3n+3) .feature-decorator{background:var(--bh-azafran);transform:rotate(45deg)}
+body.home-bauhaus .feature-icon{
+  width:44px;
+  height:44px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:20px;
+  color:inherit;
+}
+body.home-bauhaus .feature-icon svg{width:30px;height:30px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.home-bauhaus .feature-card:nth-child(3n+1){background:var(--bh-rojo);color:#fff}
+body.home-bauhaus .feature-card:nth-child(3n+2){background:var(--bh-turquesa);color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+3){background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-price{color:#fff}
+body.home-bauhaus .feature-title{font-size:1.5rem;font-weight:700;text-transform:uppercase;line-height:1.15;margin-bottom:16px}
+body.home-bauhaus .feature-title a::after{content:"";position:absolute;inset:0}
+body.home-bauhaus .feature-desc{line-height:1.6;margin-bottom:16px}
+body.home-bauhaus .feature-price{display:block;font-weight:700;color:var(--bh-chocolate)}
+@media (min-width:768px){body.home-bauhaus .features-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){body.home-bauhaus .features-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- Todo incluido (como .process) ---------- */
+body.home-bauhaus .process{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .process-grid{display:grid;grid-template-columns:1fr;gap:32px;max-width:1280px;margin:0 auto}
+body.home-bauhaus .process-number{
+  width:80px;
+  height:80px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:24px;
+  border:4px solid var(--bh-chocolate);
+  box-shadow:6px 6px 0 var(--bh-chocolate);
+  font-size:2rem;
+  font-weight:900;
+  background:var(--bh-chocolate);
+  color:var(--bh-marfil);
+}
+body.home-bauhaus .process-step:nth-child(1) .process-number{background:var(--bh-rojo);color:#fff}
+body.home-bauhaus .process-step:nth-child(2) .process-number{background:var(--bh-turquesa);color:var(--bh-chocolate)}
+body.home-bauhaus .process-step:nth-child(3) .process-number{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .process-step:nth-child(4) .process-number{background:#fff;color:var(--bh-chocolate)}
+body.home-bauhaus .process-title{font-size:1.5rem;font-weight:700;text-transform:uppercase;line-height:1.15;margin-bottom:16px}
+body.home-bauhaus .process-desc{line-height:1.6}
+@media (min-width:640px){body.home-bauhaus .process-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:768px){body.home-bauhaus .process-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- El taller: bloque rojo con lista de checks (como .benefits) ---------- */
+body.home-bauhaus .benefits{background:var(--bh-rojo);color:#fff;padding:64px 16px;border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .benefits .section-title,
+body.home-bauhaus .benefits h2{color:#fff}
+body.home-bauhaus .benefits-intro{max-width:760px;margin:-24px auto 40px;text-align:center;font-size:1.1rem}
+body.home-bauhaus .benefits-list{max-width:1280px;margin:0 auto 40px;display:grid;grid-template-columns:1fr;gap:32px}
+body.home-bauhaus .benefit-item{display:flex;gap:16px;align-items:flex-start}
+body.home-bauhaus .benefit-check{
+  width:32px;
+  height:32px;
+  flex-shrink:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border:2px solid var(--bh-chocolate);
+  border-radius:50%;
+  background:var(--bh-azafran);
+  color:var(--bh-chocolate);
+}
+body.home-bauhaus .benefit-check svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+body.home-bauhaus .benefit-content h3{font-size:1.25rem;font-weight:700;text-transform:uppercase;margin-bottom:8px;color:#fff}
+body.home-bauhaus .benefit-content p{line-height:1.6;margin:0}
+body.home-bauhaus .benefits .btn{background:#fff;color:var(--bh-chocolate)}
+body.home-bauhaus .benefits-cta{text-align:center}
+@media (min-width:768px){body.home-bauhaus .benefits-list{grid-template-columns:repeat(2,1fr)}}
+
+/* ---------- Blog: bloque turquesa con cuadros (como .blog) ---------- */
+body.home-bauhaus .blog{background:var(--bh-turquesa);color:var(--bh-chocolate);padding:64px 16px;border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .blog-grid{display:grid;grid-template-columns:1fr;gap:32px;max-width:1280px;margin:0 auto}
+body.home-bauhaus .blog-card{display:block;background:#fff;color:var(--bh-chocolate);border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);overflow:hidden;transition:transform .2s ease-out}
+body.home-bauhaus .blog-card:hover{transform:translateY(-4px)}
+body.home-bauhaus .blog-image{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:160px;
+  border-bottom:4px solid var(--bh-chocolate);
+  background:var(--bh-rojo);
+  color:#fff;
+  font-size:3rem;
+  font-weight:900;
+}
+body.home-bauhaus .blog-card:nth-child(2) .blog-image{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card:nth-child(3) .blog-image{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card:nth-child(4) .blog-image{background:var(--bh-marfil);color:var(--bh-chocolate)}
+body.home-bauhaus .blog-content{display:block;padding:24px;font-weight:700;line-height:1.3;font-size:1.05rem}
+@media (min-width:768px){body.home-bauhaus .blog-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){body.home-bauhaus .blog-grid{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Opiniones ---------- */
+body.home-bauhaus .reviews-sec{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .reviews{max-width:1280px;margin:0 auto}
+body.home-bauhaus .reviews-cta{text-align:center;margin-top:32px}
+
+/* ---------- Planes y precios (como .pricing) ---------- */
+body.home-bauhaus .pricing{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-arena)}
+body.home-bauhaus .pricing-grid{display:grid;grid-template-columns:1fr;gap:32px;max-width:1280px;margin:0 auto}
+body.home-bauhaus .plan{background:#fff;border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);padding:32px;display:flex;flex-direction:column}
+body.home-bauhaus .plan.featured{background:var(--bh-azafran)}
+body.home-bauhaus .plan-name{font-size:1.25rem;font-weight:700;text-transform:uppercase;margin-bottom:16px}
+body.home-bauhaus .plan-price{font-size:3rem;font-weight:900;line-height:1}
+body.home-bauhaus .plan-unit{font-weight:700;text-transform:uppercase;font-size:.8rem;letter-spacing:.05em;margin:8px 0 24px}
+body.home-bauhaus .plan-list{display:grid;gap:12px;margin-bottom:32px;flex:1}
+body.home-bauhaus .plan-list li{display:flex;gap:10px;align-items:flex-start}
+body.home-bauhaus .plan-list svg{width:20px;height:20px;flex-shrink:0;margin-top:3px;fill:none;stroke:var(--bh-chocolate);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+body.home-bauhaus .plan .btn{width:100%}
+@media (min-width:1024px){body.home-bauhaus .pricing-grid{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- Tabla comparativa ---------- */
+body.home-bauhaus .compare{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .compare-inner{max-width:1280px;margin:0 auto}
+body.home-bauhaus .tablewrap{overflow-x:auto;border:4px solid var(--bh-chocolate);background:#fff;box-shadow:8px 8px 0 var(--bh-chocolate)}
+body.home-bauhaus table{width:100%;border-collapse:collapse}
+body.home-bauhaus th,
+body.home-bauhaus td{border:2px solid var(--bh-chocolate);padding:14px;text-align:left;vertical-align:top}
+body.home-bauhaus thead th{background:var(--bh-chocolate);color:var(--bh-marfil);text-transform:uppercase;font-weight:700;letter-spacing:.05em;font-size:.875rem}
+body.home-bauhaus .compare-links{margin-top:32px;display:flex;flex-wrap:wrap;gap:24px}
+
+/* ---------- Zonas y quién está detrás ---------- */
+body.home-bauhaus .split{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .split.alt{background:#fff}
+body.home-bauhaus .split-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+body.home-bauhaus .split-img{border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);background:var(--bh-arena);overflow:hidden}
+body.home-bauhaus .split-img img{width:100%;height:auto}
+body.home-bauhaus .split h2{font-size:2rem;font-weight:900;text-transform:uppercase;line-height:1;margin-bottom:20px}
+body.home-bauhaus .chips{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px}
+body.home-bauhaus .chips li{border:2px solid var(--bh-chocolate);background:var(--bh-azafran);padding:6px 12px;font-weight:700;font-size:.875rem}
+body.home-bauhaus .links{display:flex;flex-wrap:wrap;gap:24px}
+@media (min-width:1024px){
+  body.home-bauhaus .split-grid{grid-template-columns:1fr 1fr;gap:72px}
+  body.home-bauhaus .split.rev .split-img{order:2}
+}
+
+/* ---------- Preguntas frecuentes ---------- */
+body.home-bauhaus .faq-sec{padding:64px 16px;border-bottom:4px solid var(--bh-chocolate);background:var(--bh-marfil)}
+body.home-bauhaus .faq{max-width:900px;margin:0 auto}
+body.home-bauhaus .faq details{background:#fff;border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);margin-bottom:16px}
+body.home-bauhaus .faq summary{padding:18px 20px;font-weight:700;cursor:pointer}
+body.home-bauhaus .faq summary:hover{background:var(--bh-marfil)}
+body.home-bauhaus .faq .ans{padding:0 20px 18px;line-height:1.6}
+
+/* ---------- Cierre y formulario de reserva (como .cta) ---------- */
+body.home-bauhaus .cta{background:var(--bh-rojo);color:#fff;padding:64px 16px;border-top:4px solid var(--bh-chocolate)}
+body.home-bauhaus .cta-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:40px;align-items:start}
+body.home-bauhaus .cta h2{color:#fff;font-size:2.5rem;font-weight:900;text-transform:uppercase;line-height:.95;margin-bottom:20px}
+body.home-bauhaus .cta p{color:#fff;font-size:1.1rem;margin-bottom:28px}
+body.home-bauhaus .cta .btn-secondary{margin-right:12px}
+body.home-bauhaus .enroll{
+  background:#fff;
+  color:var(--bh-chocolate);
+  border:4px solid var(--bh-chocolate);
+  border-top:14px solid var(--bh-azafran);
+  box-shadow:10px 10px 0 var(--bh-chocolate);
+  padding:28px 24px 32px;
+}
+body.home-bauhaus .enroll h2{color:var(--bh-chocolate);font-size:1.6rem;margin-bottom:12px}
+body.home-bauhaus .enroll .fine{color:var(--bh-chocolate)}
+body.home-bauhaus .enroll .err{color:var(--bh-rojo)}
+body.home-bauhaus .field input,
+body.home-bauhaus .field select{border:2px solid var(--bh-chocolate);background:var(--bh-marfil);color:var(--bh-chocolate)}
+body.home-bauhaus .field input:focus,
+body.home-bauhaus .field select:focus{outline:3px solid var(--bh-azafran);outline-offset:0}
+body.home-bauhaus .enroll .btn.send{background:var(--bh-pistacho);color:var(--bh-chocolate);width:100%}
+body.home-bauhaus .price-box{border:2px solid var(--bh-chocolate);background:var(--bh-marfil)}
+
+/* ---------- Pie ---------- */
+body.home-bauhaus .foot{background:var(--bh-chocolate);color:#FFFFFF}
+body.home-bauhaus .foot h2{color:var(--bh-azafran);font-size:1rem}
+body.home-bauhaus .foot a{color:#FFFFFF}
+body.home-bauhaus .foot a:hover{color:var(--bh-pistacho)}
+body.home-bauhaus .foot .social a,
+body.home-bauhaus .foot .social a:hover{color:var(--bh-chocolate);background:var(--bh-azafran);border-color:var(--bh-azafran)}
+body.home-bauhaus .foot-bottom{border-top:3px solid var(--bh-marfil);color:#FFFFFF;text-align:center}
+body.home-bauhaus .foot-bottom a{color:var(--bh-azafran)}
+
+/* ---------- Escritorio: portada en dos columnas ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .hero{grid-template-columns:1fr 1fr}
+  body.home-bauhaus .hero-left{padding:96px 32px}
+  body.home-bauhaus .hero-right{border-top:0;border-left:4px solid var(--bh-chocolate);padding:0;min-height:640px}
+  body.home-bauhaus .hero-right .enroll{width:100%;height:100%;min-height:640px;max-width:none;border:0;border-top:14px solid var(--bh-azafran);box-shadow:none;padding:72px 64px;display:flex;flex-direction:column;justify-content:center}
+  body.home-bauhaus .hero-right .enroll form{width:100%}
+  body.home-bauhaus .hero h1{font-size:4.6rem}
+}
+@media (min-width:768px){
+  body.home-bauhaus .hero h1{font-size:4rem}
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width:767px){
+  body.home-bauhaus .hero-visual{width:300px;height:300px}
+  body.home-bauhaus .hero-circle{width:240px;height:240px}
+  body.home-bauhaus .hero-square-rotated{width:150px;height:150px;top:90px}
+  body.home-bauhaus .feature-photo{margin:0 0 20px}
+  body.home-bauhaus .enroll{box-shadow:6px 6px 0 var(--bh-chocolate)}
+}
+
+/* ---------- Todo incluido: tarjetas de color ligeramente giradas (versión final) ---------- */
+body.home-bauhaus .process{
+  background-color:var(--bh-arena);
+  background-image:radial-gradient(rgba(56,32,22,.2) 1.2px,transparent 1.3px);
+  background-size:18px 18px;
+  padding:72px 16px;
+  border-bottom:4px solid var(--bh-chocolate);
+}
+body.home-bauhaus .process .section-title{margin-bottom:56px}
+body.home-bauhaus .process-grid{display:grid;grid-template-columns:1fr;gap:40px 28px;max-width:1280px;margin:0 auto}
+body.home-bauhaus .process-step{
+  position:relative;
+  min-height:300px;
+  padding:28px 24px 32px;
+  border:4px solid var(--bh-chocolate);
+  box-shadow:8px 8px 0 var(--bh-chocolate);
+  color:var(--bh-chocolate);
+  transition:transform .2s ease-out;
+}
+body.home-bauhaus .process-step:hover{transform:translateY(-4px) rotate(0deg)}
+body.home-bauhaus .process-step:nth-child(1){background:var(--bh-pistacho);transform:rotate(-1deg)}
+body.home-bauhaus .process-step:nth-child(2){background:var(--bh-azafran);transform:rotate(.5deg)}
+body.home-bauhaus .process-step:nth-child(3){background:var(--bh-turquesa);transform:rotate(-.5deg)}
+body.home-bauhaus .process-step:nth-child(4){background:var(--bh-rojo);transform:rotate(1deg)}
+body.home-bauhaus .process-icon{
+  width:52px;
+  height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:22px;
+  background:#fff;
+  border:2px solid var(--bh-chocolate);
+  box-shadow:3px 3px 0 var(--bh-chocolate);
+  color:var(--bh-chocolate);
+}
+body.home-bauhaus .process-icon svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+body.home-bauhaus .process-title{font-size:1.2rem;font-weight:800;text-transform:uppercase;line-height:1.15;margin-bottom:12px;color:var(--bh-chocolate)}
+body.home-bauhaus .process-desc{font-size:.98rem;line-height:1.5;margin:0;color:var(--bh-chocolate)}
+@media (min-width:640px){body.home-bauhaus .process-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){body.home-bauhaus .process-grid{grid-template-columns:repeat(4,1fr);gap:28px}}
+/* ---------- Franja de cifras: versión compacta con explicación ---------- */
+body.home-bauhaus .bh-stats{padding:24px 16px}
+body.home-bauhaus .bh-stat{padding:18px 20px}
+body.home-bauhaus .bh-stat strong{font-size:1.75rem;margin-bottom:4px}
+body.home-bauhaus .bh-stat span{font-size:.78rem}
+body.home-bauhaus .bh-stat small{display:block;margin-top:6px;font-size:.88rem;font-weight:500;line-height:1.4;text-transform:none;letter-spacing:0}
+/* ---------- Servicios: maquetación de tarjetas con foto en gris (color al pasar el ratón) ---------- */
+body.home-bauhaus .feature-card{display:flex;flex-direction:column}
+body.home-bauhaus .feature-icon{display:none}
+body.home-bauhaus .feature-photo img{filter:grayscale(1);transition:filter .35s ease}
+body.home-bauhaus .feature-card:hover .feature-photo img{filter:grayscale(0)}
+body.home-bauhaus .feature-card > .feature-desc{margin-left:32px;margin-right:32px}
+body.home-bauhaus .feature-foot{margin:auto 32px 0;padding-top:14px;border-top:2px solid var(--bh-chocolate);display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+body.home-bauhaus .feature-foot .feature-price{margin:0;font-size:.92rem;color:inherit}
+body.home-bauhaus .feature-more{font-weight:800;text-transform:uppercase;font-size:.76rem;letter-spacing:.06em;color:inherit;border-bottom:2px solid currentColor;padding-bottom:2px;white-space:nowrap}
+body.home-bauhaus .feature-card .feature-title{margin-left:32px;margin-right:32px}
+/* ---------- Escritorio 100%: el formulario de reserva entra completo en la pantalla ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .hero-left{padding:48px 40px}
+  body.home-bauhaus .hero-right{min-height:0;padding:0}
+  body.home-bauhaus .hero h1{font-size:4rem;margin-bottom:16px}
+  body.home-bauhaus .hero-subtext{margin-bottom:24px}
+  body.home-bauhaus .hero-label{margin-bottom:24px}
+  body.home-bauhaus .hero-right .enroll{min-height:0;height:100%;padding:24px 48px 24px;border-top-width:12px}
+  body.home-bauhaus .hero-right .enroll h2{font-size:1.5rem;margin-bottom:6px}
+  body.home-bauhaus .hero-right .field{margin-bottom:8px}
+  body.home-bauhaus .hero-right .field label{margin-bottom:3px}
+  body.home-bauhaus .hero-right .field input,
+  body.home-bauhaus .hero-right .field select{height:42px;min-height:0;padding:8px 12px}
+  body.home-bauhaus .hero-right .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  body.home-bauhaus .hero-right .btn.send{padding:14px 24px;margin-top:4px}
+  body.home-bauhaus .hero-right .fine{margin-top:8px;font-size:.74rem;line-height:1.4}
+}
+/* ---------- Franja de cifras: versión simple (solo cifra y etiqueta) ---------- */
+body.home-bauhaus .bh-stats{padding:16px}
+body.home-bauhaus .bh-stat{padding:12px 16px}
+body.home-bauhaus .bh-stat strong{font-size:1.5rem;margin-bottom:2px}
+body.home-bauhaus .bh-stat span{font-size:.75rem}
+/* ---------- Barra de últimos cupos (se desplaza de derecha a izquierda) ---------- */
+body.home-bauhaus #infomsg{display:none}
+body.home-bauhaus .bh-ticker{overflow:hidden;white-space:nowrap;background:var(--bh-chocolate);color:var(--bh-marfil);border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .bh-ticker-track{display:inline-flex;padding:12px 0;animation:bh-ticker 30s linear infinite}
+body.home-bauhaus .bh-ticker-track span{padding-right:56px;font-weight:700;font-size:.95rem;letter-spacing:.02em}
+body.home-bauhaus .bh-ticker:hover .bh-ticker-track{animation-play-state:paused}
+@keyframes bh-ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){body.home-bauhaus .bh-ticker-track{animation:none}}
+/* ---------- Barra superior: accesos a la derecha y buscador en el espacio libre ---------- */
+body.home-bauhaus .infobar-in{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px}
+body.home-bauhaus .infobar .bh-search{display:block;flex:1;max-width:440px;position:relative;border:0;background:none;padding:0}
+body.home-bauhaus .infobar .bh-search .wrap{width:100%;margin:0;padding:0}
+body.home-bauhaus .infobar .bh-search form{margin:0}
+body.home-bauhaus .infobar .bh-search input{height:32px;width:100%;padding:0 12px;border:2px solid var(--bh-marfil);background:var(--bh-marfil);color:var(--bh-chocolate);font:500 .9rem var(--bh-font)}
+body.home-bauhaus .infobar .bh-search .suggest{display:none}
+body.home-bauhaus .infobar .bh-search .results{position:absolute;top:100%;left:0;right:0;z-index:200;background:#fff;color:var(--bh-chocolate);max-height:320px;overflow:auto;box-shadow:4px 4px 0 var(--bh-chocolate)}
+body.home-bauhaus .infobar .shortcuts{margin-left:auto}
+body.home-bauhaus #search-btn{display:none}
+
+/* ---------- Primer pantallazo: franja y hero más compactos ---------- */
+body.home-bauhaus .bh-stats{padding:10px 16px}
+body.home-bauhaus .bh-stat{padding:8px 16px}
+body.home-bauhaus .bh-stat strong{font-size:1.25rem;margin-bottom:0}
+body.home-bauhaus .bh-stat span{font-size:.7rem}
+@media (min-width:1024px){
+  body.home-bauhaus .hero-left{padding:32px 40px}
+  body.home-bauhaus .hero h1{font-size:3.6rem;margin-bottom:14px}
+  body.home-bauhaus .hero-label{margin-bottom:18px}
+  body.home-bauhaus .hero-subtext{margin-bottom:20px}
+  body.home-bauhaus .hero-right .enroll{padding:18px 48px}
+  body.home-bauhaus .hero-right .enroll h2{margin-bottom:4px}
+}
+/* ---------- Buscador de la barra superior: estilo de la página, con lupa ---------- */
+body.home-bauhaus .infobar .bh-search{max-width:480px;min-width:0}
+body.home-bauhaus .infobar .bh-search form{position:relative;margin:0}
+body.home-bauhaus .infobar .bh-search input{
+  -webkit-appearance:none;appearance:none;
+  display:block;height:36px;width:100%;min-width:0;
+  padding:0 46px 0 14px;
+  border:2px solid var(--bh-chocolate);
+  border-radius:0;
+  background:var(--bh-marfil);
+  color:var(--bh-chocolate);
+  font:500 .9rem/1 var(--bh-font);
+  box-sizing:border-box;
+}
+body.home-bauhaus .infobar .bh-search input::placeholder{color:rgba(56,32,22,.72)}
+body.home-bauhaus .infobar .bh-search input::-webkit-search-cancel-button,
+body.home-bauhaus .infobar .bh-search input::-webkit-search-decoration{-webkit-appearance:none}
+body.home-bauhaus .infobar .bh-search input:focus{outline:3px solid var(--bh-azafran);outline-offset:0}
+body.home-bauhaus .bh-search-btn{position:absolute;top:0;right:0;width:42px;height:32px;margin:2px 2px 0 0;border:0;border-left:2px solid var(--bh-chocolate);background:var(--bh-azafran);color:var(--bh-chocolate);display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0}
+body.home-bauhaus .bh-search-btn:hover{background:var(--bh-pistacho)}
+body.home-bauhaus .bh-search-btn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- Responsive lateral: nada se sale de la pantalla ---------- */
+html,body.home-bauhaus{overflow-x:hidden}
+body.home-bauhaus .hero{grid-template-columns:minmax(0,1fr)}
+body.home-bauhaus .hero-left,
+body.home-bauhaus .hero-right{min-width:0}
+body.home-bauhaus .hero-right .enroll,
+body.home-bauhaus .hero-right .enroll *{box-sizing:border-box;min-width:0;max-width:100%}
+body.home-bauhaus .hero-right .two{grid-template-columns:minmax(0,1fr)}
+body.home-bauhaus .hero-right .field input,
+body.home-bauhaus .hero-right .field select{width:100%}
+@media (min-width:1024px){
+  body.home-bauhaus .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  body.home-bauhaus .hero-right .two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+@media (max-width:1280px){
+  body.home-bauhaus .hero h1{font-size:3rem}
+  body.home-bauhaus .hero-right .enroll{padding:18px 28px}
+}
+/* ---------- Formulario de la portada: bloque normal (sin flex), dentro de su columna ---------- */
+body.home-bauhaus .hero-right{display:block;overflow:hidden}
+body.home-bauhaus .hero-right .enroll{display:block;width:100%;max-width:100%;margin:0}
+@media (min-width:1024px){
+  body.home-bauhaus .hero-right{display:block;padding:0}
+  body.home-bauhaus .hero-right .enroll{height:auto;min-height:0;display:block}
+}
+/* ---------- Cajas del hero con borde incluido en el ancho (evita desborde a la derecha) ---------- */
+body.home-bauhaus .hero-left,
+body.home-bauhaus .hero-right,
+body.home-bauhaus .hero-media{box-sizing:border-box}
+body.home-bauhaus .hero-left{width:auto}
+/* ---------- Hero en flex: cada mitad ocupa exactamente el 50 % (en escritorio) y se apila en móvil ---------- */
+body.home-bauhaus .hero{display:flex;flex-direction:column;width:100%;max-width:100%;overflow:hidden}
+body.home-bauhaus .hero-left,
+body.home-bauhaus .hero-right{flex:0 0 auto;width:100%;max-width:100%;min-width:0}
+@media (min-width:1024px){
+  body.home-bauhaus .hero{flex-direction:row;align-items:stretch}
+  body.home-bauhaus .hero-left,
+  body.home-bauhaus .hero-right{flex:0 0 50%;width:50%;max-width:50%}
+}
+/* ---------- Barra de cupos contenida: no ensancha la página ---------- */
+body.home-bauhaus .bh-ticker{display:block;width:100%;max-width:100%;min-width:0;contain:layout paint}
+body.home-bauhaus .bh-ticker-track{position:relative;width:max-content}
+/* ---------- Barra de cupos fuera del flujo: su pista animada no empuja el ancho de la página ---------- */
+body.home-bauhaus .bh-ticker{position:relative;height:46px;width:100%;overflow:hidden}
+body.home-bauhaus .bh-ticker-track{position:absolute;top:0;left:0;width:auto;padding:12px 0}
+/* ---------- Franja de cifras: estrella junto a la calificación ---------- */
+body.home-bauhaus .bh-star{width:.75em;height:.75em;fill:currentColor;stroke:none;vertical-align:.05em;margin-left:6px}
+/* ---------- Buscador: sin flechas ni controles nativos del navegador ---------- */
+body.home-bauhaus .infobar .bh-search input::-webkit-search-decoration,
+body.home-bauhaus .infobar .bh-search input::-webkit-search-cancel-button,
+body.home-bauhaus .infobar .bh-search input::-webkit-search-results-button,
+body.home-bauhaus .infobar .bh-search input::-webkit-search-results-decoration,
+body.home-bauhaus .infobar .bh-search input::-webkit-inner-spin-button,
+body.home-bauhaus .infobar .bh-search input::-webkit-outer-spin-button{-webkit-appearance:none;appearance:none;display:none}
+body.home-bauhaus .infobar .bh-search input::-ms-clear,
+body.home-bauhaus .infobar .bh-search input::-ms-reveal{display:none;width:0;height:0}
+body.home-bauhaus .infobar .bh-search input[type=search]{-moz-appearance:textfield}
+/* ---------- Buscador: el panel no tiene barra de desplazamiento propia ---------- */
+body.home-bauhaus .infobar .bh-search{overflow:visible;max-height:none;box-shadow:none;border:0;background:none}
+/* ---------- Ancho fluido en cualquier zoom: el contenido ocupa toda la ventana ---------- */
+body.home-bauhaus{width:100%;max-width:100%}
+body.home-bauhaus > main,
+body.home-bauhaus > header,
+body.home-bauhaus > footer,
+body.home-bauhaus > .infobar{width:100%;max-width:100%;box-sizing:border-box;margin-left:0;margin-right:0}
+/* ---------- Formulario = toda la caja derecha del hero (móvil y escritorio) ---------- */
+body.home-bauhaus .hero-right{background:var(--bh-turquesa);padding:0}
+body.home-bauhaus .hero-right .enroll{width:100%;max-width:100%;margin:0;box-shadow:none;border:0;border-top:12px solid var(--bh-azafran);padding:28px 20px 32px}
+@media (min-width:1024px){
+  body.home-bauhaus .hero-right .enroll{padding:18px 48px}
+}
+/* ---------- Tarjetas de servicios: textos en blanco (prueba) ---------- */
+body.home-bauhaus .feature-card .feature-title,
+body.home-bauhaus .feature-card .feature-desc,
+body.home-bauhaus .feature-card .feature-price,
+body.home-bauhaus .feature-card .feature-more{color:#fff}
+/* ---------- Botones: mismo formato en toda la página (WhatsApp del menú y "Reservar mi lugar") ---------- */
+body.home-bauhaus .bar-cta,
+body.home-bauhaus .btn.send{
+  background:var(--bh-rojo)!important;
+  color:#fff!important;
+  border:2px solid var(--bh-chocolate)!important;
+  box-shadow:4px 4px 0 var(--bh-chocolate)!important;
+  font-family:var(--bh-font);
+  font-weight:700;
+  font-size:.875rem;
+  letter-spacing:.05em;
+  text-transform:uppercase;
+  border-radius:0;
+}
+body.home-bauhaus .bar-cta{padding:14px 22px;min-height:0}
+@media(min-width:1024px){body.home-bauhaus .bar-cta{display:inline-flex}}
+@media(max-width:1023px){body.home-bauhaus .bar-cta{display:none!important}}
+@media(max-width:1023px){body.home-bauhaus .bar-cta{display:none!important}}
+body.home-bauhaus .bar-cta:hover,
+body.home-bauhaus .btn.send:hover{background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important}
+body.home-bauhaus .hero-cta .btn-secondary{margin-left:0}
+/* ---------- Botones de WhatsApp: verdes en toda la página ---------- */
+body.home-bauhaus .bar-cta,
+body.home-bauhaus a.btn[href*="wa.me"],
+body.home-bauhaus .btn.wa{
+  background:#25D366!important;
+  color:var(--bh-chocolate)!important;
+  border:2px solid var(--bh-chocolate)!important;
+  box-shadow:4px 4px 0 var(--bh-chocolate)!important;
+}
+body.home-bauhaus .bar-cta:hover,
+body.home-bauhaus a.btn[href*="wa.me"]:hover,
+body.home-bauhaus .btn.wa:hover{background:#25D366!important;color:var(--bh-chocolate)!important}
+/* ---------- El taller: lista a la izquierda y mapa de Google a la derecha ---------- */
+body.home-bauhaus .benefits-layout{max-width:1280px;margin:0 auto 40px;display:grid;grid-template-columns:1fr;gap:32px;align-items:stretch}
+body.home-bauhaus .benefits-layout .benefits-list{max-width:none;margin:0;grid-template-columns:1fr}
+body.home-bauhaus .bh-map{position:relative;min-height:380px;border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);background:var(--bh-marfil);overflow:hidden}
+body.home-bauhaus .bh-map iframe{position:absolute;inset:0;width:100%;height:100%;display:block}
+@media (min-width:1024px){
+  body.home-bauhaus .benefits-layout{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+  body.home-bauhaus .bh-map{min-height:460px}
+}
+/* ---------- Todo incluido: cajas rectas y fondo plano (sin puntos) ---------- */
+body.home-bauhaus .process{background-image:none!important;background-color:var(--bh-arena)!important}
+body.home-bauhaus .process-step,
+body.home-bauhaus .process-step:nth-child(n),
+body.home-bauhaus .process-step:hover{transform:none!important}
+/* ---------- Amarillo de la paleta: #F2B705 (también iconos mostaza) ---------- */
+body.home-bauhaus{--mustard:#F2B705}
+
+/* ---------- Turquesa de la paleta: #00B8C4 ---------- */
+body.home-bauhaus{--bh-turquesa:#00B8C4}
+
+/* ---------- Tarjetas de servicios: texto en el mismo oscuro de la caja; enlace siempre abajo a la derecha ---------- */
+body.home-bauhaus .feature-card .feature-title,
+body.home-bauhaus .feature-card .feature-desc,
+body.home-bauhaus .feature-card .feature-price,
+body.home-bauhaus .feature-card .feature-more{color:var(--bh-chocolate)!important}
+body.home-bauhaus .feature-foot{flex-wrap:nowrap;align-items:flex-end}
+body.home-bauhaus .feature-foot .feature-price{flex:1 1 auto;min-width:0;text-align:left}
+body.home-bauhaus .feature-more{margin-left:auto;text-align:right;flex:0 0 auto}
+/* ---------- Texto del hero en bloque, como la etiqueta superior ---------- */
+body.home-bauhaus .hero-subtext{display:inline-block;background:var(--bh-chocolate);color:var(--bh-marfil);padding:14px 18px;max-width:600px;font-size:1rem;font-weight:500;line-height:1.5;margin-bottom:28px}
+/* ---------- Sección "¿Qué podés hacer en el taller?": rojo #C94F36 solo aquí ---------- */
+
+/* ---------- Texto del hero con el mismo formato que los botones ---------- */
+body.home-bauhaus .hero-subtext{background:#fff;color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:16px 20px;font-weight:600}
+/* ---------- Etiqueta del hero en turquesa ---------- */
+body.home-bauhaus .hero-label{background:#00B8C4;color:var(--bh-chocolate)}
+/* ---------- Etiqueta del hero: misma caja que el texto de presentación (fondo turquesa) ---------- */
+body.home-bauhaus .hero-label{background:#00B8C4;color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:16px 20px;font-weight:700;margin-bottom:24px}
+/* ---------- Título del hero en blanco ---------- */
+body.home-bauhaus .hero h1{color:#fff}
+/* ---------- Título del hero: blanco con sombra negra dura (como la referencia) ---------- */
+body.home-bauhaus .hero h1{color:#fff;text-shadow:4px 4px 0 #382016}
+/* ---------- Etiqueta del hero: amarillo de la página y más baja ---------- */
+body.home-bauhaus .hero-label{background:#F2B705;padding:8px 16px;line-height:1.2;margin-bottom:20px}
+/* ---------- Texto del hero: mismo beige claro que el menú principal ---------- */
+body.home-bauhaus .hero-subtext{background:var(--bh-marfil)}
+/* ---------- Títulos de sección: 30 % más pequeños ---------- */
+body.home-bauhaus .section-title{font-size:1.75rem}
+@media (min-width:768px){body.home-bauhaus .section-title{font-size:2.1rem}}
+@media (min-width:1024px){body.home-bauhaus .section-title{font-size:2.8rem}}
+body.home-bauhaus .h2{font-size:clamp(1.33rem,3.2vw,2.38rem)}
+body.home-bauhaus .split h2{font-size:1.4rem}
+body.home-bauhaus .cta h2{font-size:1.75rem}
+/* ---------- Video del hero: filtro oscuro al 20 % y título sin sombra ---------- */
+body.home-bauhaus .hero-left::before{background:rgba(56,32,22,.2)}
+body.home-bauhaus .hero h1{text-shadow:none}
+/* ---------- Filtro oscuro del video del hero: 40 % ---------- */
+body.home-bauhaus .hero-left::before{background:rgba(56,32,22,.4)}
+/* ---------- El taller: barrios y enlaces dentro del bloque rojo ---------- */
+body.home-bauhaus .bh-zonas{max-width:1280px;margin:0 auto 32px;text-align:center}
+body.home-bauhaus .bh-zonas p{max-width:760px;margin:0 auto 20px;color:#fff}
+body.home-bauhaus .bh-zonas .chips{justify-content:center;margin:0 auto 20px}
+body.home-bauhaus .bh-zonas .links{justify-content:center}
+body.home-bauhaus .bh-zonas .more{color:#fff;border-bottom-color:#fff}
+/* ---------- Tipografía única en toda la portada: Outfit ---------- */
+body.home-bauhaus{--sans:var(--bh-font);--serif:var(--bh-font)}
+body.home-bauhaus *{font-family:var(--bh-font)}
+/* ---------- Fondos alternados de la paleta con figuras geométricas recortadas ---------- */
+body.home-bauhaus .features,
+body.home-bauhaus .process,
+body.home-bauhaus .benefits,
+body.home-bauhaus .blog,
+body.home-bauhaus .reviews-sec,
+body.home-bauhaus .pricing,
+body.home-bauhaus .compare,
+body.home-bauhaus .split,
+body.home-bauhaus .faq-sec,
+body.home-bauhaus .cta{position:relative;overflow:hidden}
+body.home-bauhaus .features > *,
+body.home-bauhaus .process > *,
+body.home-bauhaus .benefits > *,
+body.home-bauhaus .blog > *,
+body.home-bauhaus .reviews-sec > *,
+body.home-bauhaus .pricing > *,
+body.home-bauhaus .compare > *,
+body.home-bauhaus .split > *,
+body.home-bauhaus .faq-sec > *,
+body.home-bauhaus .cta > *{position:relative;z-index:1}
+body.home-bauhaus .features{background:var(--bh-marfil)}
+body.home-bauhaus .features::before{content:"";position:absolute;z-index:0;width:300px;height:300px;border-radius:50%;background:var(--bh-azafran);border:4px solid var(--bh-chocolate);top:-120px;right:-100px}
+body.home-bauhaus .process{background:var(--bh-arena)}
+body.home-bauhaus .process::before{content:"";position:absolute;z-index:0;left:-60px;bottom:-60px;width:0;height:0;border-left:90px solid transparent;border-right:90px solid transparent;border-bottom:160px solid var(--bh-turquesa)}
+body.home-bauhaus .benefits::before{content:"";position:absolute;z-index:0;width:260px;height:260px;border-radius:50%;background:var(--bh-azafran);top:-110px;left:-110px}
+body.home-bauhaus .blog{background:var(--bh-turquesa)}
+body.home-bauhaus .blog::before{content:"";position:absolute;z-index:0;width:280px;height:280px;border-radius:50%;background:var(--bh-pistacho);border:4px solid var(--bh-chocolate);top:60px;right:-120px}
+body.home-bauhaus .blog::after{content:"";position:absolute;z-index:0;width:0;height:0;border-left:70px solid transparent;border-right:70px solid transparent;border-bottom:120px solid var(--bh-chocolate);bottom:-40px;left:40px}
+body.home-bauhaus .reviews-sec{background:var(--bh-marfil)}
+body.home-bauhaus .reviews-sec::before{content:"";position:absolute;z-index:0;width:240px;height:240px;border-radius:50%;background:var(--bh-azafran);border:4px solid var(--bh-chocolate);bottom:-100px;left:-80px}
+body.home-bauhaus .pricing{background:var(--bh-pistacho)}
+body.home-bauhaus .pricing::before{content:"";position:absolute;z-index:0;top:-40px;right:-40px;width:0;height:0;border-left:110px solid transparent;border-right:110px solid transparent;border-top:180px solid var(--bh-rojo)}
+body.home-bauhaus .compare{background:var(--bh-marfil)}
+body.home-bauhaus .compare::before{content:"";position:absolute;z-index:0;width:220px;height:220px;border-radius:50%;background:var(--bh-rojo);border:4px solid var(--bh-chocolate);top:-90px;left:-90px}
+body.home-bauhaus .split.alt{background:var(--bh-arena)}
+body.home-bauhaus .split.alt::before{content:"";position:absolute;z-index:0;width:260px;height:260px;border-radius:50%;background:var(--bh-pistacho);border:4px solid var(--bh-chocolate);bottom:-120px;right:-100px}
+body.home-bauhaus .faq-sec{background:var(--bh-marfil)}
+body.home-bauhaus .faq-sec::before{content:"";position:absolute;z-index:0;width:0;height:0;border-left:80px solid transparent;border-right:80px solid transparent;border-bottom:140px solid var(--bh-azafran);top:-30px;right:60px}
+body.home-bauhaus .cta::before{content:"";position:absolute;z-index:0;width:300px;height:300px;border-radius:50%;background:var(--bh-azafran);border:4px solid var(--bh-chocolate);top:-130px;right:-90px}
+/* ---------- Fotos de las secciones divididas: visibles en escritorio ---------- */
+body.home-bauhaus .split-img{position:relative;height:auto}
+body.home-bauhaus .split-img>img{position:static;inset:auto;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+/* ---------- Blog: fotos arriba y colores en la caja de texto ---------- */
+body.home-bauhaus .blog-image{height:180px;background:var(--bh-arena);padding:0;overflow:hidden}
+body.home-bauhaus .blog-image img{display:block;width:100%;height:100%;object-fit:cover}
+body.home-bauhaus .blog-card .blog-content{background:var(--bh-rojo);color:#fff}
+body.home-bauhaus .blog-card:nth-child(2) .blog-content{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card:nth-child(3) .blog-content{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card:nth-child(4) .blog-content{background:var(--bh-marfil);color:var(--bh-chocolate)}
+/* ---------- Barra de cupos: sin huecos y con colores de disponibilidad ---------- */
+body.home-bauhaus .bh-ticker-track{animation:bh-ticker-4 42s linear infinite}
+@keyframes bh-ticker-4{from{transform:translateX(0)}to{transform:translateX(-25%)}}
+body.home-bauhaus .bh-tick-set{display:inline-flex;align-items:center;white-space:nowrap;padding-right:56px;font-weight:700;font-size:.95rem;color:var(--bh-marfil)}
+body.home-bauhaus .bh-dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:2px solid var(--bh-marfil);margin-right:8px;vertical-align:middle}
+body.home-bauhaus .bh-ok{background:#22C55E}
+body.home-bauhaus .bh-low{background:#F2B705}
+body.home-bauhaus .bh-out{background:#C94F36}
+/* ---------- Puntos de disponibilidad: círculos perfectos (sin el relleno de la barra) ---------- */
+body.home-bauhaus .bh-ticker-track .bh-dot{padding:0;padding-right:0;width:12px;height:12px;min-width:12px;flex:none}
+/* ---------- Opiniones, blog, preguntas y cierre: formato de la referencia en colores Artesana ---------- */
+body.home-bauhaus .reviews{max-width:1280px;margin:0 auto;background:#fff;border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);padding:24px}
+body.home-bauhaus .bh-cat{display:inline-block;background:var(--bh-chocolate);color:var(--bh-marfil);padding:4px 10px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:12px}
+body.home-bauhaus .bh-title{display:block;font-size:1.25rem;font-weight:700;line-height:1.3;color:var(--bh-chocolate)}
+body.home-bauhaus .faq{max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+body.home-bauhaus .faq details{background:#fff;border:4px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);margin:0}
+body.home-bauhaus .faq summary{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;font-weight:700;font-size:1rem;text-transform:uppercase;cursor:pointer;list-style:none;background:#fff;color:var(--bh-chocolate)}
+body.home-bauhaus .faq summary::-webkit-details-marker{display:none}
+body.home-bauhaus .faq summary::after{content:"+";font-size:1.6rem;font-weight:900;line-height:1;margin-left:16px;flex:none}
+body.home-bauhaus .faq details[open] summary::after{content:"–"}
+body.home-bauhaus .faq details[open] summary{background:var(--bh-rojo);color:#fff}
+body.home-bauhaus .faq .ans{background:var(--bh-arena);border-top:4px solid var(--bh-chocolate);padding:20px 24px}
+body.home-bauhaus .faq .ans p{margin:0;color:var(--bh-chocolate)}
+body.home-bauhaus .cta{background:var(--bh-azafran);padding:96px 16px;border-top:4px solid var(--bh-chocolate);color:var(--bh-chocolate)}
+body.home-bauhaus .cta::before{content:"";position:absolute;z-index:0;width:200px;height:200px;border-radius:50%;background:#fff;border:4px solid var(--bh-chocolate);top:-100px;right:-100px}
+body.home-bauhaus .cta::after{content:"";position:absolute;z-index:0;width:150px;height:150px;background:var(--bh-rojo);border:4px solid var(--bh-chocolate);transform:rotate(45deg);bottom:-75px;left:-75px}
+body.home-bauhaus .cta-content{max-width:600px;margin:0 auto;text-align:center;position:relative;z-index:1}
+body.home-bauhaus .cta h2{color:var(--bh-chocolate);margin-bottom:16px}
+body.home-bauhaus .cta p{color:var(--bh-chocolate);font-size:1.1rem;margin-bottom:28px}
+body.home-bauhaus .cta-buttons{display:flex;flex-wrap:wrap;gap:16px;justify-content:center}
+/* ---------- El taller: bloque "Todo incluido" dentro de la sección ---------- */
+body.home-bauhaus .bh-incluye{max-width:1280px;margin:48px auto 0;padding:48px 24px;background:var(--bh-marfil);border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate)}
+body.home-bauhaus .bh-incluye .section-title{margin-bottom:40px}
+/* ---------- El taller: versión corta con texto y mapa ---------- */
+body.home-bauhaus .bh-espacio{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+body.home-bauhaus .bh-espacio .section-title{text-align:center;font-size:2rem;margin-bottom:24px}
+body.home-bauhaus .bh-espacio-text p{color:#fff;font-size:1.05rem;margin-bottom:16px}
+body.home-bauhaus .bh-points{list-style:none;margin:8px 0 24px;padding:0}
+body.home-bauhaus .bh-points li{position:relative;padding-left:30px;margin-bottom:10px;font-weight:700;color:#fff}
+body.home-bauhaus .bh-points li::before{content:"";position:absolute;left:0;top:.42em;width:14px;height:14px;border-radius:50%;background:var(--bh-azafran);border:2px solid var(--bh-chocolate)}
+body.home-bauhaus .bh-espacio-cta{display:flex;flex-wrap:wrap;gap:16px}
+body.home-bauhaus .bh-espacio .bh-map{min-height:340px}
+body.home-bauhaus .bh-incluye .section-title{color:var(--bh-chocolate)}
+@media (min-width:1024px){
+  body.home-bauhaus .bh-espacio{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px}
+  body.home-bauhaus .bh-espacio .bh-map{min-height:460px}
+}
+/* ---------- Sobre Mariana: mismo lenguaje visual que el resto de la portada ---------- */
+body.home-bauhaus .bh-mariana{position:relative;overflow:hidden;background:var(--bh-arena);padding:64px 16px;border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .bh-mariana::before{content:"";position:absolute;z-index:0;width:260px;height:260px;border-radius:50%;background:var(--bh-pistacho);border:4px solid var(--bh-chocolate);bottom:-120px;right:-100px}
+body.home-bauhaus .bh-mariana > *{position:relative;z-index:1}
+body.home-bauhaus .bh-mariana-grid{max-width:1280px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:40px;align-items:center}
+body.home-bauhaus .bh-mariana-photo{border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);background:#fff;overflow:hidden}
+body.home-bauhaus .bh-mariana-photo img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+body.home-bauhaus .bh-mariana-label{display:inline-block;background:var(--bh-chocolate);color:var(--bh-marfil);padding:6px 12px;font-weight:700;text-transform:uppercase;font-size:.75rem;letter-spacing:.05em;margin-bottom:16px}
+body.home-bauhaus .bh-mariana .section-title{text-align:center;font-size:2rem;margin-bottom:12px}
+body.home-bauhaus .bh-role{font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--bh-rojo);margin-bottom:20px}
+body.home-bauhaus .bh-mariana-text p{font-size:1.02rem;margin-bottom:16px;color:var(--bh-chocolate)}
+body.home-bauhaus .bh-facts{list-style:none;margin:24px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+body.home-bauhaus .bh-facts li{padding:14px;border:3px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);font-weight:700;font-size:.85rem;text-transform:uppercase;color:var(--bh-chocolate);background:#fff}
+body.home-bauhaus .bh-facts li:nth-child(1){background:var(--bh-rojo);color:#fff}
+body.home-bauhaus .bh-facts li:nth-child(2){background:var(--bh-turquesa)}
+body.home-bauhaus .bh-facts li:nth-child(3){background:var(--bh-azafran)}
+body.home-bauhaus .bh-facts li:nth-child(4){background:var(--bh-pistacho)}
+@media (min-width:1024px){
+  body.home-bauhaus .bh-mariana-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px}
+}
+/* ---------- Sobre Mariana: etiqueta con el mismo formato de los datos, texto oscuro ---------- */
+body.home-bauhaus .bh-mariana-label{display:inline-block;background:var(--bh-marfil);color:var(--bh-chocolate);border:3px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:14px;font-size:.85rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:16px}
+body.home-bauhaus .bh-facts li:nth-child(1){background:var(--bh-rojo);color:var(--bh-marfil)}
+/* ---------- Planes y precios: colores de la paleta, etiquetas y nota ---------- */
+body.home-bauhaus .plan:nth-child(1){background:var(--bh-turquesa)}
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-azafran)}
+body.home-bauhaus .plan .plan-tag{display:inline-block;background:var(--bh-chocolate);color:#FFFFFF;padding:6px 10px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin-bottom:16px}
+body.home-bauhaus .plan-note{margin:32px auto 0;max-width:1280px;text-align:center;background:var(--bh-marfil);border:3px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:14px 18px;font-weight:700;color:var(--bh-chocolate)}
+/* ---------- Blog: la caja de texto ocupa toda la altura de cada tarjeta ---------- */
+body.home-bauhaus .blog-card{display:flex;flex-direction:column}
+body.home-bauhaus .blog-card .blog-content{flex:1 1 auto;display:block}
+/* ---------- Interlinks: enlaces de texto en lugar de botones de navegación ---------- */
+body.home-bauhaus .interlink{display:inline-block;color:var(--bh-chocolate);font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;border-bottom:3px solid var(--bh-azafran);padding-bottom:2px;margin-top:8px}
+body.home-bauhaus .interlink:hover{color:var(--bh-rojo);border-bottom-color:var(--bh-rojo)}
+body.home-bauhaus .ilink{color:inherit;font-weight:700;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px}
+body.home-bauhaus .ilink:hover{color:var(--bh-rojo)}
+body.home-bauhaus .benefits .interlink{color:#fff;border-bottom-color:#fff}
+body.home-bauhaus .benefits .interlink:hover{color:var(--bh-azafran)}
+body.home-bauhaus .benefits .ilink{color:#fff}
+/* ---------- "Sobre mí" con el mismo estilo que la etiqueta del hero ---------- */
+body.home-bauhaus .bh-mariana-label{display:inline-block;background:#F2B705;color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:8px 16px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.1em;line-height:1.2;margin-bottom:24px}
+/* ---------- Colores de fondo alternados (ninguna sección repite el color de la anterior) ---------- */
+body.home-bauhaus .features{background:var(--bh-marfil)}
+body.home-bauhaus .compare{background:var(--bh-arena)}
+body.home-bauhaus .compare::before{background:var(--bh-rojo)}
+body.home-bauhaus .bh-mariana{background:var(--bh-marfil)}
+body.home-bauhaus .bh-mariana::before{background:var(--bh-pistacho)}
+body.home-bauhaus .pricing{background:var(--bh-pistacho)}
+body.home-bauhaus .blog{background:var(--bh-turquesa)}
+body.home-bauhaus .reviews-sec{background:var(--bh-turquesa)}
+body.home-bauhaus .reviews-sec::before{background:var(--bh-azafran)}
+body.home-bauhaus .faq-sec{background:var(--bh-marfil)}
+body.home-bauhaus .cta{background:var(--bh-azafran)}
+body.home-bauhaus .cta::before{background:#fff}
+body.home-bauhaus .cta::after{background:var(--bh-rojo)}
+
+/* ---------- Preguntas frecuentes: respuesta a todo el ancho y signo visible ---------- */
+body.home-bauhaus .faq .ans{width:100%;max-width:none;box-sizing:border-box;margin:0}
+body.home-bauhaus .faq details{background:#fff}
+body.home-bauhaus .faq details[open] summary::after{color:#fff}
+/* ---------- Cierre: título y figuras con el tamaño de la referencia ---------- */
+body.home-bauhaus .cta h2{font-size:2.5rem;font-weight:900;line-height:.95;text-transform:uppercase}
+@media (min-width:640px){body.home-bauhaus .cta h2{font-size:3rem}}
+body.home-bauhaus .cta::before{width:200px;height:200px;top:-100px;right:-100px}
+body.home-bauhaus .cta::after{width:150px;height:150px;bottom:-75px;left:-75px}
+/* ---------- Intercambio de fondos: Planes (marfil) y Preguntas (pistacho); respuestas en blanco ---------- */
+body.home-bauhaus .pricing{background:var(--bh-marfil)}
+body.home-bauhaus .faq-sec{background:var(--bh-pistacho)}
+body.home-bauhaus .bh-mariana{background:var(--bh-arena)}
+body.home-bauhaus .faq .ans{background:var(--bh-chocolate)}
+body.home-bauhaus .faq .ans p{color:#fff}
+body.home-bauhaus .faq .ans a{color:#fff}
+/* ---------- Figuras geométricas: todas con línea oscura ---------- */
+body.home-bauhaus .pricing::before,
+body.home-bauhaus .faq-sec::before{border:0;clip-path:polygon(50% 0,100% 100%,0 100%);filter:drop-shadow(3px 0 0 var(--bh-chocolate)) drop-shadow(-3px 0 0 var(--bh-chocolate)) drop-shadow(0 3px 0 var(--bh-chocolate)) drop-shadow(0 -3px 0 var(--bh-chocolate))}
+body.home-bauhaus .pricing::before{width:220px;height:180px;top:-40px;right:-40px;background:var(--bh-rojo)}
+body.home-bauhaus .faq-sec::before{width:170px;height:150px;top:-30px;right:60px;background:var(--bh-azafran)}
+body.home-bauhaus .benefits::before{border:4px solid var(--bh-chocolate)}
+/* ---------- El taller: fondo pistacho con texto oscuro (más legible y distinto de Mariana) ---------- */
+body.home-bauhaus .benefits{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .benefits .section-title,
+body.home-bauhaus .bh-espacio-text p,
+body.home-bauhaus .bh-points li,
+body.home-bauhaus .benefits .ilink{color:var(--bh-chocolate)}
+body.home-bauhaus .benefits .interlink{color:var(--bh-chocolate);border-bottom-color:var(--bh-chocolate)}
+body.home-bauhaus .benefits .interlink:hover{color:var(--bh-rojo);border-bottom-color:var(--bh-rojo)}
+body.home-bauhaus .bh-points li::before{background:var(--bh-azafran)}
+/* ---------- El taller: círculo amarillo en la esquina superior derecha ---------- */
+body.home-bauhaus .benefits::before{left:auto;right:-110px;top:-110px}
+/* ---------- Triángulos con línea oscura: capa oscura por fuera y de color por dentro ---------- */
+body.home-bauhaus .pricing::before,
+body.home-bauhaus .faq-sec::before{filter:none;background:var(--bh-chocolate);clip-path:polygon(50% 0,100% 100%,0 100%)}
+body.home-bauhaus .pricing::after,
+body.home-bauhaus .faq-sec::after{content:"";position:absolute;z-index:0;clip-path:polygon(50% 0,100% 100%,0 100%)}
+body.home-bauhaus .pricing::before{width:220px;height:180px;top:-40px;right:-40px}
+body.home-bauhaus .pricing::after{width:204px;height:164px;top:-32px;right:-32px;background:var(--bh-rojo)}
+body.home-bauhaus .faq-sec::before{width:170px;height:150px;top:-30px;right:60px}
+body.home-bauhaus .faq-sec::after{width:154px;height:134px;top:-22px;right:68px;background:var(--bh-azafran)}
+/* ---------- Triángulos: se quitan los bordes de color heredados para que solo se vean las capas ---------- */
+body.home-bauhaus .pricing::before,
+body.home-bauhaus .faq-sec::before{border:0;border-width:0}
+/* ---------- Planes y precios: formato de la referencia (tarjetas blancas, plan destacado en oscuro) ---------- */
+body.home-bauhaus .plan{background:#fff;color:var(--bh-chocolate);border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);padding:32px;display:flex;flex-direction:column}
+body.home-bauhaus .plan.featured{background:#fff}
+body.home-bauhaus .plan:nth-child(1),
+body.home-bauhaus .plan:nth-child(3){background:#fff}
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-chocolate);color:#fff;transform:translateY(-16px)}
+body.home-bauhaus .plan:nth-child(2) .plan-name,
+body.home-bauhaus .plan:nth-child(2) .plan-price,
+body.home-bauhaus .plan:nth-child(2) .plan-unit,
+body.home-bauhaus .plan:nth-child(2) .plan-list li{color:#fff}
+body.home-bauhaus .plan:nth-child(2) .plan-tag{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .plan-price{font-size:3rem;font-weight:900;line-height:1;margin-bottom:8px}
+body.home-bauhaus .plan-unit{margin-bottom:20px}
+body.home-bauhaus .plan-list{margin-bottom:28px;gap:0}
+body.home-bauhaus .plan-list li{padding:14px 0;border-bottom:2px solid var(--bh-chocolate);margin:0;gap:12px}
+body.home-bauhaus .plan-list li:last-child{border-bottom:0}
+body.home-bauhaus .plan:nth-child(2) .plan-list li{border-bottom-color:rgba(255,255,255,.25)}
+body.home-bauhaus .plan .btn{background:var(--bh-rojo)!important;color:#fff!important;margin-top:auto;width:100%}
+body.home-bauhaus .plan .btn:hover{background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important}
+@media (min-width:1024px){body.home-bauhaus .plan:nth-child(2){transform:translateY(-16px)}}
+/* ---------- Figuras: dentro de su sección (no tocan otras) y con línea de grosor uniforme ---------- */
+body.home-bauhaus .features::before{top:40px;right:40px;left:auto;bottom:auto}
+body.home-bauhaus .benefits::before{top:40px;right:40px;left:auto;bottom:auto}
+body.home-bauhaus .blog::before{top:40px;right:40px;left:auto;bottom:auto}
+body.home-bauhaus .blog::after{bottom:40px;left:40px;top:auto;right:auto}
+body.home-bauhaus .reviews-sec::before{bottom:40px;left:40px;top:auto;right:auto}
+body.home-bauhaus .compare::before{top:40px;left:40px;right:auto;bottom:auto}
+body.home-bauhaus .bh-mariana::before{bottom:40px;right:40px;left:auto;top:auto}
+body.home-bauhaus .cta::before{top:40px;right:40px;left:auto;bottom:auto}
+body.home-bauhaus .cta::after{bottom:40px;left:40px;top:auto;right:auto}
+body.home-bauhaus .pricing::before{top:40px;right:40px;left:auto;bottom:auto}
+body.home-bauhaus .pricing::after{top:44px;right:44px;left:auto;bottom:auto;width:212px;height:172px}
+body.home-bauhaus .faq-sec::before{top:40px;right:60px;left:auto;bottom:auto}
+body.home-bauhaus .faq-sec::after{top:44px;right:64px;left:auto;bottom:auto;width:162px;height:142px}
+/* ---------- Opiniones: sin caja, el widget de reseñas va directo sobre el fondo ---------- */
+body.home-bauhaus .reviews{background:none;border:0;box-shadow:none;padding:0}
+/* ---------- Figuras: fuera de las zonas de lectura (se ocultan donde taparían texto o tarjetas) ---------- */
+body.home-bauhaus .blog::before,
+body.home-bauhaus .blog::after,
+body.home-bauhaus .bh-mariana::before,
+body.home-bauhaus .reviews-sec::before,
+body.home-bauhaus .benefits::before,
+body.home-bauhaus .pricing::before,
+body.home-bauhaus .pricing::after{display:none}
+body.home-bauhaus .features::before{width:200px;height:200px;top:40px;right:40px}
+body.home-bauhaus .compare::before{width:150px;height:150px;top:40px;left:40px}
+body.home-bauhaus .faq-sec::before{width:120px;height:106px;top:40px;right:60px}
+body.home-bauhaus .faq-sec::after{width:112px;height:98px;top:44px;right:64px}
+body.home-bauhaus .cta::before{width:150px;height:150px;top:40px;right:40px}
+body.home-bauhaus .cta::after{width:110px;height:110px;bottom:40px;left:40px}
+/* ---------- Opiniones: caja blanca con borde y sombra (como antes) ---------- */
+body.home-bauhaus .reviews{background:#fff;border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);padding:24px}
+/* ---------- Contraste: enlace de opiniones sobre fondo marfil (texto oscuro) ---------- */
+body.home-bauhaus .reviews-cta .more{display:inline-block;background:var(--bh-marfil);color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:10px 16px;border-bottom:2px solid var(--bh-chocolate)}
+body.home-bauhaus .reviews-cta .more:hover{color:var(--bh-rojo)}
+/* ---------- Barra fija: siempre lleva a planes y horarios ---------- */
+body.home-bauhaus{padding-bottom:56px}
+body.home-bauhaus .bh-sticky{position:fixed;left:0;right:0;bottom:0;z-index:95;display:flex;align-items:center;justify-content:center;height:56px;background:var(--bh-turquesa);color:var(--bh-chocolate);border-top:4px solid var(--bh-chocolate);font-weight:700;text-transform:uppercase;letter-spacing:.08em;font-size:.9rem;text-decoration:none}
+body.home-bauhaus .bh-sticky:hover{background:var(--bh-azafran)}
+body.home-bauhaus .bh-sticky:focus-visible{outline:3px solid var(--bh-rojo);outline-offset:-6px}
+body.home-bauhaus .wa-fab{bottom:72px}
+/* ---------- Barra de cupos: 3 estados (sin cupos no se muestra) ---------- */
+body.home-bauhaus .bh-last{background:#F28C28}
+/* ---------- Escritorio: la barra de cupos queda fija justo encima de la barra de planes y horarios ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .bh-sticky{box-sizing:border-box;height:56px}
+  body.home-bauhaus .bh-ticker{position:fixed;left:0;right:0;bottom:56px;height:50px;box-sizing:border-box;z-index:94}
+  body.home-bauhaus .bh-stats{margin-bottom:50px}
+}
+/* ---------- Figuras estáticas en los espacios libres laterales (solo si hay margen, desde 1280 px) ---------- */
+@media (min-width:1280px){
+  body.home-bauhaus .bh-mariana::before{display:block;box-sizing:border-box;top:50%;bottom:auto;right:auto;left:max(8px,calc(50% - 640px - 120px));transform:translateY(-50%);width:90px;height:90px;border-radius:50%;background:var(--bh-pistacho);border:4px solid var(--bh-chocolate)}
+  body.home-bauhaus .reviews-sec::before{display:block;box-sizing:border-box;top:50%;bottom:auto;right:auto;left:max(8px,calc(50% - 640px - 120px));transform:translateY(-50%);width:90px;height:90px;border-radius:50%;background:var(--bh-azafran);border:4px solid var(--bh-chocolate)}
+  body.home-bauhaus .blog::after{display:block;top:50%;bottom:auto;right:auto;left:max(8px,calc(50% - 640px - 120px));transform:translateY(-50%);width:0;height:0;border-left:50px solid transparent;border-right:50px solid transparent;border-bottom:90px solid var(--bh-chocolate);border-top:0}
+  body.home-bauhaus .pricing::before{display:block;box-sizing:border-box;top:50%;bottom:auto;left:auto;right:max(8px,calc(50% - 640px - 120px));transform:translateY(-50%);width:90px;height:90px;clip-path:none;filter:none;border-radius:0;background:var(--bh-rojo);border:4px solid var(--bh-chocolate)}
+}
+/* ---------- Barra de cupos en su sitio (debajo de la franja amarilla); barra de planes aparece tras el primer scroll ---------- */
+body.home-bauhaus .bh-ticker{position:relative;left:auto;right:auto;bottom:auto;height:46px;z-index:auto}
+@media (min-width:1024px){
+  body.home-bauhaus .bh-ticker{position:relative;bottom:auto;height:46px;z-index:auto}
+  body.home-bauhaus .bh-stats{margin-bottom:0}
+}
+body.home-bauhaus .bh-sticky{transform:translateY(100%);transition:transform .3s ease}
+body.home-bauhaus .bh-sticky.is-on{transform:none}
+/* ---------- Móvil: sin figuras geométricas decorativas ---------- */
+@media (max-width:767px){
+  body.home-bauhaus .features::before,
+  body.home-bauhaus .benefits::before,
+  body.home-bauhaus .blog::before,
+  body.home-bauhaus .blog::after,
+  body.home-bauhaus .reviews-sec::before,
+  body.home-bauhaus .compare::before,
+  body.home-bauhaus .pricing::before,
+  body.home-bauhaus .pricing::after,
+  body.home-bauhaus .faq-sec::before,
+  body.home-bauhaus .faq-sec::after,
+  body.home-bauhaus .bh-mariana::before,
+  body.home-bauhaus .cta::before,
+  body.home-bauhaus .cta::after,
+  body.home-bauhaus .feature-decorator{display:none!important}
+}
+/* ---------- Móvil: accesos directos visibles bajo el buscador ---------- */
+@media (max-width:767px){
+  body.home-bauhaus .infobar-in{flex-wrap:wrap;gap:8px;padding-top:8px;padding-bottom:8px}
+  body.home-bauhaus .infobar .bh-search{max-width:none;width:100%}
+  body.home-bauhaus .infobar .shortcuts{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;width:100%;margin-left:0}
+  body.home-bauhaus .infobar .shortcuts a{font-size:.8rem}
+}
+/* ---------- Hero: texto y formulario alineados al mismo margen que la cabecera (1200 px) ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .hero-left{padding:48px 40px 48px max(16px, calc((100vw - 1200px) / 2))}
+  body.home-bauhaus .hero-copy{max-width:none;margin:0}
+  body.home-bauhaus .hero-right{background:var(--bh-turquesa);padding:40px max(16px, calc((100vw - 1200px) / 2)) 40px 40px;min-height:0}
+  body.home-bauhaus .hero-right .enroll{height:auto;min-height:0;width:100%}
+}
+@media (min-width:1024px) and (max-width:1279px){
+  body.home-bauhaus .hero-left{padding:48px 32px}
+  body.home-bauhaus .hero-right{padding:40px 32px}
+}
+/* ---------- Formulario sin fondo: ocupa el bloque derecho y respeta los márgenes de la página ---------- */
+body.home-bauhaus .hero-right .enroll{background:transparent;box-shadow:none;border:0;border-top:12px solid var(--bh-azafran);padding:24px 0 0;margin:0;max-width:none}
+/* ---------- Bloque del formulario sobre el fondo de la página (sin turquesa) ---------- */
+body.home-bauhaus .hero-right{background:var(--bh-marfil)}
+body.home-bauhaus .hero-right .field input,
+body.home-bauhaus .hero-right .field select{background:#fff}
+/* ---------- Formulario: ocupa toda la altura del bloque derecho del hero ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .hero-right{display:flex;flex-direction:column;justify-content:stretch}
+  body.home-bauhaus .hero-right .enroll{flex:1 1 auto;height:auto;min-height:100%;display:flex;flex-direction:column;justify-content:center}
+}
+/* ---------- Formulario: sin la línea amarilla superior ---------- */
+body.home-bauhaus .hero-right .enroll{border-top:0;padding-top:0}
+/* ---------- Formulario: espacio bajo el título ---------- */
+body.home-bauhaus .hero-right .enroll h2{margin-bottom:24px}
+/* ---------- Escritorio: figuras cortadas en la esquina de su sección, como en la referencia ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .features::before{top:-120px;right:-100px;bottom:auto;left:auto;width:300px;height:300px}
+  body.home-bauhaus .compare::before{top:-90px;left:-90px;bottom:auto;right:auto;width:220px;height:220px}
+  body.home-bauhaus .faq-sec::before{top:-30px;right:60px;bottom:auto;left:auto;width:170px;height:150px}
+  body.home-bauhaus .faq-sec::after{top:-22px;right:68px;bottom:auto;left:auto;width:154px;height:134px}
+  body.home-bauhaus .cta::before{top:-100px;right:-100px;bottom:auto;left:auto;width:200px;height:200px}
+  body.home-bauhaus .cta::after{bottom:-75px;left:-75px;top:auto;right:auto;width:150px;height:150px}
+}
+/* ---------- Blog: formato de la referencia (cuerpo blanco, categoría y título oscuros) ---------- */
+body.home-bauhaus .blog-card .blog-content,
+body.home-bauhaus .blog-card:nth-child(n) .blog-content{background:#fff;color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card .bh-title{color:var(--bh-chocolate)}
+body.home-bauhaus .blog-card{border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate)}
+/* ---------- Triángulo de preguntas: línea de 4 px igual en base y lados ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .faq-sec::before{top:-30px;right:60px;width:170px;height:150px}
+  body.home-bauhaus .faq-sec::after{top:-26px;right:64px;width:162px;height:142px}
+}
+/* ---------- Fondos según la versión "ADB ANTIGRAVITY" + foto de Mariana redonda ---------- */
+body.home-bauhaus .features{background:var(--bh-arena)}
+body.home-bauhaus .compare{background:var(--bh-marfil)}
+body.home-bauhaus .benefits{background:var(--bh-pistacho)}
+body.home-bauhaus .bh-mariana{background:var(--bh-marfil)}
+body.home-bauhaus .pricing{background:var(--bh-turquesa)}
+body.home-bauhaus .blog{background:var(--bh-arena)}
+body.home-bauhaus .reviews-sec{background:var(--bh-turquesa)}
+body.home-bauhaus .faq-sec{background:var(--bh-marfil)}
+body.home-bauhaus .cta{background:#C94F36;color:var(--bh-marfil)}
+body.home-bauhaus .cta h2,
+body.home-bauhaus .cta p{color:var(--bh-marfil)}
+body.home-bauhaus .cta .btn-primary{background:var(--bh-chocolate);color:var(--bh-marfil)}
+body.home-bauhaus .cta::before{background:var(--bh-marfil)}
+body.home-bauhaus .cta::after{background:var(--bh-azafran)}
+body.home-bauhaus .bh-mariana-photo{border-radius:50%;aspect-ratio:1;overflow:hidden}
+body.home-bauhaus .bh-mariana-photo img{height:100%;aspect-ratio:1;object-fit:cover}
+/* ---------- Menú de servicios: "Clases de cerámica" como principal y el resto como submenú ---------- */
+body.home-bauhaus .drop a + a,
+body.home-bauhaus .sub a + a{padding-left:28px}
+/* ---------- Blog: carrusel con todos los posts (flechas y deslizar) ---------- */
+body.home-bauhaus .bh-carousel{position:relative;max-width:1280px;margin:0 auto;display:flex;align-items:center;gap:12px}
+body.home-bauhaus .bh-track{flex:1;display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:8px 4px 16px;min-width:0}
+body.home-bauhaus .bh-track::-webkit-scrollbar{display:none}
+body.home-bauhaus .bh-track .blog-card{flex:0 0 82%;scroll-snap-align:start}
+@media (min-width:640px){body.home-bauhaus .bh-track .blog-card{flex-basis:calc(50% - 12px)}}
+@media (min-width:1024px){body.home-bauhaus .bh-track .blog-card{flex-basis:calc(33.333% - 16px)}}
+body.home-bauhaus .bh-car-btn{flex:none;width:48px;height:48px;border:3px solid var(--bh-chocolate);background:var(--bh-marfil);color:var(--bh-chocolate);font-size:1.6rem;font-weight:900;line-height:1;box-shadow:4px 4px 0 var(--bh-chocolate);cursor:pointer;padding:0}
+body.home-bauhaus .bh-car-btn:hover{background:var(--bh-azafran)}
+body.home-bauhaus .bh-car-btn:focus-visible{outline:3px solid var(--bh-rojo);outline-offset:3px}
+@media (max-width:639px){body.home-bauhaus .bh-car-btn{width:40px;height:40px;font-size:1.3rem}}
+/* ---------- Barra superior de escritorio: más alta, con buscador y accesos más cómodos ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .infobar-in{min-height:64px;padding-top:12px;padding-bottom:12px}
+  body.home-bauhaus .infobar .bh-search input{height:40px}
+  body.home-bauhaus .bh-search-btn{height:36px}
+  body.home-bauhaus .infobar .shortcuts a{font-size:.95rem}
+}
+/* ---------- Texto del hero: sin caja y en amarillo ---------- */
+body.home-bauhaus .hero-subtext{background:none;border:0;box-shadow:none;padding:0;color:var(--bh-azafran);font-weight:600}
+/* ---------- Texto del hero en beige (arena de la paleta) ---------- */
+body.home-bauhaus .hero-subtext{color:var(--bh-arena)}
+/* ---------- Texto del hero en blanco ---------- */
+body.home-bauhaus .hero-subtext{color:#fff}
+/* ---------- Filtro oscuro del video del hero: 60 % ---------- */
+body.home-bauhaus .hero-left::before{background:rgba(56,32,22,.6)}
+/* ---------- Título del hero en beige ---------- */
+body.home-bauhaus .hero h1{color:var(--bh-arena)}
+/* ---------- Título del hero en marfil #FFF7E8 ---------- */
+body.home-bauhaus .hero h1{color:#FFF7E8}
+/* ---------- Título del hero: interlineado más abierto para que no se tapen las tildes ---------- */
+body.home-bauhaus .hero h1{line-height:1.08}
+/* ---------- Cierre: botón de reservar en amarillo ---------- */
+body.home-bauhaus .cta .btn-primary{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .cta .btn-primary:hover{background:var(--bh-marfil);color:var(--bh-chocolate)}
+/* ---------- Planes: plan destacado en amarillo con texto oscuro ---------- */
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .plan-name,
+body.home-bauhaus .plan:nth-child(2) .plan-price,
+body.home-bauhaus .plan:nth-child(2) .plan-unit,
+body.home-bauhaus .plan:nth-child(2) .plan-list li{color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .plan-list li{border-bottom-color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .plan-tag{background:var(--bh-chocolate);color:#FFFFFF}
+/* ---------- Preguntas frecuentes: respuesta en amarillo con texto oscuro ---------- */
+body.home-bauhaus .faq .ans{background:var(--bh-azafran)}
+body.home-bauhaus .faq .ans p,
+body.home-bauhaus .faq .ans a{color:var(--bh-chocolate)}
+/* ---------- Móvil: el formulario respira con márgenes laterales y espacio arriba y abajo ---------- */
+@media (max-width:1023px){
+  body.home-bauhaus .hero-right{padding:32px 20px 40px}
+  body.home-bauhaus .hero-right .enroll{padding:0}
+}
+/* ---------- Planes en móvil: carrusel que se desliza ---------- */
+@media (max-width:1023px){
+  body.home-bauhaus .pricing-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:8px 4px 20px;scrollbar-width:none}
+  body.home-bauhaus .pricing-grid::-webkit-scrollbar{display:none}
+  body.home-bauhaus .pricing-grid .plan{flex:0 0 84%;scroll-snap-align:center;transform:none}
+  body.home-bauhaus .pricing-grid .plan:nth-child(2){transform:none}
+}
+/* ---------- Planes en móvil: arrastrar o usar las flechas ---------- */
+body.home-bauhaus .bh-car-planes{max-width:none}
+@media (max-width:1023px){
+  body.home-bauhaus .pl-track{display:flex;overflow-x:auto;scroll-snap-type:x proximity;scroll-behavior:smooth;gap:20px;padding:8px 4px 20px;scrollbar-width:none;flex:1;min-width:0;-webkit-overflow-scrolling:touch;touch-action:pan-x}
+  body.home-bauhaus .pl-track::-webkit-scrollbar{display:none}
+  body.home-bauhaus .pl-track .plan{flex:0 0 84%;scroll-snap-align:center;transform:none}
+  body.home-bauhaus .bh-car-planes{display:flex;align-items:center;gap:8px}
+}
+/* Servicios en carrusel hasta 1023 px (tarjetas deslizables con flechas); desde 1024 px, cuadrícula */
+@media (max-width:1023px){
+  body.home-bauhaus .bh-car-serv{display:flex;align-items:center;gap:8px}
+  body.home-bauhaus .bh-car-serv .serv-track{display:flex;flex:1;min-width:0;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:8px 4px 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x}
+  body.home-bauhaus .bh-car-serv .serv-track::-webkit-scrollbar{display:none}
+  body.home-bauhaus .bh-car-serv .feature-card{flex:0 0 86%;scroll-snap-align:center;min-width:0}
+}
+/* Servicios en carrusel hasta 1023 px (tarjetas deslizables con flechas); desde 1024 px, cuadrícula */
+@media (max-width:1023px){
+  body.home-bauhaus .bh-car-serv{display:flex;align-items:center;gap:8px}
+  body.home-bauhaus .bh-car-serv .serv-track{display:flex;flex:1;min-width:0;overflow-x:auto;scroll-snap-type:x mandatory;gap:20px;padding:8px 4px 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch;touch-action:pan-x}
+  body.home-bauhaus .bh-car-serv .serv-track::-webkit-scrollbar{display:none}
+  body.home-bauhaus .bh-car-serv .feature-card{flex:0 0 86%;scroll-snap-align:center;min-width:0}
+}
+@media (min-width:1024px){
+  body.home-bauhaus .bh-car-m{display:none}
+  body.home-bauhaus .pl-track{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;padding:0;overflow:visible}
+}
+/* ---------- Preguntas frecuentes: respuesta abierta en arena #FFF7E8 ---------- */
+body.home-bauhaus .faq .ans{background:#FFF7E8}
+/* ---------- Blog: interlink "Leer la guía" al pie de cada tarjeta ---------- */
+body.home-bauhaus .bh-more{display:block;background:#fff;padding:0 24px 24px}
+body.home-bauhaus .bh-more .interlink{color:var(--bh-chocolate)}
+/* ---------- Servicios: tarjetas que eran rojas ahora en pistacho ---------- */
+body.home-bauhaus .feature-card:nth-child(3n+1){background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-price{color:var(--bh-chocolate)}
+/* ---------- Servicios: solo el enlace de texto es clicable; tarjetas verdes en #C94F36 ---------- */
+body.home-bauhaus .feature-title a::after{content:none}
+body.home-bauhaus .feature-card:nth-child(3n+1){background:#C94F36;color:var(--bh-marfil)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-price{color:var(--bh-marfil)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-title a{color:var(--bh-marfil)}
+/* ---------- Servicios: fondo #C94F36; tarjetas verdes; interlink al pie de cada tarjeta ---------- */
+body.home-bauhaus .features{background:#C94F36}
+body.home-bauhaus .features .section-title{color:var(--bh-marfil)}
+body.home-bauhaus .feature-card:nth-child(3n+1){background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-price,
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-title a{color:var(--bh-chocolate)}
+body.home-bauhaus .feature-foot .interlink{color:inherit;border-bottom-color:currentColor}
+/* ---------- Triángulo de preguntas: trazo de 4 px uniforme (imagen vectorial) ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .faq-sec::before{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 170 150'%3E%3Cpolygon points='85,2 168,148 2,148' fill='%23F2B705' stroke='%23382016' stroke-width='4' stroke-linejoin='miter'/%3E%3C/svg%3E") no-repeat center/100% 100%;background-color:transparent;border:0;clip-path:none;filter:none;width:170px;height:150px;top:-30px;right:60px}
+  body.home-bauhaus .faq-sec::after{display:none}
+}
+/* ---------- Servicios: fondo #FFF7E8 con título oscuro ---------- */
+body.home-bauhaus .features{background:#FFF7E8}
+body.home-bauhaus .features .section-title{color:var(--bh-chocolate)}
+/* ---------- El taller: fondo #FFF7E8 ---------- */
+body.home-bauhaus .benefits{background:#FFF7E8;color:var(--bh-chocolate)}
+/* ---------- Orden de fondos (desktop y móvil): ninguna sección repite el fondo de la anterior ---------- */
+body.home-bauhaus .hero{background:var(--bh-marfil)}
+body.home-bauhaus .bh-stats{background:var(--bh-azafran)}
+body.home-bauhaus .features{background:var(--bh-arena)}
+body.home-bauhaus .compare{background:var(--bh-marfil)}
+body.home-bauhaus .benefits{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+body.home-bauhaus .bh-mariana{background:var(--bh-marfil)}
+body.home-bauhaus .pricing{background:var(--bh-turquesa)}
+body.home-bauhaus .blog{background:var(--bh-arena)}
+body.home-bauhaus .reviews-sec{background:var(--bh-turquesa)}
+body.home-bauhaus .faq-sec{background:var(--bh-marfil)}
+body.home-bauhaus .cta{background:#C94F36;color:var(--bh-marfil)}
+/* ---------- El taller: fondo azafrán (el pistacho no se usa como fondo de sección) ---------- */
+body.home-bauhaus .benefits{background:var(--bh-azafran);color:var(--bh-chocolate)}
+/* ---------- Fondos alternados marfil y arena (el cierre queda en rojo arcilla) ---------- */
+body.home-bauhaus .hero{background:var(--bh-marfil)}
+body.home-bauhaus .bh-stats{background:var(--bh-arena)}
+body.home-bauhaus .features{background:var(--bh-marfil)}
+body.home-bauhaus .compare{background:var(--bh-arena)}
+body.home-bauhaus .benefits{background:var(--bh-marfil);color:var(--bh-chocolate)}
+body.home-bauhaus .bh-mariana{background:var(--bh-arena)}
+body.home-bauhaus .pricing{background:var(--bh-marfil)}
+body.home-bauhaus .blog{background:var(--bh-arena)}
+body.home-bauhaus .reviews-sec{background:var(--bh-marfil)}
+body.home-bauhaus .faq-sec{background:var(--bh-arena)}
+body.home-bauhaus .cta{background:#C94F36;color:var(--bh-marfil)}
+/* ---------- Plan destacado (amarillo): botón en turquesa con texto oscuro ---------- */
+body.home-bauhaus .plan:nth-child(2) .btn{background:var(--bh-turquesa)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .btn:hover{background:var(--bh-marfil)!important;color:var(--bh-chocolate)!important}
+/* ---------- Franja de cifras: azafrán (excepción a la alternancia) ---------- */
+body.home-bauhaus .bh-stats{background:var(--bh-azafran)}
+/* ---------- Nota de seña en los planes: azafrán ---------- */
+body.home-bauhaus .plan-note{background:var(--bh-azafran)}
+/* ---------- Blog: cajas de artículo en pistacho, turquesa y azafrán (se repite) ---------- */
+body.home-bauhaus .blog-card{background:var(--bh-pistacho)}
+body.home-bauhaus .blog-card:nth-child(2){background:var(--bh-turquesa)}
+body.home-bauhaus .blog-card:nth-child(3){background:var(--bh-azafran)}
+body.home-bauhaus .blog-card:nth-child(4){background:var(--bh-pistacho)}
+body.home-bauhaus .blog-card .blog-content,
+body.home-bauhaus .blog-card .bh-more{background:transparent}
+body.home-bauhaus .blog-card .blog-content{color:var(--bh-chocolate)}
+/* ---------- Blog: borde chocolate visible en todas las tarjetas ---------- */
+body.home-bauhaus .blog-card{border:4px solid var(--bh-chocolate)}
+body.home-bauhaus .blog-card .blog-image{border-bottom:4px solid var(--bh-chocolate)}
+
+/* ---------- Servicios: mismo estilo que el blog (texto sobre blanco y franja de color abajo) ---------- */
+body.home-bauhaus .feature-card{background:#FFFFFF;color:var(--bh-chocolate);padding:0 0 0}
+body.home-bauhaus .feature-card .feature-title,
+body.home-bauhaus .feature-card .feature-title a,
+body.home-bauhaus .feature-card .feature-desc{color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card .feature-title{margin:20px 24px 12px}
+body.home-bauhaus .feature-card .feature-desc{margin:0 24px 16px}
+body.home-bauhaus .feature-foot{margin:auto 0 0;padding:18px 24px 22px;border-top:0;background:var(--bh-pistacho);color:var(--bh-chocolate);flex-wrap:wrap}
+body.home-bauhaus .feature-card:nth-child(3n+2) .feature-foot{background:var(--bh-turquesa)}
+body.home-bauhaus .feature-card:nth-child(3n) .feature-foot{background:var(--bh-azafran)}
+body.home-bauhaus .feature-foot .feature-price,
+body.home-bauhaus .feature-foot .feature-more,
+body.home-bauhaus .feature-foot .interlink{color:var(--bh-chocolate)}
+body.home-bauhaus .feature-foot .interlink{border-bottom-color:var(--bh-chocolate)}
+body.home-bauhaus .feature-photo{margin:0 0 0;border-bottom:4px solid var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+1){background:#FFFFFF}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-price{color:var(--bh-chocolate)}
+body.home-bauhaus .feature-card:nth-child(3n+1) .feature-title a{color:var(--bh-chocolate)}
+/* ---------- Servicios: todas las tarjetas con cuerpo blanco y franja de color abajo ---------- */
+body.home-bauhaus .features .feature-card:nth-child(n){background:#FFFFFF}
+/* ---------- Plan destacado: caja pistacho y botón azafrán ---------- */
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-pistacho)}
+body.home-bauhaus .plan:nth-child(2) .btn{background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .btn:hover{background:var(--bh-marfil)!important;color:var(--bh-chocolate)!important}
+/* ---------- Blog: subrayado del enlace en chocolate (visible sobre cualquier color) ---------- */
+body.home-bauhaus .bh-more .interlink{border-bottom-color:var(--bh-chocolate)}
+/* ---------- Servicios: mismo formato exacto que el blog ---------- */
+body.home-bauhaus .features .feature-decorator{display:none}
+body.home-bauhaus .features .feature-card{border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate)}
+body.home-bauhaus .features .bh-cat{display:inline-block;background:var(--bh-chocolate);color:var(--bh-marfil);padding:4px 10px;font-size:.75rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;margin:24px 24px 12px}
+body.home-bauhaus .features .feature-title{text-transform:none;font-size:1.25rem;font-weight:700;line-height:1.3;margin:0 24px 12px}
+body.home-bauhaus .features .feature-desc{font-size:.95rem;margin:0 24px 12px}
+body.home-bauhaus .features .bh-price-body{display:block;margin:0 24px 24px;font-size:.9rem;font-weight:700;color:var(--bh-chocolate)}
+body.home-bauhaus .features .feature-foot{justify-content:flex-start;padding:14px 24px 16px;flex-wrap:nowrap}
+body.home-bauhaus .features .feature-foot .interlink{font-size:.8rem;font-weight:700;margin-top:0}
+/* ---------- Plan destacado: caja turquesa ---------- */
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-turquesa)}
+/* ---------- Servicios: la descripción toma el formato de título; la etiqueta muestra el título ---------- */
+body.home-bauhaus .features .bh-desc-title{font-size:1.25rem;font-weight:700;line-height:1.3;color:var(--bh-chocolate);margin:0 24px 12px}
+/* ---------- Servicios: precio destacado ---------- */
+body.home-bauhaus .features .bh-price-body{font-size:1.6rem;font-weight:900;line-height:1.1;margin:4px 24px 20px;color:var(--bh-chocolate)}
+/* ---------- Cabecera: fondo marfil #FFF7E8 ---------- */
+body.home-bauhaus .site-header,
+body.home-bauhaus .site-header .bar,
+body.home-bauhaus .site-header .menu,
+body.home-bauhaus .site-header .search{background:#FFF7E8!important}
+/* ---------- Barra superior, buscador y formulario en marfil #FFF7E8 ---------- */
+body.home-bauhaus .infobar .bh-search input{background:#FFF7E8!important;border-color:#FFF7E8!important}
+body.home-bauhaus .infobar a,
+body.home-bauhaus .infobar .shortcuts a{color:#FFF7E8!important}
+body.home-bauhaus .hero-right{background:#FFF7E8!important}
+body.home-bauhaus .hero-right .field input,
+body.home-bauhaus .hero-right .field select{background:#FFF7E8!important}
+/* ---------- Buscador: sin borde visible ---------- */
+body.home-bauhaus .infobar .bh-search input{border:0!important}
+/* ---------- Campos del formulario en blanco ---------- */
+body.home-bauhaus .hero-right .field input,
+body.home-bauhaus .hero-right .field select{background:#FFFFFF!important}
+/* ---------- Buscador: fondo blanco y borde chocolate ---------- */
+body.home-bauhaus .infobar .bh-search input{background:#FFFFFF!important;border:2px solid var(--bh-chocolate)!important}
+/* ---------- Accesos de la barra superior en blanco ---------- */
+body.home-bauhaus .infobar .shortcuts a{color:#FFFFFF!important}
+/* ---------- Barra de cupos: texto en blanco ---------- */
+body.home-bauhaus .bh-tick-set{color:#FFFFFF}
+/* ---------- Tabla comparativa: primera columna turquesa y encabezados en blanco ---------- */
+body.home-bauhaus .tablewrap tbody th{background:var(--bh-turquesa)}
+body.home-bauhaus .tablewrap thead th{color:#FFFFFF}
+/* ---------- Puntos de la lista de El taller: rojo ladrillo ---------- */
+body.home-bauhaus .bh-points li::before{background:#C94F36}
+/* ---------- Plan destacado: caja azafrán y botón rojo ladrillo ---------- */
+body.home-bauhaus .plan:nth-child(2){background:var(--bh-azafran)}
+body.home-bauhaus .plan:nth-child(2) .plan-name,
+body.home-bauhaus .plan:nth-child(2) .plan-price,
+body.home-bauhaus .plan:nth-child(2) .plan-unit,
+body.home-bauhaus .plan:nth-child(2) .plan-list li{color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .btn{background:#C94F36!important;color:#FFF7E8!important;border-color:var(--bh-chocolate)}
+body.home-bauhaus .plan:nth-child(2) .btn:hover{background:var(--bh-chocolate)!important;color:#FFF7E8!important}
+/* ---------- Cierre: título y texto en #FFF7E8 ---------- */
+body.home-bauhaus .cta h2,
+body.home-bauhaus .cta p{color:#FFF7E8!important}
+/* ---------- Tabla comparativa: primera columna en azafrán ---------- */
+body.home-bauhaus .tablewrap tbody th{background:var(--bh-azafran)}
+/* ---------- Etiquetas oscuras: texto en blanco ---------- */
+body.home-bauhaus .bh-cat{color:#FFFFFF!important}
+
+/* ---------- Botón "Leer más opiniones" y flechas de carruseles: fondo rojo ---------- */
+body.home-bauhaus .reviews-cta .more{background:var(--bh-rojo);color:#FFF7E8}
+body.home-bauhaus .reviews-cta .more:hover{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.home-bauhaus .bh-car-btn{background:var(--bh-rojo);color:#FFF7E8}
+body.home-bauhaus .bh-car-btn:hover{background:var(--bh-azafran);color:var(--bh-chocolate)}
+
+/* ==========================================================================
+   Páginas interiores (servicios, blog, contacto, zonas y 404)
+   1. Reglas trasladadas desde pag-g2.css, pag-g3.css, pag-g4.css y pag-g5.css (mismos valores).
+   2. Ajustes de los PENDIENTES-CSS-A/B/C/D (solo añadidos; las reglas anteriores no se tocan).
+   ========================================================================== */
+
+/* --- Antes pag-g2.css: formulario de piezas a pedido --- */
+.pedido{display:grid;gap:0;max-width:640px}
+.pedido .field textarea{width:100%;min-height:130px;padding:12px;border:1.5px solid #382016;background:#fff;color:var(--ink);font:500 1rem/1.5 var(--sans);border-radius:0;-webkit-appearance:none;appearance:none;resize:vertical}
+.pedido .field textarea:focus{outline:3px solid var(--terracotta);outline-offset:0;border-color:var(--ink)}
+.pedido .field input,.pedido .field select{border-radius:0}
+.pedido .two{display:grid;gap:12px}
+.pedido-fine{margin-top:14px;font-size:.88rem;color:var(--text)}
+@media (min-width:640px){.pedido .two{grid-template-columns:1fr 1fr}}
+
+/* --- Antes pag-g3.css: planes y horarios, contacto (.sub acotado a main: la cabecera usa la misma clase en su submenú) --- */
+body.home-bauhaus main .sub{font-size:clamp(1.5rem,3.6vw,2rem);margin:44px 0 16px}
+.slots{gap:10px}
+.slot-day{font-size:1.6rem;margin:18px 0 0;color:var(--ink)}
+.slot-day:first-child{margin-top:0}
+.slot>span:first-child{flex:1 1 220px}
+@media(min-width:768px){.slots{grid-template-columns:1fr 1fr;gap:10px 20px}.slot-day{grid-column:1/-1}}
+.slot-cta{margin-top:28px}
+.slot-cta .btn{margin:4px 0 8px}
+.contact-grid{display:grid;gap:20px}
+.cbox{background:#fff;border-top:5px solid var(--terracotta);padding:22px 20px 24px;display:flex;flex-direction:column;gap:8px}
+.cbox:nth-child(2){border-color:var(--olive-soft)}
+.cbox:nth-child(3){border-color:var(--petroleum)}
+.cbox h3{font-size:1.6rem}
+.cbox p{margin:0;font-size:.95rem}
+.cbox .big{font:800 1.1rem/1.3 var(--sans);color:var(--ink);overflow-wrap:anywhere}
+.cbox .btn,.cbox .more{margin-top:auto;align-self:flex-start}
+@media(min-width:768px){.contact-grid{grid-template-columns:repeat(3,1fr)}}
+.cmap{display:grid;gap:32px}
+@media(min-width:900px){.cmap{grid-template-columns:1fr 1fr;gap:64px;align-items:start}}
+
+/* --- Antes pag-g4.css: zonas --- */
+.g4-routes{display:grid;gap:20px}
+.g4-route{background:#fff;border-top:5px solid var(--terracotta);padding:24px 22px 26px}
+.g4-route h3{font-size:1.6rem;margin-bottom:8px}
+.g4-route p{font-size:.96rem}
+.g4-route .more{display:inline-block;margin-top:6px}
+.g4-route.alt{border-top-color:var(--olive)}
+.g4-map{margin:0;background:var(--paper)}
+.g4-map iframe{display:block;width:100%;height:340px;border:0}
+.prose .steps{list-style:none;padding-left:0;margin:0 0 1.2em}
+.prose .chips{list-style:none;padding-left:0;margin:18px 0 24px}
+.prose .chips li{margin-bottom:0}
+.prose .steps li{margin-bottom:0}
+@media (min-width:760px){
+  .g4-routes.two{grid-template-columns:1fr 1fr}
+  .g4-routes.three{grid-template-columns:repeat(3,1fr)}
+  .g4-map iframe{height:420px}
+}
+
+/* --- Antes pag-g5.css: blog (índice y guías) --- */
+.byline{font:600 .78rem/1.5 var(--sans);letter-spacing:.04em;color:var(--text);margin:0 0 14px}
+.byline strong{color:var(--ink)}
+.postlist .card .kicker{font:700 .72rem/1.2 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--clay)}
+.postlist .card h3{font-size:1.5rem}
+.prose .tablewrap{margin:1.4em 0}
+.prose th,.prose td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.prose th{font-weight:700;color:var(--ink);background:var(--paper)}
+
+/* ---------- Migas de pan (.crumbs): Outfit, chocolate, separador rojo y enlaces con subrayado azafrán ---------- */
+body.home-bauhaus .crumbs{max-width:1200px;margin:0 auto;padding:20px 16px 0;font-family:var(--bh-font);font-size:.85rem;font-weight:500;line-height:1.4;color:var(--bh-chocolate)}
+body.home-bauhaus .crumbs ol{display:flex;flex-wrap:wrap;align-items:center;margin:0;padding:0;list-style:none}
+body.home-bauhaus .crumbs li{margin:0}
+body.home-bauhaus .crumbs li+li::before{content:"/";color:var(--bh-rojo);font-weight:700;padding:0 10px}
+body.home-bauhaus .crumbs a{color:var(--bh-chocolate);font-weight:700;text-decoration:underline;text-decoration-color:var(--bh-azafran);text-decoration-thickness:3px;text-underline-offset:4px}
+body.home-bauhaus .crumbs a:hover{color:var(--bh-rojo);text-decoration-color:var(--bh-rojo)}
+body.home-bauhaus .crumbs [aria-current="page"]{font-weight:700}
+
+/* ---------- Introducción bajo un título centrado (.bh-intro) ---------- */
+body.home-bauhaus .bh-intro{max-width:760px;margin:0 auto 40px;text-align:center;font-size:1.1rem}
+
+/* ---------- Datos (.bh-facts): texto en frase, sin mayúsculas; dos columnas, en contacto y zonas una en móvil ---------- */
+body.home-bauhaus .bh-facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.home-bauhaus .bh-facts li{text-transform:none;letter-spacing:0;font-size:.95rem;line-height:1.4;overflow-wrap:anywhere}
+@media (max-width:639px){
+  body.home-bauhaus .enroll .bh-facts,
+  body.home-bauhaus .bh-facts[aria-label="Datos de contacto"]{grid-template-columns:minmax(0,1fr)}
+}
+
+/* ---------- Horarios (.slot, .slot-legend): colores de la paleta de la home ---------- */
+body.home-bauhaus .slot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;margin:0;padding:14px 16px;background:#fff;border:3px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);color:var(--bh-chocolate);font-size:.95rem;line-height:1.4}
+body.home-bauhaus .slot strong{font-weight:700}
+body.home-bauhaus .slot .st{display:inline-block;padding:6px 10px;border:2px solid var(--bh-chocolate);background:var(--bh-pistacho);color:var(--bh-chocolate);font-size:.72rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;line-height:1.2;white-space:nowrap}
+body.home-bauhaus .slot.few .st{background:var(--bh-azafran)}
+body.home-bauhaus .slot.last .st{background:var(--bh-rojo);color:#FFF7E8}
+body.home-bauhaus .slot.full{background:var(--bh-marfil)}
+body.home-bauhaus .slot.full .st{background:#fff;color:var(--bh-chocolate);border-style:dashed}
+body.home-bauhaus .slot .btn{margin-left:auto;padding:10px 16px;font-size:.78rem}
+body.home-bauhaus .slot-legend{display:flex;flex-wrap:wrap;gap:8px 20px;list-style:none;margin:0 0 20px;padding:0}
+body.home-bauhaus .slot-legend li{display:inline-flex;align-items:center;gap:8px;font-size:.85rem;font-weight:700;color:var(--bh-chocolate)}
+body.home-bauhaus .slot-legend li::before{content:"";flex:none;width:16px;height:16px;border:2px solid var(--bh-chocolate);background:var(--bh-pistacho)}
+body.home-bauhaus .slot-legend .l2::before{background:var(--bh-azafran)}
+body.home-bauhaus .slot-legend .l3::before{background:var(--bh-rojo)}
+body.home-bauhaus .slot-legend .l4::before{background:var(--bh-marfil)}
+
+/* ---------- Tarjetas de planes a la misma altura y bloques laterales alineados arriba ---------- */
+body.home-bauhaus .split-grid > .plan{align-self:stretch}
+body.home-bauhaus .split .bh-incluye{margin:0}
+body.home-bauhaus .split-grid > .bh-incluye{align-self:start}
+body.home-bauhaus .bh-incluye h2{margin-bottom:16px}
+body.home-bauhaus .prose .split-img>img,
+body.home-bauhaus .split-img>img[width="1254"]{aspect-ratio:1/1}
+
+/* ---------- Franja roja de cierre: el enlace se ve al pasar el ratón ---------- */
+body.home-bauhaus .cta .ilink:hover{color:var(--bh-azafran)}
+
+/* ---------- Tarjetas de blog sin imagen (a.blog-card): altura mínima, sin subrayado de bloque ---------- */
+body.home-bauhaus a.blog-card{text-decoration:none;color:var(--bh-chocolate)}
+body.home-bauhaus a.blog-card > .blog-content{display:flex;flex-direction:column;justify-content:center;min-height:180px;padding:28px 24px}
+body.home-bauhaus a.blog-card .bh-title{text-decoration:none}
+body.home-bauhaus a.blog-card:hover .bh-title{text-decoration:underline;text-decoration-color:var(--bh-azafran);text-decoration-thickness:3px;text-underline-offset:4px}
+body.home-bauhaus .blog-card .blog-content p{margin:12px 0 0;font-size:.95rem;font-weight:500;line-height:1.5}
+/* ciclo de 3 colores para más de 4 tarjetas: pistacho, turquesa, azafrán */
+body.home-bauhaus .blog-card:nth-child(3n+1){background:var(--bh-pistacho)}
+body.home-bauhaus .blog-card:nth-child(3n+2){background:var(--bh-turquesa)}
+body.home-bauhaus .blog-card:nth-child(3n){background:var(--bh-azafran)}
+
+/* ---------- Bloque "El taller" con tarjetas de beneficio: título en chocolate (sobre fondos claros) ---------- */
+body.home-bauhaus .benefit-content h3{color:var(--bh-chocolate)}
+
+/* ---------- Zonas: dos tarjetas de servicio en dos columnas, centradas en escritorio ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus:has(.crumbs) .features-grid:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr));max-width:920px;margin-left:auto;margin-right:auto}
+}
+
+/* ---------- Contacto: correo largo sin desbordar la tarjeta; redes en chocolate sobre la tarjeta ---------- */
+body.home-bauhaus .bh-price-body{overflow-wrap:anywhere}
+body.home-bauhaus .feature-foot .social.dark a{border-color:var(--bh-chocolate);color:var(--bh-chocolate);background:transparent}
+body.home-bauhaus .feature-foot .social.dark a:hover{background:var(--bh-chocolate);color:var(--bh-marfil)}
+
+/* ---------- Pasos sin fotos en móvil: número y título en la misma línea ---------- */
+@media (max-width:639px){
+  body.home-bauhaus .process-step{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:16px;align-items:center;min-height:0}
+  body.home-bauhaus .process-step .process-number{grid-row:1;width:56px;height:56px;margin:0;font-size:1.5rem}
+  body.home-bauhaus .process-step .process-title{margin:0}
+  body.home-bauhaus .process-step .process-desc{grid-column:1/-1;margin-top:12px}
+}
+
+/* ---------- Caja de precio o reserva en la columna lateral (.enroll sin aspecto de formulario) ---------- */
+body.home-bauhaus aside.enroll{background:var(--bh-pistacho);color:var(--bh-chocolate);border:4px solid var(--bh-chocolate);box-shadow:8px 8px 0 var(--bh-chocolate);padding:32px;margin:0}
+body.home-bauhaus aside.enroll h2{font-size:1.5rem;font-weight:900;text-transform:uppercase;line-height:1.05;margin-bottom:16px;color:var(--bh-chocolate)}
+body.home-bauhaus aside.enroll p{font-size:1rem;margin-bottom:12px;color:var(--bh-chocolate)}
+@media (max-width:639px){
+  body.home-bauhaus aside.enroll{box-shadow:6px 6px 0 var(--bh-chocolate);padding:24px}
+}
+
+/* ---------- Mapa del taller (.bh-map): altura mínima para que el iframe se lea bien ---------- */
+body.home-bauhaus:has(.crumbs) .bh-espacio .bh-map{min-height:360px}
+@media (min-width:1024px){
+  body.home-bauhaus:has(.crumbs) .bh-espacio .bh-map{min-height:480px}
+}
+
+/* ---------- Etiqueta de sección: caja azafrán con borde y sombra (como 'Sobre mí') ---------- */
+body.home-bauhaus .bh-kicker{display:table;margin:0 auto 16px;background:var(--bh-azafran);color:var(--bh-chocolate);border:3px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate);padding:8px 18px;font-weight:900;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;line-height:1.2}
+
+/* ---------- Heros de páginas interiores: izquierda = etiqueta, H1, descripción y hasta 2 botones ---------- */
+body.interior .hero-media{overflow:hidden}
+body.interior .hero-media img{object-fit:cover}
+@media (min-width:1024px){ body.interior .hero{min-height:480px} }
+.bh-after-hero{padding:32px 16px}
+body.home-bauhaus .bh-after-hero{max-width:1200px;margin:0 auto}
+
+/* ---------- Migas dentro de la caja izquierda del hero, sin franja de color ---------- */
+body.interior .hero-copy > .crumbs{background:none;border:0;box-shadow:none;padding:0 0 16px;margin:0 0 8px;max-width:none;width:auto}
+
+/* ---------- Tarjetas en 3 (o 2) elementos: se reparten y quedan centradas, sin columna vacía ---------- */
+@media (min-width:1024px){
+  body.home-bauhaus .process-grid:has(> :nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr));max-width:1100px;margin-left:auto;margin-right:auto}
+  body.home-bauhaus .process-grid:has(> :nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;margin-left:auto;margin-right:auto}
+}
+
+/* ---------- Migas sobre la foto del hero: texto marfil legible, separador azafrán ---------- */
+body.interior .hero-copy > .crumbs,
+body.interior .hero-copy > .crumbs li,
+body.interior .hero-copy > .crumbs a{color:#FFF7E8;text-shadow:0 1px 3px rgba(56,32,22,.6);font-weight:700}
+body.interior .hero-copy > .crumbs a{border-bottom:3px solid var(--bh-azafran)}
+body.interior .hero-copy > .crumbs li+li::before{color:var(--bh-azafran)!important;text-shadow:0 1px 3px rgba(56,32,22,.6)}
+
+/* ---------- Tarjetas de servicio: el precio queda en la misma altura en todas ---------- */
+body.interior .features-grid .feature-card{display:flex;flex-direction:column}
+body.interior .features-grid .feature-card .feature-price{margin-top:auto}
+body.interior .features-grid .feature-card .feature-desc{flex:0 0 auto}
+
+/* ---------- Tarjetas de servicio (inicio e interiores): precio en la misma altura en todas, descripción de 5 líneas ---------- */
+body.home-bauhaus .features-grid .feature-card{display:flex;flex-direction:column}
+body.home-bauhaus .features-grid .feature-card .feature-desc{min-height:8.2rem}
+body.home-bauhaus .features-grid .feature-card .feature-price{margin-top:0}
+
+/* ---------- Precio de servicio: bloque de 2 líneas con la última línea alineada en todas las tarjetas ---------- */
+body.home-bauhaus .features-grid .feature-card .feature-price{display:flex;flex-direction:column;justify-content:flex-end;line-height:1.2;min-height:2.4em}
+
+/* ---------- Botón principal de la sección final (cierre rojo): fondo chocolate en todas las páginas ---------- */
+body.home-bauhaus .cta .btn-primary{background:var(--bh-chocolate);color:#FFF7E8;border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate)}
+body.home-bauhaus .cta .btn-primary:hover{background:var(--bh-azafran);color:var(--bh-chocolate)}
+
+/* ---------- Botón principal de la sección final: azafrán; al pasar el cursor, turquesa ---------- */
+body.home-bauhaus .cta .btn-primary{background:var(--bh-azafran);color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate)}
+body.home-bauhaus .cta .btn-primary:hover{background:var(--bh-turquesa);color:var(--bh-chocolate)}
+
+/* ---------- Botones de acción de los heros interiores: turquesa ---------- */
+body.interior .hero-cta .btn,
+body.interior .hero-cta .btn-secondary,
+body.interior .hero-cta .btn-primary{background:var(--bh-turquesa);color:var(--bh-chocolate);border:2px solid var(--bh-chocolate);box-shadow:4px 4px 0 var(--bh-chocolate)}
+body.interior .hero-cta .btn:hover{background:var(--bh-azafran);color:var(--bh-chocolate)}
+
+/* ---------- Páginas interiores: caja de precio en azafrán y espacio vertical uniforme entre secciones ---------- */
+body.interior aside.enroll{background:var(--bh-azafran)}
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker):not(.bh-after-hero){padding-top:clamp(40px,5vw,64px);padding-bottom:clamp(40px,5vw,64px)}
+body.interior .split{min-height:0}
+
+/* ---------- Espaciado uniforme entre secciones interiores: se anula el relleno doble (sección + columna de texto) ---------- */
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker){padding-top:clamp(40px,5vw,56px)!important;padding-bottom:clamp(40px,5vw,56px)!important}
+body.interior .split-text{padding-top:0!important;padding-bottom:0!important}
+
+/* ---------- Secciones interiores con la misma diagramación que 'El taller' de la home: 64 px arriba y abajo, sin altura mínima de 600 px ---------- */
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker){padding-top:64px!important;padding-bottom:64px!important}
+body.interior .split-grid{min-height:0!important}
+
+/* ---------- Párrafo después de una grilla de tarjetas: sin margen negativo que lo sube sobre las cajas ---------- */
+body.interior .benefits-intro{margin:40px auto 0!important}
+
+/* ---------- Párrafos de introducción de una grilla: separación estándar de 40 px arriba y abajo ---------- */
+body.interior .benefits-intro{margin:40px auto!important}
+
+/* ---------- Sección con fondo arena #DCCDB4 ---------- */
+body.home-bauhaus section.bh-arena{background:#DCCDB4!important}
+
+/* ---------- Preguntas frecuentes en páginas interiores: al pasar el cursor, caja azafrán; abierta conserva sus colores ---------- */
+body.interior .faq details:not([open]):hover{background:var(--bh-azafran)}
+body.interior .faq details:not([open]) summary:hover{background:transparent}
+
+/* ---------- Espacio simétrico dentro de cada sección: sin margen en el primer y último elemento ---------- */
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > :first-child,
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > .container > :first-child,
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > .split-grid > div:first-child{margin-top:0!important}
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > :last-child,
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > .container > :last-child,
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker) > .split-grid > div:last-child{margin-bottom:0!important}
+
+/* ---------- Cuarta tarjeta de proceso en páginas interiores: fondo #FFF7E8 ---------- */
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4){background:var(--bh-rojo);color:#FFF7E8}
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4) .process-title,
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4) .process-desc{color:#FFF7E8}
+
+/* ---------- 'Todo incluido' en páginas interiores: pistacho, azafrán, turquesa y rojo, con iconos de taller ---------- */
+body.interior .bh-incluye-cards .process-step:nth-child(1){background:var(--bh-pistacho)}
+body.interior .bh-incluye-cards .process-step:nth-child(2){background:var(--bh-azafran)}
+body.interior .bh-incluye-cards .process-step:nth-child(3){background:var(--bh-turquesa)}
+body.interior .bh-incluye-cards .process-step:nth-child(4){background:var(--bh-rojo)}
+body.interior .bh-incluye-cards .process-step{color:var(--bh-chocolate)}
+body.interior .bh-incluye-cards .process-icon{color:var(--bh-chocolate)}
+
+/* ---------- 'Todo incluido': colores de las cajas de número mezclados con los de las tarjetas ---------- */
+body.interior .bh-incluye-cards .process-step:nth-child(1) .process-icon{background:var(--bh-turquesa);color:var(--bh-chocolate)}
+body.interior .bh-incluye-cards .process-step:nth-child(2) .process-icon{background:var(--bh-rojo);color:#FFF7E8}
+body.interior .bh-incluye-cards .process-step:nth-child(3) .process-icon{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.interior .bh-incluye-cards .process-step:nth-child(4) .process-icon{background:#FFF7E8;color:var(--bh-chocolate)}
+
+/* ---------- 'Todo incluido': cuarta tarjeta en #FFF7E8 y cajas de número remezcladas ---------- */
+body.interior .bh-incluye-cards .process-step:nth-child(4){background:#FFF7E8}
+body.interior .bh-incluye-cards .process-step:nth-child(1) .process-icon{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.interior .bh-incluye-cards .process-step:nth-child(2) .process-icon{background:var(--bh-turquesa);color:var(--bh-chocolate)}
+body.interior .bh-incluye-cards .process-step:nth-child(3) .process-icon{background:var(--bh-rojo);color:#FFF7E8}
+body.interior .bh-incluye-cards .process-step:nth-child(4) .process-icon{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+
+/* ---------- 'Cómo pasa una pieza': mismas combinaciones de cajas de número que 'Todo incluido' ---------- */
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(1) .process-number{background:var(--bh-azafran);color:var(--bh-chocolate)}
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(2) .process-number{background:var(--bh-turquesa);color:var(--bh-chocolate)}
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(3) .process-number{background:var(--bh-rojo);color:#FFF7E8}
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4) .process-number{background:var(--bh-pistacho);color:var(--bh-chocolate)}
+
+/* ---------- 'Cómo pasa una pieza': cuarta tarjeta en #FFF7E8 con texto chocolate ---------- */
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4){background:#FFF7E8;color:var(--bh-chocolate)}
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4) .process-title,
+body.interior section[aria-labelledby="t-proceso"] .process-step:nth-child(4) .process-desc{color:var(--bh-chocolate)}
+
+/* ---------- 'Todo incluido': cuarta tarjeta en #DCCDB4 ---------- */
+body.interior .bh-incluye-cards .process-step:nth-child(4){background:#DCCDB4}
+
+/* ---------- 'Todo incluido': tarjetas a la altura de su contenido, sin el alto mínimo de 300 px ---------- */
+body.interior .bh-incluye-cards .process-step{min-height:0;height:auto}
+body.interior .bh-incluye-cards .process-grid{align-items:stretch}
+
+/* ---------- Subpáginas: secciones intercaladas #FFF7E8 y #DCCDB4 (salvo hero y cierre) ---------- */
+body.interior section.bh-bg-1{background:#FFF7E8!important}
+body.interior section.bh-bg-2{background:#DCCDB4!important}
+
+/* ---------- Caja de 'Cómo se reserva' en páginas de plan: fondo azafrán ---------- */
+body.interior .bh-incluye{background:var(--bh-azafran)}
+
+/* ---------- Área de texto de formularios: ancho del formulario y altura que crece al escribir ---------- */
+body.home-bauhaus .field textarea,
+body.home-bauhaus .enroll textarea,
+body.home-bauhaus .pedido textarea{width:100%;max-width:100%;box-sizing:border-box;display:block;resize:vertical;field-sizing:content;min-height:96px}
+
+/* ---------- Regalar una clase: separación de textos y cajas iguales en altura ---------- */
+body.interior #opciones .split-grid{align-items:stretch;margin-top:40px;margin-bottom:40px}
+body.interior #opciones .split-grid .plan{display:flex;flex-direction:column;height:100%}
+body.interior #opciones .split-grid .plan .btn{margin-top:auto}
+body.interior #opciones .compare-inner > p:last-child{margin-top:0}
+
+/* ---------- Regalar una clase: las dos cajas quedan a la misma altura (sin el desplazamiento de la tarjeta destacada) ---------- */
+body.interior #opciones .split-grid .plan:nth-child(2){transform:none}
+
+/* ---------- Bloque de texto sin caja, centrado, con la etiqueta fuera del texto ---------- */
+body.interior .bh-text-block{max-width:820px;margin:0 auto;padding:0 16px}
+body.interior section.bh-bg-1 > .bh-kicker{margin-top:0}
+
+/* ---------- Páginas interiores: márgenes laterales en todas las secciones; secciones de precios alineadas al contenedor ---------- */
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker){padding-left:16px;padding-right:16px}
+body.interior main > section > p:not(.bh-kicker):not(.bh-mariana-label){max-width:1200px;margin-left:auto;margin-right:auto}
+body.interior .pricing .split-grid,body.interior .pricing .pricing-grid{max-width:1200px;margin-left:auto;margin-right:auto}
+body.interior .pricing::before,body.interior .pricing::after{display:none}
+
+/* ---------- Espaciado de textos en páginas interiores: títulos separados de su párrafo y párrafos con aire ---------- */
+body.interior main h2{margin-bottom:14px}
+body.interior main h2 + p,
+body.interior main h3 + p{margin-top:0}
+body.interior .bh-text-block p{margin:0 0 18px;line-height:1.6}
+body.interior .bh-text-block h2{margin-top:32px}
+body.interior .bh-text-block h2:first-child{margin-top:0}
+
+/* ---------- Revisión de espaciados y alineación en subpáginas: grillas centradas en 1200 px, separación uniforme debajo de cada grilla ---------- */
+body.interior .split-grid,body.interior .process-grid,body.interior .features-grid,body.interior .pricing-grid,body.interior .blog-grid,body.interior .bh-carousel{max-width:1200px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+body.interior .split-grid,body.interior .process-grid,body.interior .features-grid,body.interior .pricing-grid{gap:40px 32px}
+body.interior .split-grid + p,body.interior .split-grid + .compare-links,body.interior .process-grid + p,body.interior .features-grid + p,body.interior .pricing-grid + p,body.interior .blog-grid + p,body.interior .bh-carousel + p,body.interior .bh-carousel + .more,body.interior .pricing > p,body.interior .pricing > .more{margin-top:40px}
+body.interior main > section > .container > p:last-child,body.interior main > section > p:last-child{margin-bottom:0}
+body.interior .plan,body.interior .feature-card,body.interior .process-step,body.interior .blog-card{box-sizing:border-box}
+
+/* ---------- Planes en páginas interiores: mismas alturas y sin desplazamiento de la tarjeta destacada ---------- */
+body.interior .split-grid{align-items:stretch}
+body.interior .split-grid > .plan{height:100%;transform:none}
+body.interior .split-grid > .plan:nth-child(2){transform:none}
+
+/* ---------- Bloques de texto dentro de cajas (bh-incluye): tamaño de lectura y títulos proporcionados ---------- */
+body.interior .bh-incluye p{font-size:1.05rem;line-height:1.6;max-width:none}
+body.interior .bh-incluye h2{font-size:1.8rem;line-height:1.15;margin-bottom:14px}
+
+/* ---------- Secciones de texto con caja (compare > bh-incluye): mismo formato que el bloque de texto de 'Qué esperar', sin recuadro ---------- */
+body.interior .compare .bh-incluye{background:none!important;border:0!important;box-shadow:none!important;padding:0!important;max-width:820px;margin:0 auto}
+body.interior .compare .bh-incluye p{margin:0 0 18px;text-align:left}
+body.interior .compare .bh-incluye h2{text-align:center}
+
+/* ---------- Etiquetas centradas en bloques de texto (como en el resto de secciones) ---------- */
+body.interior .compare .bh-incluye p.bh-kicker,body.interior .bh-text-block p.bh-kicker,body.interior section > p.bh-kicker{display:table;margin:0 auto 16px;text-align:center}
+
+/* ---------- Texto debajo del botón de un formulario: separación uniforme ---------- */
+body.home-bauhaus .pedido-fine{margin-top:16px;line-height:1.5}
+
+/* ---------- PRUEBA: tipografía Montserrat solo en la página de inicio ---------- */
+body.home-bauhaus{--bh-font:'Montserrat',system-ui,sans-serif}
+
+/* ---------- Título del hero de inicio en Cormorant Garamond ---------- */
+body.home-bauhaus .hero h1{font-family:'Montserrat',system-ui,sans-serif}
+
+/* ---------- Inicio en Montserrat en todo el texto (variables de fuente de la hoja base) ---------- */
+body.home-bauhaus{--serif:'Montserrat',system-ui,sans-serif;--sans:'Montserrat',system-ui,sans-serif;--bh-font:'Montserrat',system-ui,sans-serif}
+
+/* ---------- Inicio: grosor 900 pasado a 700 ---------- */
+body.home-bauhaus .hero h1,
+body.home-bauhaus .bh-stat strong,
+body.home-bauhaus .section-title,
+body.home-bauhaus .process-number,
+body.home-bauhaus .blog-image,
+body.home-bauhaus .plan-price,
+body.home-bauhaus .split h2,
+body.home-bauhaus .cta h2,
+body.home-bauhaus .faq summary::after,
+body.home-bauhaus .bh-car-btn,
+body.home-bauhaus .features .bh-price-body,
+body.home-bauhaus aside.enroll h2,
+body.home-bauhaus .bh-kicker{font-weight:700!important}
+
+/* ---------- Barra dinámica de cupos (inicio): grosor 500 ---------- */
+body.home-bauhaus .bh-ticker,body.home-bauhaus .bh-ticker *{font-weight:500!important}
+
+/* ---------- Barra dinámica de cupos (inicio): grosor 600 ---------- */
+body.home-bauhaus .bh-ticker,body.home-bauhaus .bh-ticker *{font-weight:600!important}
+
+/* ---------- Grosores de Montserrat aplicados a todas las páginas: 900 a 700 ---------- */
+body.home-bauhaus .hero h1,
+body.home-bauhaus .bh-stat strong,
+body.home-bauhaus .section-title,
+body.home-bauhaus .process-number,
+body.home-bauhaus .blog-image,
+body.home-bauhaus .plan-price,
+body.home-bauhaus .split h2,
+body.home-bauhaus .cta h2,
+body.home-bauhaus .faq summary::after,
+body.home-bauhaus .bh-car-btn,
+body.home-bauhaus .features .bh-price-body,
+body.home-bauhaus aside.enroll h2,
+body.home-bauhaus .bh-kicker{font-weight:700!important}
+
+/* ---------- Grosores de Montserrat en todas las páginas: barra de cupos 600 ---------- */
+body.home-bauhaus .bh-ticker,body.home-bauhaus .bh-ticker *{font-weight:600!important}
+
+/* ---------- Secciones con una sola columna (sin el panel lateral): texto centrado a ancho de lectura ---------- */
+body.interior .split-grid:not(:has(> :nth-child(2))){grid-template-columns:1fr!important;max-width:820px;margin-left:auto;margin-right:auto}
+body.interior .split-grid:not(:has(> :nth-child(2))) > div{width:100%}
+
+/* ---------- Opciones de regalo: textos de introducción y cierre centrados ---------- */
+body.interior #opciones .compare-inner > p:not(.bh-kicker){text-align:center}
+
+/* ---------- Bloques de texto con subtítulos (bh-incluye): separación entre subtítulo, texto y botón ---------- */
+body.interior .bh-incluye h3{margin:32px 0 10px;font-size:1.25rem;line-height:1.25}
+body.interior .bh-incluye h3 + p{margin-top:0;margin-bottom:18px;line-height:1.6}
+body.interior .bh-incluye > p + h3,body.interior .bh-incluye > p + h3{margin-top:28px}
+body.interior .bh-incluye .btn{margin-top:12px;display:inline-block}
+
+/* ---------- Plan + caja 'Cómo se reserva': dos columnas del mismo alto, alineadas arriba y centradas ---------- */
+body.interior .split-grid:has(> .plan):has(> .bh-incluye){grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;align-items:stretch;max-width:1100px;margin-left:auto;margin-right:auto;gap:48px}
+body.interior .split-grid:has(> .plan):has(> .bh-incluye) > .plan{height:100%;margin:0;transform:none}
+body.interior .split-grid:has(> .plan):has(> .bh-incluye) > .bh-incluye{height:100%;max-width:none;margin:0;display:flex;flex-direction:column;justify-content:center;box-sizing:border-box}
+
+/* ---------- Márgenes laterales uniformes en subpáginas: todo el contenido sobre el mismo contenedor de 1200 px con 16 px de margen ---------- */
+body.interior main > section:not(.hero):not(.cta):not(.bh-ticker){padding-left:16px!important;padding-right:16px!important}
+body.interior main > section > .container,body.interior main > section > .compare-inner,body.interior .compare-inner,body.interior main > section > .split-grid,body.interior .split-grid,body.interior .process-grid,body.interior .features-grid,body.interior .pricing-grid,body.interior .blog-grid,body.interior .bh-carousel{max-width:1200px;margin-left:auto!important;margin-right:auto!important;box-sizing:border-box;width:100%}
+body.interior .bh-text-block{max-width:920px;width:100%;box-sizing:border-box}
+
+/* ---------- Menú Servicios: Clases de cerámica con sus subitems indentados; Horneado y Piezas al mismo nivel que Servicios ---------- */
+.drop .m-parent,.sub .m-parent{display:block;font-weight:700}
+.drop .m-sub,.sub .m-sub{padding-left:22px;display:grid;gap:2px}
+.drop .m-sub a,.sub .m-sub a{font-weight:600}
+
+/* ---------- Menú Servicios: Clases de cerámica, Horneado y Piezas alineados al mismo margen; subitems indentados por igual ---------- */
+.drop > a,.sub > a,.drop > .m-parent,.sub > .m-parent{margin-left:0!important;padding-left:0!important}
+.drop > .m-sub,.sub > .m-sub{margin-left:0!important;padding-left:22px!important}
+.drop .m-sub a,.sub .m-sub a{margin-left:0!important;padding-left:0!important}
+
+/* ---------- Menú Servicios: principales alineados entre sí y subitems indentados todos al mismo nivel ---------- */
+.drop > a,.sub > a,.drop > .m-parent,.sub > .m-parent{padding-left:16px!important;margin-left:0!important}
+.drop > .m-sub,.sub > .m-sub{padding-left:28px!important;margin-left:0!important}
+.drop .m-sub a,.sub .m-sub a{padding-left:16px!important;margin-left:0!important}
+
+/* ---------- Planes: separación entre las cajas de plan, el subtítulo de la tabla y la tabla ---------- */
+body.interior .split-grid + .bh-title,body.interior .split-grid ~ .bh-title{margin:48px 0 16px}
+body.interior .bh-title + .tablewrap,body.interior .tablewrap{margin-top:16px}
+body.interior .tablewrap + .compare-links{margin-top:24px}
+
+/* ---------- Horarios: espacios entre leyenda, días, turnos y textos de cierre ---------- */
+body.interior #horarios-grid{margin-top:8px}
+body.interior #horarios-grid .slot-day,body.interior #horarios-grid h3{margin:36px 0 12px}
+body.interior #horarios-grid + p,body.interior #horarios-grid ~ p{margin-top:32px}
+body.interior .slot-cta,body.interior #horarios-grid ~ .btn{margin-top:20px}
+body.interior .slot-legend{margin-bottom:28px}
+
+/* ---------- Ventana de reserva por turno: campos de texto con fondo blanco ---------- */
+body.home-bauhaus dialog.book input,body.home-bauhaus dialog.book select,body.home-bauhaus dialog.book textarea{background:#FFFFFF!important}
+
+/* ---------- Colores de disponibilidad (solo horarios y barra de cupos): verde, amarillo, naranja y rojo ---------- */
+body.home-bauhaus .slot .st{background:#22C55E;color:#14201A}
+body.home-bauhaus .slot.few .st{background:#FACC15;color:#14201A}
+body.home-bauhaus .slot.last .st{background:#F97316;color:#14201A}
+body.home-bauhaus .slot.full .st{background:#EF4444;color:#FFFFFF;border-style:dashed}
+body.home-bauhaus .slot-legend .l1::before{background:#22C55E}
+body.home-bauhaus .slot-legend .l2::before{background:#FACC15}
+body.home-bauhaus .slot-legend .l3::before{background:#F97316}
+body.home-bauhaus .slot-legend .l4::before{background:#EF4444}
+body.home-bauhaus .bh-ok{background:#22C55E}
+body.home-bauhaus .bh-low{background:#FACC15}
+body.home-bauhaus .bh-last{background:#F97316}
+
+/* ---------- Turnos: texto blanco en Disponible y Último cupo; botón Reservar en #DCCDB4 ---------- */
+body.home-bauhaus .slot .st{color:#FFFFFF}
+body.home-bauhaus .slot.few .st{color:#14201A}
+body.home-bauhaus .slot button,body.home-bauhaus .slot .btn{background:#DCCDB4!important;color:#14201A!important}
+
+/* ---------- Horarios: texto de cierre separado de los turnos ---------- */
+body.interior #horarios-grid + p,body.interior #horarios-grid ~ p,body.interior .slots + p,body.interior .slots ~ p,body.interior #horarios-grid + * > p:first-child{margin-top:40px!important}
+body.interior #horarios-grid{margin-bottom:0}
+
+/* ---------- Botón Lista de espera en turnos sin cupos: azafrán ---------- */
+body.home-bauhaus .slot.full a.btn{background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important;border:2px solid var(--bh-chocolate)!important}
+
+/* ---------- Turnos: texto blanco en Último cupo ---------- */
+body.home-bauhaus .slot.last .st{color:#FFFFFF}
+
+/* ---------- Texto + mapa: columnas centradas en vertical, etiqueta alineada a la izquierda y mapa del mismo alto ---------- */
+body.interior .split-grid:has(.bh-map){align-items:center;gap:56px;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important}
+body.interior .split-grid:has(.bh-map) > div:first-child .bh-kicker{display:table;margin:0 0 16px}
+body.interior .split-grid:has(.bh-map) > div:first-child h2{margin-bottom:16px}
+body.interior .bh-map{width:100%;min-height:440px;height:100%;box-sizing:border-box}
+body.interior .bh-map iframe{width:100%;height:100%;min-height:440px;border:0;display:block}
+
+/* ---------- Guías en carrusel de 3 tarjetas (zonas) ---------- */
+body.interior .bh-carousel{display:flex;align-items:center;gap:12px;max-width:1200px;margin:0 auto}
+body.interior .bh-carousel .bh-track{flex:1 1 auto;display:flex;flex-wrap:nowrap;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 8px 24px;min-width:0}
+body.interior .bh-carousel .bh-track > .blog-card{flex:0 0 calc((100% - 48px) / 3);scroll-snap-align:start;margin:0}
+body.interior .bh-carousel .bh-car-btn{flex:none}
+@media (max-width:820px){body.interior .bh-carousel .bh-track > .blog-card{flex:0 0 80%}}
+
+/* ---------- Cierre de páginas interiores: título, texto y botones centrados y con el mismo ancho ---------- */
+body.interior .cta-content{max-width:760px;margin:0 auto;text-align:center}
+body.interior .cta h2{margin:0 0 18px}
+body.interior .cta p{margin:0 auto 36px;max-width:640px}
+body.interior .cta-buttons{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:18px}
+body.interior .cta-buttons .btn{margin:0!important;min-width:280px;text-align:center;justify-content:center}
+
+/* ---------- Etiqueta 'Sobre mí' centrada en su columna ---------- */
+body.home-bauhaus .bh-mariana .bh-mariana-label{display:table;margin:0 auto 16px;text-align:center}
+
+/* ---------- Título y cargo de 'Sobre mí' centrados en su columna ---------- */
+body.home-bauhaus .bh-mariana .bh-mariana-text h2,body.home-bauhaus .bh-mariana .bh-mariana-text .bh-role{text-align:center}
+body.home-bauhaus .bh-mariana .bh-mariana-text .bh-role{margin-left:auto;margin-right:auto}
+
+/* ---------- Título de 'El taller' centrado ---------- */
+body.home-bauhaus #taller h2{text-align:center}
+
+/* ---------- Plan + caja de reserva: la caja tiene su alto natural y queda arriba, sin estirarse ---------- */
+body.interior .split-grid:has(> .plan):has(> .bh-incluye){align-items:start}
+body.interior .split-grid:has(> .plan):has(> .bh-incluye) > .bh-incluye{height:auto;justify-content:flex-start;padding:28px 32px}
+body.interior .split-grid:has(> .plan):has(> .bh-incluye) > .plan .btn + .btn{margin-top:12px}
+
+/* ---------- Carruseles de guías con el formato de 'Para ir pensando' (3 tarjetas visibles) en toda la web ---------- */
+body.home-bauhaus .bh-carousel{display:flex;align-items:center;gap:12px;max-width:1200px;margin:0 auto}
+body.home-bauhaus .bh-carousel .bh-track{flex:1 1 auto;display:flex;flex-wrap:nowrap;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:16px 8px 24px;min-width:0}
+body.home-bauhaus .bh-carousel .bh-track > .blog-card{flex:0 0 calc((100% - 48px) / 3);scroll-snap-align:start;margin:0}
+body.home-bauhaus .bh-carousel .bh-car-btn{flex:none}
+@media (max-width:820px){body.home-bauhaus .bh-carousel .bh-track > .blog-card{flex:0 0 80%}}
+
+/* ---------- Pasos en páginas interiores: tarjetas a la altura de su contenido, sin el alto mínimo de 300 px ---------- */
+body.interior .process-step{min-height:0;height:auto}
+
+/* ---------- Sección con fondo #FFF7E8 ---------- */
+body.home-bauhaus section.bh-cream{background:#FFF7E8!important}
+
+/* ---------- Cuatro tarjetas de servicio en una fila ---------- */
+body.home-bauhaus .features-grid.cols-4{grid-template-columns:1fr}
+@media (min-width:768px){body.home-bauhaus .features-grid.cols-4{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1024px){body.home-bauhaus .features-grid.cols-4{grid-template-columns:repeat(4,1fr)}}
+
+/* ---------- Tarjetas de servicio incrustadas (blog): mismo formato que la sección de servicios ---------- */
+body.home-bauhaus .features.features-embed{padding:0;border:0;background:none;box-shadow:none}
+body.home-bauhaus .features-embed::before,body.home-bauhaus .features-embed::after{display:none!important}
+
+/* ---------- Artículo: fecha y autor centrados sobre el primer bloque ---------- */
+body.home-bauhaus .bh-byline{text-align:center;font-size:.85rem;margin:0 0 20px;color:var(--bh-chocolate)}
+
+/* ---------- Tabla dentro de un bloque de texto: separación con el texto de abajo y con el título ---------- */
+body.home-bauhaus .bh-text-block h2 + .tablewrap{margin-top:24px}
+body.home-bauhaus .bh-text-block .tablewrap{margin-bottom:32px}
+body.home-bauhaus .bh-text-block .tablewrap + p{margin-top:0}
+
+/* ---------- Títulos y etiquetas de sección centrados en todas las páginas (los formularios quedan a la izquierda) ---------- */
+body.home-bauhaus section h2{text-align:center}
+body.home-bauhaus section .bh-text-block h2,body.home-bauhaus section.split h2{text-align:center}
+body.home-bauhaus .bh-kicker{display:table;margin-left:auto;margin-right:auto;text-align:center}
+body.home-bauhaus .enroll h2,body.home-bauhaus .book-card h2,body.home-bauhaus .hero h2{text-align:left!important}
+
+/* ---------- Fotos del blog: horizontales o cuadradas (nunca verticales) ---------- */
+body.blog-page .split-img>img{aspect-ratio:1/1;object-fit:cover;width:100%;height:auto}
+body.blog-page .blog-image img{aspect-ratio:16/9;object-fit:cover}
+
+/* ---------- Fotos del blog: horizontales (16:9) ---------- */
+body.blog-page .split-img>img{aspect-ratio:16/9;object-fit:cover;width:100%;height:auto}
+
+/* ---------- Fotos del blog: todas horizontales, incluso las que tenían proporción cuadrada ---------- */
+body.blog-page .split-img>img,body.blog-page .split-img>img[width]{aspect-ratio:16/9!important;object-fit:cover!important;width:100%;height:auto}
+/* ---------- Título del hero más chico en páginas con títulos largos (Opiniones) ---------- */
+@media (min-width:768px){body.home-bauhaus .hero h1.h1-chico{font-size:3.09rem}}
+
+/* ---------- Revisión móvil: títulos, carruseles, pie, campos y zonas táctiles ---------- */
+body.home-bauhaus .field label,
+body.home-bauhaus .hero-right .field label{font-size:.78rem}
+body.home-bauhaus .slot .st{font-size:.78rem}
+body.home-bauhaus form input:not([type=checkbox]):not([type=radio]),
+body.home-bauhaus form select,
+body.home-bauhaus form textarea{font-size:max(1rem,16px)}
+body.home-bauhaus textarea{font-family:inherit;line-height:1.4}
+body.home-bauhaus .section-title,
+body.home-bauhaus .bh-espacio .section-title,
+body.home-bauhaus .bh-mariana .section-title{line-height:1.12}
+/* Pie de página: cada enlace en su propia línea y con zona táctil cómoda */
+body.home-bauhaus .foot li > a,
+body.home-bauhaus .foot .m-sub a{display:block;padding:7px 0}
+body.home-bauhaus .foot .m-sub{padding-left:16px}
+body.home-bauhaus .foot-bottom a{display:inline-block;padding:8px 0}
+/* Enlaces de las tarjetas ("Leer la guía", "Más sobre…") con zona táctil de 40 px */
+body.home-bauhaus a.interlink,
+body.home-bauhaus .feature-more,
+body.home-bauhaus a.more{display:inline-block;padding-top:8px;padding-bottom:8px}
+body.home-bauhaus .bh-stat span,
+body.home-bauhaus .plan .plan-tag{font-size:.78rem}
+@media (max-width:767px){
+  body.home-bauhaus .hero h1,
+  body.home-bauhaus .hero h1.h1-chico{font-size:clamp(1.75rem,8.4vw,2.4rem);line-height:1.08}
+  body.home-bauhaus .cta h2{font-size:clamp(1.75rem,8.4vw,2.5rem);line-height:1.08}
+  /* Buscador a 16 px para que el teléfono no haga zoom al tocarlo */
+  body.home-bauhaus .infobar .bh-search input{font-size:1rem}
+  /* Accesos rápidos de la barra superior: zona táctil mayor */
+  body.home-bauhaus .infobar .shortcuts{gap:0 16px}
+  body.home-bauhaus .infobar .shortcuts a{display:inline-block;padding:10px 2px;font-size:.85rem}
+  body.home-bauhaus .burger{flex:none;min-width:48px}
+  /* Carruseles: flechas visibles y también deslizables con el dedo; la tarjeta ocupa casi todo el ancho */
+  body.home-bauhaus .bh-track .blog-card{flex-basis:86%}
+  /* Correo largo de la tarjeta de contacto: que entre sin partirse */
+  body.home-bauhaus .features .bh-price-body.bh-mail{font-size:clamp(.95rem,4.5vw,1.5rem);overflow-wrap:normal}
+}
+
+/* ---------- Imágenes: la caja se ajusta a la foto (sin huecos); etiquetas centradas en secciones con mapa ---------- */
+body.interior .split-grid > .split-img{align-self:center}
+body.interior .split-grid:has(.bh-map) > div:first-child .bh-kicker{margin:0 auto 16px}
+
+/* ---------- Logos sin deformar: tamaño fijo por alto y ancho automático, sin que el contenedor lo aplaste ---------- */
+.foot .logo,body.home-bauhaus .foot .logo{height:52px!important;width:auto!important;max-width:none!important;min-width:0;flex:none;object-fit:contain}
+.brand img,body.home-bauhaus .brand img,body.home-bauhaus .bar .brand img{height:44px!important;width:auto!important;max-width:none!important;min-width:0;flex:none;object-fit:contain}
+@media(min-width:768px){.brand img,body.home-bauhaus .brand img{height:50px!important}}
+
+/* ---------- Hero en PC de las páginas interiores: más bajo para que se vea la barra de cupos sin bajar ---------- */
+@media (min-width:1024px){
+  body.interior .hero-left{padding-top:56px;padding-bottom:56px;min-height:452px}
+  body.interior .hero-right .enroll{padding-top:40px;padding-bottom:40px}
+}
+/* Foto del hero: mínimo igual al del inicio en PC (452 px) para que la barra de cupos quede a la misma altura; crece si el texto o el formulario son más altos */
+@media (max-width:1023px){ body.interior .hero-left{min-height:541px} }
+
+/* ---------- Títulos del hero más chicos en PC en las páginas interiores, para que el texto entre en la altura del inicio ---------- */
+@media (min-width:1024px){ body.interior .hero h1, body.interior .hero h1.h1-chico{font-size:2.5rem;line-height:1.02} }
+/* Íconos de proceso: Font Awesome sólido, se ven igual en todos los navegadores y teléfonos */
+body.home-bauhaus .process-icon svg.fa-ic{fill:currentColor;stroke:none}
+
+/* Rótulo dentro de los bloques de texto con el mismo tamaño que en el resto de las páginas */
+body.interior .bh-incluye p.bh-kicker{font-size:.85rem}
+
+/* Títulos de sección: se mantienen dentro de los márgenes de la página y se cortan en líneas equilibradas */
+body.home-bauhaus .section-title{max-width:min(100%,1100px);margin-left:auto;margin-right:auto;overflow-wrap:break-word;text-wrap:balance}
+
+/* ---------- Texto corrido: justificado, con sangría en la primera línea y cortes de palabra ---------- */
+body.home-bauhaus main p:not([class]):not(.plan p):not(.blog-card p):not(.feature-card p):not(.ans p):not(.cta p):not(.hero p):not(.enroll p):not(.bh-more p):not(.faq p):not(td p):not(li p):not(figure p):not(.price-box p) {
+  text-align: justify;
+  text-indent: 2em;
+  hyphens: manual;
+  -webkit-hyphens: manual;
+}
+
+/* Párrafos que son solo un enlace de acción: sin sangría ni justificado (la línea del enlace se mantiene) */
+body.home-bauhaus main p:has(> a.interlink),
+body.home-bauhaus main p:has(> a.btn) {
+  text-indent: 0 !important;
+  text-align: left !important;
+}
+/* Enlaces dentro del texto corrido: mismo subrayado que los demás enlaces del sitio */
+body.home-bauhaus main p:not([class]) > a:not([class]),
+body.home-bauhaus main p:not([class]) a:not([class]) {
+  color: inherit;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+/* Planes de la página de planes: los tres a la misma altura (sin desplazamiento del plan destacado) */
+body.home-bauhaus .pl-flat .plan{transform:none}
+/* Campo de plan en los formularios (se oculta en turnos de alfarería o en clase de prueba) */
+body.home-bauhaus #f-plan-wrap[hidden], body.home-bauhaus #b-plan-wrap[hidden]{display:none!important}
+
+/* Títulos sobre tablas o cuadros: con aire para que el texto no choque con el borde */
+body.home-bauhaus h3.bh-title{margin:56px 0 24px;line-height:1.2}
+body.home-bauhaus .tablewrap{margin-top:8px;margin-bottom:8px}
+
+/* Textos de las cajas (procesos, servicios, planes y guías): justificados y con sangría */
+body.home-bauhaus main :is(.process-step p.process-desc, .feature-card p.feature-desc, .plan p:not([class]), .blog-card p:not([class]), .bh-more p:not([class])) {
+  text-align: justify;
+  text-indent: 2em;
+  hyphens: manual;
+}
+
+/* Títulos de las cajas centrados (procesos, planes, servicios, guías) */
+body.home-bauhaus :is(.process-step, .plan, .feature-card, .blog-card, .bh-incluye-cards .process-step) :is(h2, h3, .process-title, .plan-name, .feature-title, .blog-title) { text-align: center; }
+
+/* Botón de consulta del bloque de horarios: centrado */
+body.home-bauhaus main .slot-cta p, body.home-bauhaus main .slot-cta p:has(> a.btn) { text-align: center !important; text-indent: 0 !important; }
+
+/* Redes del pie: centradas y verdes al tocarlas o pasar el mouse */
+body.home-bauhaus .foot .social{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+body.home-bauhaus .foot .social li{margin:0}
+body.home-bauhaus .foot .social a{background:#F2B705;color:var(--bh-chocolate);border-color:#F2B705}
+body.home-bauhaus .foot .social a:hover,
+body.home-bauhaus .foot .social a:focus-visible,
+body.home-bauhaus .foot .social a:active{background:#00B8C4!important;border-color:#00B8C4!important;color:var(--bh-chocolate)!important}
+
+/* Botón 'Cómo llegar y contacto' del cierre de planes: turquesa */
+body.home-bauhaus .cta .btn-secondary{background:var(--bh-turquesa)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)!important}
+body.home-bauhaus .cta .btn-secondary:hover{background:var(--bh-azafran)!important}
+
+/* Nota de seña: fondo verde de la paleta */
+body.home-bauhaus .plan-note{background:var(--bh-pistacho)!important}
+/* Segunda nota de planes: fondo azafrán */
+body.home-bauhaus .plan-note.plan-note-alt{background:var(--bh-azafran)!important}
+
+/* Notas de planes: caja del tamaño del texto, centrada */
+body.home-bauhaus .plan-note{display:table;margin:32px auto;max-width:100%;padding:14px 28px;box-sizing:border-box;text-align:center}
+
+/* Botones del hero y de la sección final: azafrán, verde y turquesa, en ese orden. WhatsApp: verde WhatsApp */
+body.home-bauhaus :is(.hero-cta, .cta-content) .btn:not(.wa):not([href*="wa.me"]):nth-child(1){background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)!important}
+body.home-bauhaus :is(.hero-cta, .cta-content) .btn:not(.wa):not([href*="wa.me"]):nth-child(2){background:var(--bh-turquesa)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)!important}
+body.home-bauhaus :is(.hero-cta, .cta-content) .btn:not(.wa):not([href*="wa.me"]):nth-child(3){background:var(--bh-pistacho)!important;color:var(--bh-chocolate)!important;border-color:var(--bh-chocolate)!important}
+
+/* Botones de reserva de los formularios del hero: rojos, azafrán al tocarlos */
+body.home-bauhaus .hero .btn.send:not(.wa){background:var(--bh-rojo)!important;color:#FFF7E8!important;border-color:var(--bh-chocolate)!important}
+body.home-bauhaus .hero .btn.send:not(.wa):hover,body.home-bauhaus .hero .btn.send:not(.wa):focus-visible,body.home-bauhaus .hero .btn.send:not(.wa):active{background:var(--bh-azafran)!important;color:var(--bh-chocolate)!important}
+
+/* Redes del pie: alineadas a la izquierda; cada logo centrado dentro de su caja */
+body.home-bauhaus .foot .social{justify-content:flex-start!important}
+body.home-bauhaus .foot .social a{display:grid!important;place-items:center!important}
+
+/* Tarjetas de servicio de la misma altura: el texto ocupa el espacio y el precio queda alineado abajo */
+body.home-bauhaus .feature-card{height:100%}
+body.home-bauhaus .feature-card > .bh-desc-title{flex:1 1 auto}
+body.home-bauhaus .feature-card > .bh-price-body{margin-top:auto}
+
+/* Precio de las tarjetas de servicio: dos líneas de alto para que queden alineados */
+body.home-bauhaus .feature-card > .bh-price-body{display:block;min-height:2.6em}
+
+/* Pie de las tarjetas de servicio con altura fija */
+body.home-bauhaus .feature-card > .feature-foot{min-height:3em}
+
+/* Tarjetas de servicio de una misma fila: misma altura */
+body.home-bauhaus .features-grid{align-items:stretch}
+
+/* Descripción de las tarjetas de servicio con la misma altura mínima: el precio queda en la misma línea */
+body.home-bauhaus .feature-card > .bh-desc-title{min-height:10rem}
+
+/* Descripción de las tarjetas de servicio: misma altura en toda la fila (pisa la regla anterior de 8,2 rem) */
+body.home-bauhaus .features-grid .feature-card .feature-desc.bh-desc-title{min-height:10rem!important;flex:1 1 auto!important}
+
+/* Guías del blog: espacio normal entre etiqueta, título y texto; títulos centrados */
+body.home-bauhaus .blog-card .blog-content h3.bh-title{margin:14px 0 12px;text-align:center;min-height:0}
+
+/* Móvil: elementos táctiles de al menos 44 px de alto */
+@media (max-width:767px){
+  body.home-bauhaus .crumbs a,
+  body.home-bauhaus .crumbs li{display:inline-block;padding:12px 4px;line-height:1.2}
+  body.home-bauhaus .infobar .shortcuts a{padding:13px 2px}
+  body.home-bauhaus .bh-search input{min-height:44px}
+  body.home-bauhaus .bh-search-btn{min-width:44px;min-height:44px}
+  body.home-bauhaus .btn{min-height:44px}
+  body.home-bauhaus .interlink,
+  body.home-bauhaus a.more{padding-top:12px;padding-bottom:12px}
+}
+
+@media (max-width:767px){
+  body.home-bauhaus .foot li > a,
+  body.home-bauhaus .foot .m-sub a{padding:12px 0}
+  body.home-bauhaus .interlink,
+  body.home-bauhaus a.more{padding-top:14px;padding-bottom:14px}
+}
+
+@media (max-width:767px){
+  body.home-bauhaus .foot address a{display:inline-block;padding:10px 0}
+}
+
+/* Tarjetas de guías: formato aprobado (títulos y texto alineados a la izquierda, sin sangría) */
+body.home-bauhaus main .blog-card .blog-content h3.bh-title{text-align:left!important}
+body.home-bauhaus main .blog-card .blog-content p{text-align:left!important;text-indent:0!important}
+
+/* Cajas y párrafos: espacio entre una caja y el texto que sigue (también si hay un script entre medio) */
+body.home-bauhaus :is(.split-grid,.bh-carousel,.tablewrap,.features-grid,.blog-grid,.pricing-grid,.pl-track,.bh-car-serv,.bh-car-planes,.plan-grid,.process-grid,.benefits-layout) + p:not(.plan-note),
+body.home-bauhaus :is(.split-grid,.bh-carousel,.tablewrap,.features-grid,.blog-grid,.pricing-grid,.pl-track,.bh-car-serv,.bh-car-planes,.plan-grid,.process-grid,.benefits-layout) + script + p:not(.plan-note){margin-top:36px!important}
+
+/* Hero de una sola caja (pautas de convivencia): sin columna de reserva */
+body.home-bauhaus .hero.hero-solo{display:block;grid-template-columns:1fr}
+body.home-bauhaus .hero.hero-solo{min-height:0}
+body.home-bauhaus .hero.hero-solo .hero-left{width:100%;max-width:100%;flex:0 0 100%;min-height:100%}
+
+/* Pautas de convivencia: sin barra fija inferior, sin espacio reservado */
+body.home-bauhaus.sin-sticky{padding-bottom:0}
+
+/* Móvil: objetivos táctiles de al menos 44 px (enlaces de texto con área ampliada) */
+@media (max-width:767px){
+  body.home-bauhaus .interlink,
+  body.home-bauhaus .feature-more,
+  body.home-bauhaus .foot-bottom a{display:inline-flex;align-items:center;min-height:44px}
+  body.home-bauhaus main p a,
+  body.home-bauhaus .bh-text-block a,
+  body.home-bauhaus .process-desc a{position:relative}
+  body.home-bauhaus main p a::after,
+  body.home-bauhaus .bh-text-block a::after,
+  body.home-bauhaus .process-desc a::after{content:"";position:absolute;left:-4px;right:-4px;top:-12px;bottom:-12px}
+}
+/* Círculo decorativo de las secciones finales: pistacho (verde de la paleta) */
+body.home-bauhaus .cta::before{background:var(--bh-pistacho)}
+
+/* Descripciones de los heros: texto justificado (los títulos no cambian) */
+body.home-bauhaus .hero-subtext{text-align:justify;text-align-last:left;hyphens:auto}
+
+/* Cajas numeradas (process-step): títulos alineados a la izquierda */
+body.home-bauhaus .process-step .process-title{text-align:left!important}
+
+/* Títulos de heros interiores en escritorio: más grandes (clamp entre 40 y 52 px) */
+@media (min-width:1024px){ body.home-bauhaus.interior .hero h1, body.home-bauhaus.interior .hero h1.h1-chico{font-size:clamp(2.5rem,3.2vw,3.25rem);line-height:1.02} }
+
+/* Revisión móvil: las tarjetas de guías no se estiran por la imagen; enlaces "Leer más" con 44 px */
+body.home-bauhaus .bh-track .blog-card{min-width:0;max-width:100%}
+body.home-bauhaus .bh-track .blog-card img{max-width:100%;height:auto}
+@media (max-width:767px){
+  body.home-bauhaus a.more{display:inline-flex;align-items:center;min-height:44px}
+}
+/* Móvil: carrusel de guías con las flechas debajo y tarjetas a casi todo el ancho */
+@media (max-width:639px){
+  body.home-bauhaus .bh-carousel{flex-wrap:wrap;justify-content:center;gap:12px}
+  body.home-bauhaus .bh-carousel .bh-track{flex:0 0 100%;order:1}
+  body.home-bauhaus .bh-carousel .bh-car-btn{order:2}
+  body.home-bauhaus .bh-carousel .bh-track > .blog-card{flex:0 0 84%}
+}
