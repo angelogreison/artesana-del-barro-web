@@ -1,6 +1,21 @@
 /* Artesana del Barro · site.js (v6, desde cero). Sin dependencias. */
 (function () {
   'use strict';
+  /* Planes en celular: "Ver más" despliega el detalle del plan */
+  (function () {
+    document.querySelectorAll('.pl-track .plan').forEach(function (p) {
+      if (p.getAttribute('data-vm')) return;
+      p.setAttribute('data-vm', '1');
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'bh-more-btn'; b.textContent = 'Ver más';
+      b.addEventListener('click', function () {
+        var open = p.classList.toggle('is-open');
+        b.textContent = open ? 'Ver menos' : 'Ver más';
+      });
+      var list = p.querySelector('.plan-list');
+      (list || p.querySelector('.plan-unit') || p).insertAdjacentElement(list ? 'beforebegin' : 'afterend', b);
+    });
+  })();
   /* Terceros (Google Tag Manager y pixel de Meta): se cargan al primer scroll o toque, o a los 3 s */
   (function () {
     var done = false;
