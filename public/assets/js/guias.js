@@ -4,7 +4,7 @@
   var base = s ? s.src.replace(/assets\/js\/guias\.js.*$/, '') : '/';
   function esc(x) { return String(x).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function card(g) {
-    return '<article class="blog-card"><div class="blog-image"><img src="' + base + esc(g.img) + '" alt="' + esc(g.alt) + '" width="' + g.w + '" height="' + g.h + '" loading="lazy" decoding="async"></div>' +
+    return '<article class="blog-card"><div class="blog-image"><img src="' + base + esc(g.img) + '"' + (g.img640 ? ' srcset="' + base + esc(g.img640) + ' 640w, ' + base + esc(g.img) + ' 1280w" sizes="(max-width:767px) 80vw, 340px"' : '') + ' alt="' + esc(g.alt) + '" width="' + g.w + '" height="' + g.h + '" loading="lazy" decoding="async"></div>' +
       '<div class="blog-content"><span class="bh-cat">' + esc(g.cat) + '</span><h3 class="bh-title">' + esc(g.title) + '</h3><p>' + esc(g.excerpt) + '</p></div>' +
       '<div class="bh-more"><a class="interlink" href="' + base + esc(g.href) + '">Leer la guía</a></div></article>';
   }

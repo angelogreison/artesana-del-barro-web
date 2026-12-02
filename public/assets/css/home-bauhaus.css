@@ -2298,3 +2298,10 @@ body.home-bauhaus.interior .hero-copy > .crumbs a{border-bottom:0!important}
 
 /* Menú móvil: subenlaces de Clases de cerámica con el mismo peso que el resto del menú */
 body.home-bauhaus .menu details .m-sub a{font-weight:400!important}
+
+/* Accesibilidad: texto blanco sobre el rojo (relación 4,5:1) y crédito del pie subrayado */
+body.home-bauhaus .hero .btn.send:not(.wa){color:#fff!important}
+body.home-bauhaus .plan:nth-child(2) .btn{color:#fff!important}
+body.home-bauhaus .reviews-cta .more{color:#fff}
+body.home-bauhaus .cta p{color:#fff!important}
+body.home-bauhaus .foot .foot-bottom a{text-decoration:underline;text-underline-offset:3px}
