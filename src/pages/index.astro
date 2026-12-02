@@ -6,9 +6,6 @@ import WaFab from '../components/WaFab.astro';
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KHZP79KC');</script>
-<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
@@ -37,12 +34,10 @@ import WaFab from '../components/WaFab.astro';
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="/assets/inicio--hero.webp" type="image/webp" fetchpriority="high">
+<link rel="preload" as="image" href="/assets/inicio--hero.webp" imagesrcset="/assets/inicio--hero-640w.webp 640w, /assets/inicio--hero.webp 1280w" imagesizes="100vw" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=371">
 <link rel="dns-prefetch" href="https://elfsightcdn.com">
 
@@ -133,9 +128,6 @@ import WaFab from '../components/WaFab.astro';
   ]
 }
 </script>
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1002053692646882');fbq('track','PageView');
-</script>
 </head>
 <body class="home-bauhaus">
 <!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHZP79KC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
@@ -174,7 +166,7 @@ import WaFab from '../components/WaFab.astro';
 <section class="hero" aria-labelledby="h1">
   <div class="hero-left">
     <div class="hero-media" aria-hidden="true">
-      <img src="/assets/inicio--hero.webp" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
+      <img src="/assets/inicio--hero.webp" srcset="/assets/inicio--hero-640w.webp 640w, /assets/inicio--hero.webp 1280w" sizes="100vw" alt="" width="1280" height="720" fetchpriority="high" decoding="async">
       <video id="heroVideo" data-src="/assets/inicio--hero.mp4?v=20261117" muted loop playsinline preload="none" tabindex="-1"></video>
     </div>
     <div class="hero-copy">
@@ -310,7 +302,7 @@ import WaFab from '../components/WaFab.astro';
         <a class="interlink" href="/servicios/planes-y-horarios/">Planes y horarios</a>
       </div>
     </div>
-    <div class="bh-map"><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.5620447304186!2d-58.43448352445793!3d-34.61523447295056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20de%20Cer%C3%A1mica%20Artesana%20del%20Barro%20%7C%20Clases%20de%20Alfarer%C3%ADa%20y%20Modelado%20%7C%20Caballito%20-%20Almagro!5e0!3m2!1ses-419!2sar!4v1795643828445!5m2!1ses-419!2sar" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa: Artesana del Barro, Otamendi 79, Caballito"></iframe></div>
+    <div class="bh-map"><iframe loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.5620447304186!2d-58.43448352445793!3d-34.61523447295056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20de%20Cer%C3%A1mica%20Artesana%20del%20Barro%20%7C%20Clases%20de%20Alfarer%C3%ADa%20y%20Modelado%20%7C%20Caballito%20-%20Almagro!5e0!3m2!1ses-419!2sar!4v1795643828445!5m2!1ses-419!2sar" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa: Artesana del Barro, Otamendi 79, Caballito"></iframe></div>
   </div>
 </section>
 
@@ -415,7 +407,7 @@ import WaFab from '../components/WaFab.astro';
 <WaFab />
 
 <a class="bh-sticky" href="/servicios/planes-y-horarios/">Ver horarios disponibles</a>
-<script src="/assets/js/site.js?v=17" defer></script>
+<script src="/assets/js/site.js?v=19" defer></script>
 <script>(function(){var b=document.querySelector('.bh-sticky'),t=document.querySelector('.bh-ticker');if(!b||!t)return;function u(){b.classList.toggle('is-on',t.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script>(function(){document.querySelectorAll('.bh-car-btn').forEach(function(b){b.addEventListener('click',function(){var tr=b.parentElement.querySelector('.bh-track');if(!tr)return;var c=tr.querySelector('.blog-card');if(c)tr.scrollBy({left:Number(b.getAttribute('data-dir'))*(c.offsetWidth+24),behavior:'smooth'});});});})();</script>
 <script>(function(){document.querySelectorAll('.bh-car-planes .bh-car-btn').forEach(function(b){b.addEventListener('click',function(){var tr=b.parentElement.querySelector('.pl-track'),c=tr.querySelector('.plan');if(tr&&c)tr.scrollBy({left:Number(b.getAttribute('data-dir'))*(c.offsetWidth+20),behavior:'smooth'});});});})();</script>

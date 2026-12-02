@@ -6,9 +6,6 @@ import WaFab from '../../components/WaFab.astro';
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KHZP79KC');</script>
-<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
@@ -33,10 +30,9 @@ import WaFab from '../../components/WaFab.astro';
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=371">
 <link rel="dns-prefetch" href="https://elfsightcdn.com">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -63,9 +59,6 @@ import WaFab from '../../components/WaFab.astro';
     }
   ]
 }
-</script>
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1002053692646882');fbq('track','PageView');
 </script>
 </head>
 <body class="home-bauhaus interior">
@@ -171,7 +164,7 @@ import WaFab from '../../components/WaFab.astro';
       <p>En el taller no hay un barrio de origen que cuente. Entre quienes pasaron por las clases hay gente de Palermo, Villa Crespo, Boedo, Flores, Parque Chacabuco, San Cristóbal y Balvanera, y cualquier otra zona de CABA es bienvenida.</p>
       <p>No te vamos a prometer minutos de viaje porque dependen de tu casa, de tu hora y del día. Lo que sí te damos son dos referencias fijas para ubicarte: el Subte A, estación Río de Janeiro, a dos cuadras, y el Parque Rivadavia, a una.</p>
     </div>
-    <div class="bh-map"><iframe title="Mapa de ubicación del taller Artesana del Barro, Otamendi 79, Caballito" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.3645!2d-58.4344835!3d-34.6152345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20Artesana%20del%20Barro!5e0!3m2!1ses!2sar!4v1714400000000!5m2!1ses!2sar" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    <div class="bh-map"><iframe loading="lazy" title="Mapa de ubicación del taller Artesana del Barro, Otamendi 79, Caballito" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.3645!2d-58.4344835!3d-34.6152345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20Artesana%20del%20Barro!5e0!3m2!1ses!2sar!4v1714400000000!5m2!1ses!2sar" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </div>
 </section>
 
@@ -239,7 +232,7 @@ import WaFab from '../../components/WaFab.astro';
 
 <WaFab />
 
-<script src="/assets/js/site.js?v=17" defer></script>
+<script src="/assets/js/site.js?v=19" defer></script>
 <a class="bh-sticky" href="/servicios/planes-y-horarios/">Ver horarios disponibles</a>
 <script>(function(){var b=document.querySelector('.bh-sticky'),t=document.querySelector('.bh-ticker');if(!b||!t)return;function u(){b.classList.toggle('is-on',t.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script src="/assets/js/guias.js?v=3" defer></script>

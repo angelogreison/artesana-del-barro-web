@@ -6,9 +6,6 @@ import WaFab from '../../../components/WaFab.astro';
 <!DOCTYPE html>
 <html lang="es">
 <head>
-<!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-KHZP79KC');</script>
-<!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
@@ -33,10 +30,9 @@ import WaFab from '../../../components/WaFab.astro';
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
 <link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=371">
 <link rel="dns-prefetch" href="https://elfsightcdn.com">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
@@ -69,9 +65,6 @@ import WaFab from '../../../components/WaFab.astro';
     }
   ]
 }
-</script>
-<script>
-!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1002053692646882');fbq('track','PageView');
 </script>
 </head>
 <body class="home-bauhaus interior blog-page">
@@ -182,7 +175,7 @@ import WaFab from '../../../components/WaFab.astro';
 
 <WaFab />
 
-<script src="/assets/js/site.js?v=17" defer></script>
+<script src="/assets/js/site.js?v=19" defer></script>
 <a class="bh-sticky" href="/servicios/planes-y-horarios/">Ver horarios disponibles</a>
 <script>(function(){var b=document.querySelector('.bh-sticky'),t=document.querySelector('.bh-ticker');if(!b||!t)return;function u(){b.classList.toggle('is-on',t.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script src="/assets/js/guias.js?v=3" defer></script>
