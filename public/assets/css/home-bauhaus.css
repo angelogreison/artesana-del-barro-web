@@ -2353,3 +2353,16 @@ body.home-bauhaus .bh-title .t-short{display:none}
   body.home-bauhaus .bh-title .t-long{display:none}
   body.home-bauhaus .bh-title .t-short{display:inline}
 }
+/* Tarjetas de guías: foto centrada que llena la caja (sin bandas vacías arriba ni abajo) */
+body.home-bauhaus .blog-card .blog-image,body.blog-page .blog-card .blog-image{height:auto;aspect-ratio:4/3;background:var(--bh-arena);overflow:hidden}
+body.home-bauhaus .blog-card .blog-image img,body.blog-page .blog-card .blog-image img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center center;display:block}
+
+/* Alternancia de fondos en la home tras quitar la comparativa */
+body.home-bauhaus #taller.benefits{background:var(--bh-arena)}
+body.home-bauhaus #mariana.bh-mariana{background:var(--bh-marfil)}
+body.home-bauhaus #planes.pricing{background:#FFF7E8}
+body.home-bauhaus #blog.blog{background:#DCCDB4}
+body.home-bauhaus #opiniones.reviews-sec{background:#FFF7E8}
+body.home-bauhaus #faq.faq-sec{background:#DCCDB4}
+/* FAQ: al pasar el mouse sobre una pregunta cerrada, todo el bloque queda en azafran */
+body.home-bauhaus #faq details:not([open]):hover,body.home-bauhaus #faq details:not([open]):hover>summary{background:var(--bh-azafran)}

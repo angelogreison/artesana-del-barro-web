@@ -25,10 +25,21 @@
       !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
       window.fbq('init', '1002053692646882'); window.fbq('track', 'PageView');
     }
+    /* Solo con la primera interacción real (scroll, toque, tecla o clic). Sin temporizador. */
     ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
       window.addEventListener(ev, loadThirdParty, { once: true, passive: true });
     });
-    setTimeout(loadThirdParty, 3000);
+    /* Mapas embebidos: también recién con la primera interacción */
+    var mapsLoaded = false;
+    function loadMaps() {
+      if (mapsLoaded) return; mapsLoaded = true;
+      document.querySelectorAll('iframe[data-map-src]').forEach(function (f) {
+        f.src = f.getAttribute('data-map-src'); f.removeAttribute('data-map-src');
+      });
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+      window.addEventListener(ev, loadMaps, { once: true, passive: true });
+    });
   })();
   /* Buscador: ejemplos de búsqueda que se alternan en el campo (search-q.rotar) */
   (function () {
@@ -259,9 +270,13 @@
       var copia = items.replace(/<a /g, '<a tabindex="-1" ');
       msgEl.innerHTML = '<span class="ticker-track"><span class="ticker-set">' + items + '<span class="sep" aria-hidden="true">•</span></span>' +
         '<span class="ticker-set" aria-hidden="true">' + copia + '<span class="sep">•</span></span></span>';
-      var track = msgEl.querySelector('.ticker-track'), set = msgEl.querySelector('.ticker-set');
-      var ancho = set.getBoundingClientRect().width;
-      if (ancho) track.style.animationDuration = Math.max(25, Math.round(ancho / 32)) + 's';   /* unos 32 px por segundo */
+      /* Medir después del pintado (evita un reflow forzado dentro de esta misma tarea) */
+      requestAnimationFrame(function () {
+        var track = msgEl.querySelector('.ticker-track'), set = msgEl.querySelector('.ticker-set');
+        if (!track || !set) return;
+        var ancho = set.getBoundingClientRect().width;
+        if (ancho) track.style.animationDuration = Math.max(25, Math.round(ancho / 32)) + 's';   /* unos 32 px por segundo */
+      });
     };
     var armarRotativa = function () {
       msgEl.classList.remove('ticker', 'fijo');
@@ -421,7 +436,7 @@
     } else { loadReviews(); }
   }
 
-  /* ---------- Google Analytics 4: tras la primera interacción o a los 4 s ---------- */
+  /* ---------- Google Analytics 4: solo tras la primera interacción (sin temporizador) ---------- */
   var gaDone = false;
   function loadGA() {
     if (gaDone) return; gaDone = true;
@@ -435,7 +450,6 @@
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
     window.addEventListener(ev, loadGA, { once: true, passive: true });
   });
-  setTimeout(loadGA, 4000);
 
   /* ---------- Planes y horarios: precios [data-price] / [data-sena] y grilla #horarios-grid ---------- */
   var slotGrid = document.getElementById('horarios-grid');
