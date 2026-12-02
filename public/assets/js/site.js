@@ -1,6 +1,20 @@
 /* Artesana del Barro · site.js (v6, desde cero). Sin dependencias. */
 (function () {
   'use strict';
+  /* Terceros (Google Tag Manager y pixel de Meta): se cargan al primer scroll o toque, o a los 3 s */
+  (function () {
+    var done = false;
+    function loadThirdParty() {
+      if (done) return; done = true;
+      (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-KHZP79KC');
+      !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+      window.fbq('init', '1002053692646882'); window.fbq('track', 'PageView');
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+      window.addEventListener(ev, loadThirdParty, { once: true, passive: true });
+    });
+    setTimeout(loadThirdParty, 3000);
+  })();
   /* Buscador: ejemplos de búsqueda que se alternan en el campo (search-q.rotar) */
   (function () {
     var q = document.getElementById('search-q');
@@ -394,7 +408,7 @@
 
   /* ---------- Google Analytics 4: tras la primera interacción o a los 4 s ---------- */
   var gaDone = false;
-  function loadGA() { return;
+  function loadGA() {
     if (gaDone) return; gaDone = true;
     var s = document.createElement('script');
     s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9HD0M84T4R';
