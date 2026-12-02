@@ -5,7 +5,7 @@ import WaFab from '../components/WaFab.astro';
 ---
 <!DOCTYPE html>
 <html lang="es">
-<head>
+<head><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://connect.facebook.net"><link rel="preconnect" href="https://www.google.com">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light only">
@@ -50,6 +50,13 @@ import WaFab from '../components/WaFab.astro';
   "additionalType": "https://schema.org/EducationalOrganization",
   "name": "Artesana del Barro — Taller de Cerámica en Caballito y Almagro",
   "alternateName": "Artesana del Barro",
+  "about": [
+    { "@type": "Thing", "name": "Cerámica" },
+    { "@type": "Thing", "name": "Alfarería" },
+    { "@type": "Thing", "name": "Modelado a mano" },
+    { "@type": "Thing", "name": "Torno alfarero" }
+  ],
+  "knowsAbout": ["Cerámica", "Alfarería", "Modelado a mano", "Torno alfarero", "Horneado de cerámica"],
   "founder": {
     "@type": "Person",
     "name": "Mariana Parra Corrales",
@@ -66,6 +73,13 @@ import WaFab from '../components/WaFab.astro';
   "sameAs": ["https://www.instagram.com/artesanadelbarro", "https://www.tiktok.com/@artesanadelbarro"],
   "telephone": "+5491156206435",
   "email": "artesanadelbarro@gmail.com",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "44",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
   "priceRange": "$$",
   "currenciesAccepted": "ARS",
   "paymentAccepted": "Efectivo, Transferencia, Mercado Pago",
@@ -122,7 +136,7 @@ import WaFab from '../components/WaFab.astro';
     {"@type": "Question", "name": "¿Qué días y horarios tienen las clases de cerámica?", "acceptedAnswer": {"@type": "Answer", "text": "Hay turnos de lunes a sábado: atendemos de lunes a viernes de 9:00 a 20:30 y los sábados hasta las 17:00, y cada turno dura dos horas. En la grilla de horarios ves qué cupos quedan cada día."}},
     {"@type": "Question", "name": "¿Cuánto cuesta una clase de cerámica?", "acceptedAnswer": {"@type": "Answer", "text": "El Plan Modelado cuesta $82.000 por mes y el Plan Alfarería, $93.500. En los dos está todo incluido (pasta, herramientas, esmaltes y horneadas), así que no hay gastos extra de materiales. Todos los detalles están en planes y precios ."}},
     {"@type": "Question", "name": "¿Necesito experiencia o tengo que llevar algo para las clases de cerámica?", "acceptedAnswer": {"@type": "Answer", "text": "No hace falta ninguna de las dos cosas. Vienen personas que nunca tocaron el barro y otras que ya tienen experiencia; en grupos reducidos, las profesoras te van guiando paso a paso, y los materiales los ponemos nosotras."}},
-    {"@type": "Question", "name": "¿Puedo tomar una clase de prueba de cerámica antes de anotarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, y es una buena forma de saber si te gusta. La clase de prueba dura dos horas, no necesitás experiencia y está todo incluido: $28.000 el modelado o $40.000 la alfarería. Si después te anotás al plan, se descuenta."}},
+    {"@type": "Question", "name": "¿Puedo tomar una clase de prueba de cerámica antes de anotarme?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, y es una buena forma de saber si te gusta. La clase de prueba dura dos horas, no necesitás experiencia y tiene materiales y herramientas incluidos: $28.000 el modelado o $40.000 la alfarería. Si después te anotás al plan, se descuenta."}},
     {"@type": "Question", "name": "¿Se puede regalar una clase de cerámica?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Podés regalar una clase con una gift card por una clase de prueba (modelado $28.000, alfarería $40.000) o por un mes de plan. Nos escribís por WhatsApp y lo coordinamos."}},
     {"@type": "Question", "name": "¿Puedo hacer horneado de cerámica con piezas que hice en otro lado?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Si ya hacés tus propias piezas, podés hornearlas en nuestro horno de 70 litros (bizcocho y esmaltado de loza). El precio depende del tamaño y la cantidad: escribinos por WhatsApp y te lo pasamos."}}
   ]
@@ -130,7 +144,7 @@ import WaFab from '../components/WaFab.astro';
 </script>
 </head>
 <body class="home-bauhaus">
-<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHZP79KC" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHZP79KC" title="Google Tag Manager" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
 <noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1002053692646882&ev=PageView&noscript=1"></noscript>
 <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-train" viewBox="0 0 24 24"><rect width="16" height="16" x="4" y="3" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><path d="M8 15h.01"/><path d="M16 15h.01"/></symbol><symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 22a1 1 0 0 1 0-20 10 9 0 0 1 10 9 5 5 0 0 1-5 5h-2.25a1.75 1.75 0 0 0-1.4 2.8l.3.4a1.75 1.75 0 0 1-1.4 2.8z"/><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/></symbol><symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v5.632c0 .424-.272.795-.653.982A6 6 0 0 0 6 14c.006 4 3 7 5 8"/><path d="M10 5H8a2 2 0 0 0 0 4h.68"/><path d="M14 2v5.632c0 .424.272.795.652.982A6 6 0 0 1 18 14c0 4-3 7-5 8"/><path d="M14 5h2a2 2 0 0 1 0 4h-.68"/><path d="M18 22H6"/><path d="M9 2h6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4"/></symbol><symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"/><path d="M8 16H3v5"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol><symbol id="i-wrench" viewBox="0 0 24 24"><path d="m14.622 17.897-10.68-2.913"/><path d="M18.376 2.622a1 1 0 1 1 3.002 3.002L17.36 9.643a.5.5 0 0 0 0 .707l.944.944a2.41 2.41 0 0 1 0 3.408l-.944.944a.5.5 0 0 1-.707 0L8.354 7.348a.5.5 0 0 1 0-.707l.944-.944a2.41 2.41 0 0 1 3.408 0l.944.944a.5.5 0 0 0 .707 0z"/><path d="M9 8c-1.804 2.71-3.97 3.46-6.583 3.948a.507.507 0 0 0-.302.819l7.32 8.883a1 1 0 0 0 1.185.204C12.735 20.405 16 16.792 16 15"/></symbol></defs></svg>
 <a class="skip" href="#contenido">Saltar al contenido</a>
@@ -235,7 +249,7 @@ import WaFab from '../components/WaFab.astro';
         <div class="feature-decorator" aria-hidden="true"></div><div class="feature-photo"><img src="/assets/servicios-clases-de-ceramica-clase-de-prueba--hero.webp" srcset="/assets/servicios-clases-de-ceramica-clase-de-prueba--hero-640w.webp 640w, /assets/servicios-clases-de-ceramica-clase-de-prueba--hero.webp 1164w" sizes="(max-width:767px) 80vw, 360px" alt="Alumnas sonriendo y con el pulgar arriba durante una clase en el taller" width="840" height="840" loading="lazy" decoding="async"></div>
         
         <span class="bh-cat">Clase de prueba</span>
-        <p class="feature-desc bh-desc-title">¿Querés saber si te gusta antes de anotarte? Son dos horas, sin experiencia y con todo incluido. Si después seguís, lo que pagaste se descuenta del plan.</p><span class="feature-price bh-price-body">Modelado $28.000 · Alfarería $40.000</span>
+        <p class="feature-desc bh-desc-title">¿Querés saber si te gusta antes de anotarte? Son dos horas, sin experiencia y con materiales y herramientas incluidos. Si después seguís, lo que pagaste se descuenta del plan.</p><span class="feature-price bh-price-body">Modelado $28.000 · Alfarería $40.000</span>
         <div class="feature-foot"><a class="interlink" href="/servicios/clases-de-ceramica/clase-de-prueba/">Ver la clase de prueba</a></div>
       </article>
       <article class="feature-card">
@@ -263,26 +277,6 @@ import WaFab from '../components/WaFab.astro';
   </div>
 </section>
 
-<!-- COMPARAR -->
-<section id="comparar" class="compare" aria-labelledby="t-comp">
-  <div class="compare-inner">
-    <p class="bh-kicker">Comparar</p>
-    <h2 class="section-title" id="t-comp">¿Modelado o alfarería? Cómo elegir</h2>
-    <div class="tablewrap">
-      <table>
-        <thead><tr><th scope="col"><span class="sr">Característica</span></th><th scope="col">Plan Modelado</th><th scope="col">Plan Alfarería</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Técnica</th><td>Modelado manual en mesa</td><td>Alfarería en torno profesional</td></tr>
-          <tr><th scope="row">Precio</th><td>$82.000 por mes</td><td>$93.500 por mes</td></tr>
-          <tr><th scope="row">Qué trabajás</th><td>Piezas hechas a mano, hasta el esmaltado final</td><td>Centrado, apertura y levantado de paredes</td></tr>
-          <tr><th scope="row">Incluye</th><td>Pasta, herramientas, esmaltes y horneadas</td><td>Pasta, herramientas, esmaltes y horneadas</td></tr>
-          <tr><th scope="row">Turnos</th><td>De 2 horas, en grupos reducidos</td><td>De 2 horas, en grupos reducidos (hay un turno para quienes ya tienen experiencia)</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p class="compare-links"><a class="more" href="/blog/modelado-o-torneado/">Leer la guía: modelado vs alfarería</a><a class="more" href="/servicios/planes-y-horarios/">Ver planes y horarios</a></p>
-  </div>
-</section>
 
 <!-- EL TALLER -->
 <section id="taller" class="benefits" aria-labelledby="t-taller">
@@ -302,7 +296,7 @@ import WaFab from '../components/WaFab.astro';
         <a class="interlink" href="/servicios/planes-y-horarios/">Planes y horarios</a>
       </div>
     </div>
-    <div class="bh-map"><iframe loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.5620447304186!2d-58.43448352445793!3d-34.61523447295056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20de%20Cer%C3%A1mica%20Artesana%20del%20Barro%20%7C%20Clases%20de%20Alfarer%C3%ADa%20y%20Modelado%20%7C%20Caballito%20-%20Almagro!5e0!3m2!1ses-419!2sar!4v1795643828445!5m2!1ses-419!2sar" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa: Artesana del Barro, Otamendi 79, Caballito"></iframe></div>
+    <div class="bh-map"><iframe loading="lazy" data-map-src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.5620447304186!2d-58.43448352445793!3d-34.61523447295056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccb0023352541%3A0x18e157f61a886b98!2sTaller%20de%20Cer%C3%A1mica%20Artesana%20del%20Barro%20%7C%20Clases%20de%20Alfarer%C3%ADa%20y%20Modelado%20%7C%20Caballito%20-%20Almagro!5e0!3m2!1ses-419!2sar!4v1795643828445!5m2!1ses-419!2sar" width="100%" height="100%" style="border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa: Artesana del Barro, Otamendi 79, Caballito"></iframe></div>
   </div>
 </section>
 
@@ -327,26 +321,49 @@ import WaFab from '../components/WaFab.astro';
     <p class="bh-kicker">Planes</p>
     <h2 class="section-title" id="t-planes">Planes y precios</h2>
     <div class="bh-carousel bh-car-planes"><button type="button" class="bh-car-btn bh-car-m" data-dir="-1" aria-label="Plan anterior">&#8249;</button><div class="pricing-grid pl-track">
-      <article class="plan"><span class="plan-tag">Temporada de verano</span>
+            <article class="plan">
         <h3 class="plan-name">Plan Verano</h3>
         <p class="plan-price">$50.000</p>
         <p class="plan-unit">Por mes</p>
-        <ul class="plan-list"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>2 clases durante el mes</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta y materiales incluidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Herramientas necesarias para trabajar</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Primera horneada (hasta 18 cm)</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Vigente del 01/12/2026 al 28/02/2027</li></ul>
+        <p>Aprendizaje práctico con técnicas de pellizco, chorizo y plancha para crear vajilla o piezas escultóricas.</p>
+        <ul class="plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta y materiales incluidos</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Herramientas necesarias para trabajar</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Primera horneada de tus piezas (hasta 18 cm)</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Días fijos, con posibilidad de reprogramar hasta una clase con 3 horas de anticipación</li>
+        </ul>
+        <p>Vigente del 01/12/2026 al 28/02/2027, con 2 clases de 2 horas cada una.</p>
+        <p><strong>Bonus:</strong> 10% de descuento en tu primer mes completo si te sumás al plan mensual, y acceso a un grupo de WhatsApp exclusivo. Exclusivo hasta el final de febrero. Limitado a 10 vacantes.</p>
         <a class="btn btn-primary" href="/servicios/planes-y-horarios/#horarios"><span class="b-long">Ver turnos de verano</span><span class="b-short">Turnos verano</span></a>
       </article>
-      <article class="plan"><span class="plan-tag">Para crear con las manos</span>
+      <article class="plan">
         <h3 class="plan-name">Plan Modelado</h3>
         <p class="plan-price">$82.000</p>
         <p class="plan-unit">Por mes</p>
-        <ul class="plan-list"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Hasta 4 clases al mes (2 horas cada una)</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta y materiales incluidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Herramientas y esmaltes incluidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Horneadas incluidas (hasta 18 cm)</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Reprogramación flexible de clases</li></ul>
-        <a class="btn btn-primary" href="/servicios/planes-y-horarios/#horarios"><span class="b-long">Ver modelado a mano</span><span class="b-short">Turnos modelado</span></a>
+        <p>Trabajás el barro con las manos sobre la mesa: pellizco, chorizo y plancha para hacer vajilla o piezas escultóricas.</p>
+        <ul class="plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Hasta 4 clases al mes (2 horas cada una)</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta y materiales incluidos</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Herramientas y esmaltes incluidos</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Horneadas incluidas (hasta 18 cm)</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Reprogramación flexible de clases</li>
+        </ul>
+        <a class="btn btn-primary" href="/servicios/planes-y-horarios/#horarios"><span class="b-long">Ver turnos de modelado</span><span class="b-short">Turnos modelado</span></a>
       </article>
-      <article class="plan"><span class="plan-tag">Para aprender en torno</span>
+      <article class="plan">
         <h3 class="plan-name">Plan Alfarería</h3>
         <p class="plan-price">$93.500</p>
         <p class="plan-unit">Por mes</p>
-        <ul class="plan-list"><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>4 tornos alfareros profesionales incluidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Enfocado 100% en torno alfarero</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Hasta 4 clases al mes (2 horas cada una)</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta, herramientas y esmaltes incluidos</li><li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Horneadas incluidas (hasta 18 cm)</li></ul>
-        <a class="btn btn-primary" href="/servicios/planes-y-horarios/#horarios"><span class="b-long">Ver alfarería</span><span class="b-short">Turnos alfarería</span></a>
+        <p>Aprendés a centrar la pasta, abrir la pieza y levantar las paredes en el torno, para llegar a piezas redondas hechas por vos.</p>
+        <ul class="plan-list">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>4 tornos alfareros profesionales incluidos</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Enfocado 100% en torno alfarero</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Hasta 4 clases al mes (2 horas cada una)</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Pasta, herramientas y esmaltes incluidos</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Horneadas incluidas (hasta 18 cm)</li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg>Reprogramación flexible de clases</li>
+        </ul>
+        <a class="btn btn-primary" href="/servicios/planes-y-horarios/#horarios"><span class="b-long">Ver turnos de alfarería</span><span class="b-short">Turnos alfarería</span></a>
       </article></div><button type="button" class="bh-car-btn bh-car-m" data-dir="1" aria-label="Plan siguiente">&#8250;</button></div>
   </div>
     <p class="plan-note">Reservá con el 50% de seña. El resto se abona en la primera clase o antes del 06 del mes, lo que ocurra primero.</p>
@@ -382,7 +399,7 @@ import WaFab from '../components/WaFab.astro';
       <details><summary>¿Qué días y horarios tienen las clases de cerámica?</summary><div class="ans"><p>Hay turnos de lunes a sábado: atendemos de lunes a viernes de 9:00 a 20:30 y los sábados hasta las 17:00, y cada turno dura dos horas. En la <a href="/servicios/planes-y-horarios/#horarios">grilla de horarios</a> ves qué cupos quedan cada día.</p></div></details>
       <details><summary>¿Cuánto cuesta una clase de cerámica?</summary><div class="ans"><p>El Plan Modelado cuesta $82.000 por mes y el Plan Alfarería, $93.500. En los dos está todo incluido (pasta, herramientas, esmaltes y horneadas), así que no hay gastos extra de materiales. Todos los detalles están en <a href="/servicios/planes-y-horarios/">planes y precios</a>.</p></div></details>
       <details><summary>¿Necesito experiencia o tengo que llevar algo para las clases de cerámica?</summary><div class="ans"><p>No hace falta ninguna de las dos cosas. Vienen personas que nunca tocaron el barro y otras que ya tienen experiencia; en grupos reducidos, las profesoras te van guiando paso a paso, y los materiales los ponemos nosotras.</p></div></details>
-      <details><summary>¿Puedo tomar una clase de prueba de cerámica antes de anotarme?</summary><div class="ans"><p>Sí, y es una buena forma de saber si te gusta. La <a href="/servicios/clases-de-ceramica/clase-de-prueba/">clase de prueba</a> dura dos horas, no necesitás experiencia y está todo incluido: $28.000 el modelado o $40.000 la alfarería. Si después te anotás al plan, se descuenta.</p></div></details>
+      <details><summary>¿Puedo tomar una clase de prueba de cerámica antes de anotarme?</summary><div class="ans"><p>Sí, y es una buena forma de saber si te gusta. La <a href="/servicios/clases-de-ceramica/clase-de-prueba/">clase de prueba</a> dura dos horas, no necesitás experiencia y tiene materiales y herramientas incluidos: $28.000 el modelado o $40.000 la alfarería. Si después te anotás al plan, se descuenta.</p></div></details>
       <details><summary>¿Se puede regalar una clase de cerámica?</summary><div class="ans"><p>Sí. Podés <a href="/servicios/clases-de-ceramica/regalar-una-clase/">regalar una clase</a> con una gift card por una clase de prueba (modelado $28.000, alfarería $40.000) o por un mes de plan. Nos escribís por WhatsApp y lo coordinamos.</p></div></details>
       <details><summary>¿Puedo hacer horneado de cerámica con piezas que hice en otro lado?</summary><div class="ans"><p>Sí. Si ya hacés tus propias piezas, podés <a href="/servicios/horneado-ceramica/">hornearlas en nuestro horno de 70 litros</a> (bizcocho y esmaltado de loza). El precio depende del tamaño y la cantidad: escribinos por WhatsApp y te lo pasamos.</p></div></details>
     </div>
@@ -407,7 +424,7 @@ import WaFab from '../components/WaFab.astro';
 <WaFab />
 
 <a class="bh-sticky" href="/servicios/planes-y-horarios/">Ver horarios disponibles</a>
-<script src="/assets/js/site.js?v=20" defer></script>
+<script src="/assets/js/site.js?v=22" defer></script>
 <script>(function(){var b=document.querySelector('.bh-sticky'),t=document.querySelector('.bh-ticker');if(!b||!t)return;function u(){b.classList.toggle('is-on',t.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script>(function(){document.querySelectorAll('.bh-car-btn').forEach(function(b){b.addEventListener('click',function(){var tr=b.parentElement.querySelector('.bh-track');if(!tr)return;var c=tr.querySelector('.blog-card');if(c)tr.scrollBy({left:Number(b.getAttribute('data-dir'))*(c.offsetWidth+24),behavior:'smooth'});});});})();</script>
 <script>(function(){document.querySelectorAll('.bh-car-planes .bh-car-btn').forEach(function(b){b.addEventListener('click',function(){var tr=b.parentElement.querySelector('.pl-track'),c=tr.querySelector('.plan');if(tr&&c)tr.scrollBy({left:Number(b.getAttribute('data-dir'))*(c.offsetWidth+20),behavior:'smooth'});});});})();</script>

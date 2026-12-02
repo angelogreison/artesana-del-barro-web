@@ -1,0 +1,103 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import WaFab from '../components/WaFab.astro';
+---
+<!DOCTYPE html>
+<html lang="es">
+<head><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://connect.facebook.net"><link rel="preconnect" href="https://www.google.com">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#FFF7E8">
+<title>Sobre mí · Artesana del Barro</title>
+<meta name="description" content="Mariana Parra, arquitecta y ceramista venezolana. Fundó Artesana del Barro en enero de 2024 en Caballito, con clases de modelado a mano y torno para principiantes.">
+<link rel="canonical" href="https://artesanadelbarro.com.ar/sobre-mi/">
+
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Artesana del Barro">
+<meta property="og:title" content="Sobre mí · Artesana del Barro">
+<meta property="og:description" content="Mariana Parra, arquitecta y ceramista venezolana. Fundó Artesana del Barro en enero de 2024 en Caballito, con clases de modelado a mano y torno para principiantes.">
+<meta property="og:url" content="https://artesanadelbarro.com.ar/sobre-mi/">
+<meta property="og:image" content="https://artesanadelbarro.com.ar/assets/inicio--mariana-parra-corrales-artesan.webp">
+<meta property="og:locale" content="es_AR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sobre mí · Artesana del Barro">
+<meta name="twitter:description" content="Mariana Parra, arquitecta y ceramista venezolana. Fundó Artesana del Barro en enero de 2024 en Caballito, con clases de modelado a mano y torno para principiantes.">
+<meta name="twitter:image" content="https://artesanadelbarro.com.ar/assets/inicio--mariana-parra-corrales-artesan.webp">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
+<link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=377">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
+
+</head>
+<body class="home-bauhaus interior sin-sticky">
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHZP79KC" title="Google Tag Manager" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+<noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1002053692646882&ev=PageView&noscript=1"></noscript>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<Header />
+
+<main id="contenido" tabindex="-1">
+<section class="hero" aria-labelledby="h1">
+  <div class="hero-left">
+    <div class="hero-media"><img src="/assets/inicio--mariana-parra-corrales-artesan.webp" alt="Mariana Parra Corrales, ceramista y docente de Artesana del Barro, con delantal turquesa en el taller" width="1028" height="1028" fetchpriority="high" decoding="async"></div>
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li>Sobre mí</li></ol></nav>
+      <p class="hero-label">Quién enseña en el taller</p>
+      <h1 id="h1">Hola, soy Mariana</h1>
+      <p class="hero-subtext">Artesana del Barro es el taller que fundé en enero de 2024 en Caballito. Acá te cuento de dónde vengo y por qué creo que la cerámica es para todas.</p>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="enroll" id="inscripcion">
+      <h2>Reservá tu lugar</h2>
+      <form id="enroll" novalidate>
+        <div class="field"><label for="f-nombre">Nombre y apellido</label><input id="f-nombre" name="nombre" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></div>
+        <div class="field"><label for="f-wa">WhatsApp</label><input id="f-wa" name="whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="+54 9 11 …" required></div>
+        <div class="two">
+          <div class="field"><label for="f-dia">Día</label><select id="f-dia" name="dia" required><option value="">Elegí un día</option></select></div>
+          <div class="field"><label for="f-hor">Horario</label><select id="f-hor" name="horario" required disabled><option value="">Elegí primero un día</option></select></div>
+        </div>
+        <div class="field" id="f-plan-wrap" hidden><label for="f-plan">Plan</label><select id="f-plan" name="plan"><option value="Modelado">Plan Modelado · $82.000 por mes</option><option value="Verano">Plan Verano · $50.000</option></select></div>
+        <div class="hp" aria-hidden="true"><label>No completar <input name="web" tabindex="-1" autocomplete="off"></label></div>
+        <div class="price-box" id="enroll-price" aria-live="polite" hidden></div>
+        <p class="err" id="enroll-err" role="alert">Completá todos los datos para reservar.</p>
+        <button class="btn send block" type="submit">Reservar mi lugar</button>
+      </form>
+      <noscript><p class="fine"><a href="https://wa.me/5491156206435" target="_blank" rel="noopener noreferrer"><u>Escribinos por WhatsApp</u></a> para inscribirte.</p></noscript>
+    </div>
+  </div>
+</section>
+<section class="bh-bg-1" aria-labelledby="t-historia"><div class="bh-text-block">
+  <h2 id="t-historia">Mi historia</h2>
+  <p>¡Hola! Soy Mariana Parra, Artesana del Barro. Soy de Maracay, Venezuela, llegué a Argentina en 2019. Mi camino en el arte comenzó desde muy pequeña, haciendo pequeñas casitas para el pesebre. Sin embargo, fue en 2020, seis meses después de haber llegado a Argentina, cuando realmente redescubrí mi pasión por la cerámica. Un taller virtual me dio la oportunidad de explorar un mundo que me transformó y que nunca imaginé que podría ser tan significativo en mi vida.</p>
+  <p>Me recibí de arquitecta a los 21 años, y a los 30 años sumé a mi formación profesional mi experiencia como Project Manager y técnica ceramista. Siempre he tenido un entusiasmo insaciable por aprender y crecer; para mí, la creatividad va más allá del arte, es un movimiento constante de estudio y aplicación.</p>
+</div></section>
+<section class="bh-bg-2" aria-labelledby="t-taller"><div class="bh-text-block">
+  <h2 id="t-taller">El taller</h2>
+  <p>Fundé Artesana del Barro en enero de 2024, un espacio donde cada persona puede descubrir su creatividad y desarrollar su artista interior. He guiado a más de 350 alumnas de todas las edades, muchas de ellas llegando con la duda de si son capaces de crear, y todas saliendo empoderadas y sorprendidas con sus logros.</p>
+  <p>En mi taller, la cerámica es más que un oficio; es una filosofía de vida que nos enseña a soltar la necesidad de resultados inmediatos y a disfrutar del proceso de creación. Nuestros pilares son la creatividad, la exploración artística y la educación, y creo firmemente que el arte es una habilidad que todos podemos desarrollar.</p>
+</div></section>
+<section class="bh-bg-1" aria-labelledby="t-gracias"><div class="bh-text-block">
+  <h2 id="t-gracias">Gracias, Argentina</h2>
+  <p>Estoy profundamente agradecida con Argentina, un país que me ha brindado la oportunidad de crecer personal y profesionalmente. Este camino no ha sido fácil ni rápido, pero ha estado lleno de aprendizaje y desarrollo… ¡como la cerámica misma y sus procesos!</p>
+  <p>Al enseñar lo que amo, siento que estoy retribuyendo a la vida y a esta tierra todo lo que me ha dado; eso es mi propósito. Te invito a sumarte a este viaje de descubrimiento, donde todos podemos encontrar la magia de la cerámica.</p>
+</div></section>
+<section class="cta" aria-labelledby="t-fin"><div class="cta-content"><h2 id="t-fin">¿Querés venir a probar?</h2><p>Escribime por WhatsApp y te cuento los horarios y los planes disponibles.</p><div class="cta-buttons"><a class="btn btn-primary" href="https://wa.me/5491156206435?text=%C2%A1Hola%20Mariana!%20Quiero%20reservar%20un%20lugar%20en%20el%20taller.%20%C2%BFMe%20pas%C3%A1s%20los%20horarios%20disponibles%3F" target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a></div></div></section>
+</main>
+<Footer />
+
+<WaFab />
+
+<script src="/assets/js/site.js?v=22" defer></script>
+
+</body>
+</html>
