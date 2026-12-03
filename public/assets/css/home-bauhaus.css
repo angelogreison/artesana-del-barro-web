@@ -35,6 +35,12 @@ body.home-bauhaus .site-header{background:var(--bh-marfil);border-bottom:4px sol
 body.home-bauhaus .bar .brand img{height:44px;width:auto}
 body.home-bauhaus .nav-desktop a{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;white-space:nowrap}
 body.home-bauhaus .nav-desktop a:hover{color:var(--bh-rojo)}
+/* Resultados del buscador: el panel es blanco, así que el texto tiene que ser oscuro (la barra hereda color claro) */
+body.home-bauhaus .infobar .bh-search .results a{color:var(--bh-chocolate)!important}
+body.home-bauhaus .infobar .bh-search .results li,
+body.home-bauhaus .infobar .bh-search .results .none,
+body.home-bauhaus .infobar .bh-search .results .none a{color:var(--bh-chocolate)!important}
+body.home-bauhaus .infobar .bh-search .results span{color:#5a3a2a!important}
 /* Menú de escritorio: sin saltos de línea; en pantallas medianas se achica para que entren todos los ítems */
 @media (min-width:768px) and (max-width:1359px){
   body.home-bauhaus .nav-desktop{gap:0}
