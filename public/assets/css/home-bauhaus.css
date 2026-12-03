@@ -35,6 +35,8 @@ body.home-bauhaus .site-header{background:var(--bh-marfil);border-bottom:4px sol
 body.home-bauhaus .bar .brand img{height:44px;width:auto}
 body.home-bauhaus .nav-desktop a{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;white-space:nowrap}
 body.home-bauhaus .nav-desktop a:hover{color:var(--bh-rojo)}
+/* El panel del buscador en la barra tiene que quedar por encima del encabezado sticky (z-index 100) */
+body.home-bauhaus .infobar .bh-search{z-index:200}
 /* Resultados del buscador: el panel es blanco, así que el texto tiene que ser oscuro (la barra hereda color claro) */
 body.home-bauhaus .infobar .bh-search .results a{color:var(--bh-chocolate)!important}
 body.home-bauhaus .infobar .bh-search .results li,
