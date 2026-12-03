@@ -1,6 +1,28 @@
 /* Artesana del Barro · site.js (v6, desde cero). Sin dependencias. */
 (function () {
   'use strict';
+  /* ---------- Consentimiento de cookies (banner). Sin consentimiento no se cargan GTM, Meta Pixel ni GA4 ---------- */
+  var CK_KEY = 'ab_cookies';
+  var ckTP = null, ckGA = null;
+  function ckGet() { try { return localStorage.getItem(CK_KEY); } catch (_) { return null; } }
+  function ckSet(v) { try { if (v) localStorage.setItem(CK_KEY, v); else localStorage.removeItem(CK_KEY); } catch (_) {} }
+  function cookiesOK() { return ckGet() === 'si'; }
+  function ckCargar() { if (ckTP) ckTP(); if (ckGA) ckGA(); }
+  function ckQuitar() { var b = document.getElementById('ck-banner'); if (b) b.parentNode.removeChild(b); }
+  function ckMostrar() {
+    if (document.getElementById('ck-banner')) return;
+    var b = document.createElement('div');
+    b.id = 'ck-banner'; b.className = 'ck-banner'; b.setAttribute('role', 'region'); b.setAttribute('aria-label', 'Aviso de cookies');
+    b.innerHTML = '<div class="ck-in"><p class="ck-txt"><strong>Cookies de medición.</strong> Usamos Google Analytics, Google Tag Manager y Meta Pixel. Si aceptás, se cargan; si rechazás, no. <a href="/politica-de-privacidad/">Más info</a></p><div class="ck-btns"><button type="button" class="ck-no">Rechazar</button><button type="button" class="ck-yes">Aceptar</button></div></div>';
+    document.body.appendChild(b);
+    b.querySelector('.ck-yes').addEventListener('click', function () { ckSet('si'); ckQuitar(); ckCargar(); });
+    b.querySelector('.ck-no').addEventListener('click', function () { ckSet('no'); ckQuitar(); });
+  }
+  document.addEventListener('click', function (e) {
+    var t = e.target.closest && e.target.closest('[data-ck-reset]');
+    if (!t) return;
+    e.preventDefault(); ckSet(null); ckQuitar(); ckMostrar();
+  });
   /* Planes en celular: "Ver más" despliega el detalle del plan */
   (function () {
     document.querySelectorAll('.pl-track .plan').forEach(function (p) {
@@ -20,15 +42,34 @@
   (function () {
     var done = false;
     function loadThirdParty() {
-      if (done) return; done = true;
+      if (done || !cookiesOK()) return; done = true;
       (function (w, d, s, l, i) { w[l] = w[l] || []; w[l].push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' }); var f = d.getElementsByTagName(s)[0], j = d.createElement(s), dl = l != 'dataLayer' ? '&l=' + l : ''; j.async = true; j.src = 'https://www.googletagmanager.com/gtm.js?id=' + i + dl; f.parentNode.insertBefore(j, f); })(window, document, 'script', 'dataLayer', 'GTM-KHZP79KC');
       !function (f, b, e, v, n, t, s) { if (f.fbq) return; n = f.fbq = function () { n.callMethod ? n.callMethod.apply(n, arguments) : n.queue.push(arguments) }; if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0'; n.queue = []; t = b.createElement(e); t.async = !0; t.src = v; s = b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t, s); }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
       window.fbq('init', '1002053692646882'); window.fbq('track', 'PageView');
     }
+    ckTP = loadThirdParty;
+    /* Solo con la primera interacción real (scroll, toque, tecla o clic). Sin temporizador. */
     ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
       window.addEventListener(ev, loadThirdParty, { once: true, passive: true });
     });
-    setTimeout(loadThirdParty, 3000);
+    /* Mapas embebidos: también recién con la primera interacción */
+    var mapsLoaded = false;
+    function loadMaps() {
+      if (mapsLoaded) return; mapsLoaded = true;
+      document.querySelectorAll('iframe[data-map-src]').forEach(function (f) {
+        f.src = f.getAttribute('data-map-src'); f.removeAttribute('data-map-src');
+      });
+    }
+    ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
+      window.addEventListener(ev, loadMaps, { once: true, passive: true });
+    });
+    /* Y también cuando el mapa se acerca a la pantalla (página corta o sin scroll) */
+    if ('IntersectionObserver' in window && document.querySelector('iframe[data-map-src]')) {
+      var mapObs = new IntersectionObserver(function (entries) {
+        if (entries.some(function (e) { return e.isIntersecting; })) { loadMaps(); mapObs.disconnect(); }
+      }, { rootMargin: '300px 0px' });
+      document.querySelectorAll('iframe[data-map-src]').forEach(function (f) { mapObs.observe(f); });
+    }
   })();
   /* Buscador: ejemplos de búsqueda que se alternan en el campo (search-q.rotar) */
   (function () {
@@ -259,9 +300,13 @@
       var copia = items.replace(/<a /g, '<a tabindex="-1" ');
       msgEl.innerHTML = '<span class="ticker-track"><span class="ticker-set">' + items + '<span class="sep" aria-hidden="true">•</span></span>' +
         '<span class="ticker-set" aria-hidden="true">' + copia + '<span class="sep">•</span></span></span>';
-      var track = msgEl.querySelector('.ticker-track'), set = msgEl.querySelector('.ticker-set');
-      var ancho = set.getBoundingClientRect().width;
-      if (ancho) track.style.animationDuration = Math.max(25, Math.round(ancho / 32)) + 's';   /* unos 32 px por segundo */
+      /* Medir después del pintado (evita un reflow forzado dentro de esta misma tarea) */
+      requestAnimationFrame(function () {
+        var track = msgEl.querySelector('.ticker-track'), set = msgEl.querySelector('.ticker-set');
+        if (!track || !set) return;
+        var ancho = set.getBoundingClientRect().width;
+        if (ancho) track.style.animationDuration = Math.max(25, Math.round(ancho / 32)) + 's';   /* unos 32 px por segundo */
+      });
     };
     var armarRotativa = function () {
       msgEl.classList.remove('ticker', 'fijo');
@@ -394,8 +439,14 @@
   if (searchBtn && searchPanel) {
     searchBtn.addEventListener('click', function () { setSearch(searchPanel.hidden); });
     var sq = document.getElementById('search-q'), tm;
-    sq.addEventListener('input', function () { clearTimeout(tm); tm = setTimeout(function () { run(sq.value); }, 120); });
-    document.getElementById('search-form').addEventListener('submit', function (e) { e.preventDefault(); run(sq.value); var a = document.querySelector('#search-results a'); if (a) a.focus(); });
+    /* El índice se carga al tocar el campo (la barra está siempre visible, no solo al abrir el panel) */
+    sq.addEventListener('focus', loadIndex);
+    sq.addEventListener('input', function () { loadIndex(); clearTimeout(tm); tm = setTimeout(function () { run(sq.value); }, 120); });
+    /* Enter: muestra los resultados y abre el primero */
+    document.getElementById('search-form').addEventListener('submit', function (e) {
+      e.preventDefault(); loadIndex(); run(sq.value);
+      var a = document.querySelector('#search-results a'); if (a) window.location.href = a.href;
+    });
     document.getElementById('search-suggest').addEventListener('click', function (e) {
       var b = e.target.closest('button[data-q]'); if (!b) return; sq.value = b.getAttribute('data-q'); run(sq.value); sq.focus();
     });
@@ -404,12 +455,54 @@
 
   loadSheet();
 
-  /* ---------- Reseñas de Google (Elfsight) cargadas al acercarse ---------- */
+  /* ---------- WebMCP: herramientas de solo lectura para agentes (solo si el navegador las soporta) ---------- */
+  if (document.modelContext && typeof document.modelContext.registerTool === 'function') {
+    try {
+      var WM_DATOS = {
+        contacto: {
+          nombre: 'Artesana del Barro',
+          titular: 'Mariana Virginia Parra Corrales',
+          direccion: 'Otamendi 79, Caballito (límite con Almagro), Ciudad Autónoma de Buenos Aires',
+          whatsapp: '+54 9 11 5620-6435',
+          email: 'artesanadelbarro@gmail.com',
+          horarios: 'Lunes a viernes de 9:00 a 20:30; sábados hasta las 17:00; domingos cerrado'
+        },
+        planes: [
+          { nombre: 'Plan Modelado', precio_mensual: '$82.000' },
+          { nombre: 'Plan Alfarería', precio_mensual: '$93.500' },
+          { nombre: 'Plan Verano', precio: '$50.000' }
+        ],
+        clase_de_prueba: {
+          duracion: '2 horas',
+          modelado: '$28.000',
+          alfareria: '$40.000',
+          materiales: 'Incluidos (materiales y herramientas). Las horneadas y el esmaltado tienen costo extra.'
+        }
+      };
+      var WM_TOOLS = [
+        { name: 'obtener_contacto', description: 'Devuelve el nombre, la dirección, el WhatsApp, el email y los horarios de Artesana del Barro, taller de cerámica en Caballito, CABA.', fn: function () { return WM_DATOS.contacto; } },
+        { name: 'obtener_planes', description: 'Devuelve los planes de clases de cerámica y sus precios.', fn: function () { return WM_DATOS.planes; } },
+        { name: 'obtener_clase_de_prueba', description: 'Devuelve la duración y los precios de la clase de prueba de modelado y de alfarería.', fn: function () { return WM_DATOS.clase_de_prueba; } }
+      ];
+      WM_TOOLS.forEach(function (t) {
+        document.modelContext.registerTool({
+          name: t.name,
+          description: t.description,
+          annotations: { readOnlyHint: true },
+          execute: async function () { return t.fn(); }
+        });
+      });
+    } catch (_) {}
+  }
+
+  /* ---------- Reseñas de Google (reputationhub) cargadas al acercarse ---------- */
   var rev = document.getElementById('reviews-widget');
   function loadReviews() {
-    if (document.getElementById('elf-js')) return;
+    if (document.getElementById('rh-js')) return;
+    var f = rev && rev.querySelector('iframe[data-src]');
+    if (f) { f.src = f.getAttribute('data-src'); f.removeAttribute('data-src'); }
     var s = document.createElement('script');
-    s.id = 'elf-js'; s.src = 'https://elfsightcdn.com/platform.js'; s.async = true;
+    s.id = 'rh-js'; s.src = 'https://reputationhub.site/reputation/assets/review-widget.js'; s.async = true;
     document.head.appendChild(s);
   }
   if (rev) {
@@ -421,10 +514,11 @@
     } else { loadReviews(); }
   }
 
-  /* ---------- Google Analytics 4: tras la primera interacción o a los 4 s ---------- */
+  /* ---------- Google Analytics 4: solo tras la primera interacción (sin temporizador) ---------- */
+  ckGA = loadGA;
   var gaDone = false;
   function loadGA() {
-    if (gaDone) return; gaDone = true;
+    if (gaDone || !cookiesOK()) return; gaDone = true;
     var s = document.createElement('script');
     s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=G-9HD0M84T4R';
     document.head.appendChild(s);
@@ -435,7 +529,6 @@
   ['pointerdown', 'keydown', 'scroll', 'touchstart'].forEach(function (ev) {
     window.addEventListener(ev, loadGA, { once: true, passive: true });
   });
-  setTimeout(loadGA, 4000);
 
   /* ---------- Planes y horarios: precios [data-price] / [data-sena] y grilla #horarios-grid ---------- */
   var slotGrid = document.getElementById('horarios-grid');

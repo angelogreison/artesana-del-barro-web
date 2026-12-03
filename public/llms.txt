@@ -6,6 +6,10 @@ Artesana del Barro es un taller y escuela de clases de cerámica ubicado en el b
 
 En búsquedas frecuentes, "curso de cerámica", "clases de cerámica" y "taller de cerámica" son equivalentes para este negocio: designan lo mismo (clases presenciales periódicas), no una capacitación de un solo día.
 
+## Búsqueda
+
+Buscador del sitio para agentes (Markdown): https://artesanadelbarro.com.ar/.well-known/search?q={query}
+
 ## Servicios
 
 - Plan Modelado: 4 clases de 2 horas por mes, modelado manual en mesa (pellizco, chorizo y plancha). Pasta, materiales, herramientas, esmaltes y horneadas incluidos. Piezas de hasta 18 cm.
@@ -50,7 +54,12 @@ Atención de lunes a viernes de 9:00 a 20:30 y sábados hasta las 17:00; clases 
 - [Etapas del proceso](https://artesanadelbarro.com.ar/blog/como-se-hace-la-ceramica/): de la arcilla húmeda a la pieza terminada.
 - [Qué se hace en una clase de alfarería](https://artesanadelbarro.com.ar/blog/torno-alfarero/): qué piezas se hacen en el torno y cómo es el proceso.
 - [Opiniones](https://artesanadelbarro.com.ar/blog/opiniones-del-taller/): reseñas reales de Google de quienes asistieron.
+- [Sobre mí](https://artesanadelbarro.com.ar/sobre-mi/): Mariana Parra Corrales, arquitecta y ceramista, fundadora del taller en enero de 2024.
 - [Contacto](https://artesanadelbarro.com.ar/contacto/): WhatsApp, email y cómo coordinar tu visita.
+- [Términos y condiciones](https://artesanadelbarro.com.ar/terminos-y-condiciones/): reglas de inscripción, pagos, cancelaciones y revocación.
+- [Política de privacidad](https://artesanadelbarro.com.ar/politica-de-privacidad/): qué datos se guardan, para qué y con quién se comparten.
+- [Aviso legal](https://artesanadelbarro.com.ar/aviso-legal/): datos del responsable y defensa de las y los consumidores.
+
 ## El taller
 
 - Nombre: Artesana del Barro
@@ -60,4 +69,3 @@ Atención de lunes a viernes de 9:00 a 20:30 y sábados hasta las 17:00; clases 
 - Teléfono/WhatsApp: +54 9 11 5620-6435
 - Email: artesanadelbarro@gmail.com
 - Instagram: @artesanadelbarro · TikTok: @artesanadelbarro
-- Reseñas: 4.9 en Google.

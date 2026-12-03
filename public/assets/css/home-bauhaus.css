@@ -33,8 +33,13 @@ body.home-bauhaus .container{max-width:1280px;margin:0 auto;padding:0 16px}
 /* ---------- Cabecera (nav) ---------- */
 body.home-bauhaus .site-header{background:var(--bh-marfil);border-bottom:4px solid var(--bh-chocolate);position:sticky;top:0;z-index:100}
 body.home-bauhaus .bar .brand img{height:44px;width:auto}
-body.home-bauhaus .nav-desktop a{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem}
+body.home-bauhaus .nav-desktop a{font-weight:700;text-transform:uppercase;letter-spacing:.05em;font-size:.875rem;white-space:nowrap}
 body.home-bauhaus .nav-desktop a:hover{color:var(--bh-rojo)}
+/* Menú de escritorio: sin saltos de línea; en pantallas medianas se achica para que entren todos los ítems */
+@media (min-width:768px) and (max-width:1359px){
+  body.home-bauhaus .nav-desktop{gap:0}
+  body.home-bauhaus .nav-desktop>li>a{padding:10px 8px;letter-spacing:.04em;font-size:.8rem}
+}
 body.home-bauhaus .infobar{background:var(--bh-chocolate);color:var(--bh-marfil)}
 body.home-bauhaus .infobar a,
 body.home-bauhaus .infobar .shortcuts a{color:var(--bh-marfil)}
@@ -1909,6 +1914,8 @@ body.home-bauhaus .plan .plan-tag{font-size:.78rem}
   body.home-bauhaus .bh-track .blog-card{flex-basis:86%}
   /* Correo largo de la tarjeta de contacto: que entre sin partirse */
   body.home-bauhaus .features .bh-price-body.bh-mail{font-size:clamp(.95rem,4.5vw,1.5rem);overflow-wrap:normal}
+/* Mail de contacto en una sola línea: se achica la letra para que entre en la tarjeta */
+body.home-bauhaus .features .bh-price-body.bh-mail{white-space:nowrap;font-size:clamp(.72rem,3.2vw,1.25rem)}
 }
 
 /* ---------- Imágenes: la caja se ajusta a la foto (sin huecos); etiquetas centradas en secciones con mapa ---------- */
@@ -2145,7 +2152,7 @@ body.home-bauhaus .bh-track .blog-card img{max-width:100%;height:auto}
 
 /* Buscador: el botón ocupa exactamente la altura del campo (todos los tamaños) */
 body.home-bauhaus .infobar .bh-search form .bh-search-btn{top:0!important;bottom:0!important;height:auto!important;min-height:0!important;margin:0!important;width:48px!important;min-width:0!important;box-sizing:border-box}
-
+
 
 /* Móvil: tarjetas de guías parejas: etiqueta en una línea, título en máximo dos líneas, misma altura */
 @media (max-width:767px){
@@ -2353,3 +2360,32 @@ body.home-bauhaus .bh-title .t-short{display:none}
   body.home-bauhaus .bh-title .t-long{display:none}
   body.home-bauhaus .bh-title .t-short{display:inline}
 }
+/* Tarjetas de guías: foto centrada que llena la caja (sin bandas vacías arriba ni abajo) */
+body.home-bauhaus .blog-card .blog-image,body.blog-page .blog-card .blog-image{height:auto;aspect-ratio:4/3;background:var(--bh-arena);overflow:hidden}
+body.home-bauhaus .blog-card .blog-image img,body.blog-page .blog-card .blog-image img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center center;display:block}
+
+/* Alternancia de fondos en la home tras quitar la comparativa */
+body.home-bauhaus #taller.benefits{background:var(--bh-arena)}
+body.home-bauhaus #mariana.bh-mariana{background:var(--bh-marfil)}
+body.home-bauhaus #planes.pricing{background:#FFF7E8}
+body.home-bauhaus #blog.blog{background:#DCCDB4}
+body.home-bauhaus #opiniones.reviews-sec{background:#FFF7E8}
+body.home-bauhaus #faq.faq-sec{background:#DCCDB4}
+/* FAQ: al pasar el mouse sobre una pregunta cerrada, todo el bloque queda en azafran */
+body.home-bauhaus #faq details:not([open]):hover,body.home-bauhaus #faq details:not([open]):hover>summary{background:var(--bh-azafran)}
+
+/* Términos y condiciones: texto legal alineado a la izquierda, sin sangría, con viñetas */
+body.legal-page .bh-text-block{text-align:left;max-width:860px}
+body.legal-page .bh-text-block p{text-align:left;text-indent:0}
+body.legal-page .bh-text-block ul{margin:0 0 16px;padding-left:22px;list-style:disc}
+body.legal-page .bh-text-block li{margin:6px 0;line-height:1.6}
+
+/* Banner de cookies: compacto, encima de la barra inferior (bh-sticky 56px + bh-ticker 50px) */
+.ck-banner{position:fixed;left:0;right:0;bottom:106px;z-index:1000;background:var(--bh-chocolate);color:#FFF7E8;border-top:3px solid var(--bh-azafran)}
+.ck-in{max-width:1100px;margin:0 auto;padding:8px 12px;display:flex;gap:12px;align-items:center;justify-content:space-between}
+.ck-txt{margin:0;font-size:.78rem;line-height:1.35;color:#FFF7E8;min-width:0}
+.ck-txt a{color:var(--bh-azafran);text-decoration:underline}
+.ck-btns{display:flex;gap:8px;flex:0 0 auto}
+.ck-btns button{font:inherit;font-weight:700;text-transform:uppercase;font-size:.72rem;padding:7px 12px;border:2px solid #FFF7E8;cursor:pointer;background:transparent;color:#FFF7E8;white-space:nowrap}
+.ck-btns .ck-yes{background:var(--bh-azafran);color:var(--bh-chocolate);border-color:var(--bh-azafran)}
+@media (max-width:600px){.ck-in{flex-direction:column;align-items:stretch;gap:6px}.ck-btns{width:100%}.ck-btns button{flex:1}}
