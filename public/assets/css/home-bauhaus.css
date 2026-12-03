@@ -2145,7 +2145,7 @@ body.home-bauhaus .bh-track .blog-card img{max-width:100%;height:auto}
 
 /* Buscador: el botón ocupa exactamente la altura del campo (todos los tamaños) */
 body.home-bauhaus .infobar .bh-search form .bh-search-btn{top:0!important;bottom:0!important;height:auto!important;min-height:0!important;margin:0!important;width:48px!important;min-width:0!important;box-sizing:border-box}
-
+
 
 /* Móvil: tarjetas de guías parejas: etiqueta en una línea, título en máximo dos líneas, misma altura */
 @media (max-width:767px){
@@ -2353,16 +2353,3 @@ body.home-bauhaus .bh-title .t-short{display:none}
   body.home-bauhaus .bh-title .t-long{display:none}
   body.home-bauhaus .bh-title .t-short{display:inline}
 }
-/* Tarjetas de guías: foto centrada que llena la caja (sin bandas vacías arriba ni abajo) */
-body.home-bauhaus .blog-card .blog-image,body.blog-page .blog-card .blog-image{height:auto;aspect-ratio:4/3;background:var(--bh-arena);overflow:hidden}
-body.home-bauhaus .blog-card .blog-image img,body.blog-page .blog-card .blog-image img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;object-position:center center;display:block}
-
-/* Alternancia de fondos en la home tras quitar la comparativa */
-body.home-bauhaus #taller.benefits{background:var(--bh-arena)}
-body.home-bauhaus #mariana.bh-mariana{background:var(--bh-marfil)}
-body.home-bauhaus #planes.pricing{background:#FFF7E8}
-body.home-bauhaus #blog.blog{background:#DCCDB4}
-body.home-bauhaus #opiniones.reviews-sec{background:#FFF7E8}
-body.home-bauhaus #faq.faq-sec{background:#DCCDB4}
-/* FAQ: al pasar el mouse sobre una pregunta cerrada, todo el bloque queda en azafran */
-body.home-bauhaus #faq details:not([open]):hover,body.home-bauhaus #faq details:not([open]):hover>summary{background:var(--bh-azafran)}
