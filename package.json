@@ -7,7 +7,7 @@
                 },
     "scripts":  {
                     "dev":  "astro dev",
-                    "build":  "astro build \u0026\u0026 node scripts/minify-public.mjs && node scripts/inline-css.mjs && node scripts/build-markdown.mjs",
+                    "build":  "astro build \u0026\u0026 node scripts/minify-public.mjs && node scripts/inline-css.mjs && node scripts/build-markdown.mjs && node scripts/agent-meta.mjs && node scripts/build-search.mjs",
                     "preview":  "astro preview",
                     "astro":  "astro"
                 },

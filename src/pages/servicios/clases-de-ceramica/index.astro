@@ -35,7 +35,7 @@ import WaFab from '../../../components/WaFab.astro';
 <link rel="stylesheet" href="/assets/css/site.css?v=1">
 <link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/fonts.css?v=1">
-<link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=377">
+<link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=378">
 <link rel="dns-prefetch" href="https://reputationhub.site">
 <link rel="dns-prefetch" href="https://www.googletagmanager.com">
 
@@ -125,9 +125,9 @@ import WaFab from '../../../components/WaFab.astro';
     <p class="msg" id="infomsg"><a href="/servicios/clases-de-ceramica/clase-de-prueba/">Clase de prueba: modelado $28.000 o alfarería $40.000</a></p>
     <div class="search bh-search" id="search" role="search">
     <div class="wrap">
-      <form id="search-form" novalidate>
+      <form id="search-form" novalidate toolname="buscar_en_el_sitio" tooldescription="Busca en las páginas públicas de Artesana del Barro: clases, precios, horarios, clase de prueba, horneado y blog. Devuelve las páginas más relevantes.">
         <label class="sr" for="search-q">Buscar en el sitio</label>
-        <input id="search-q" type="search" placeholder="Buscá precios, horarios, alfarería, regalo…" autocomplete="off" enterkeyhint="search">
+        <input id="search-q" type="search" toolparamtitle="q" toolparamdescription="Palabras clave o pregunta sobre el taller" placeholder="Buscá precios, horarios, alfarería, regalo…" autocomplete="off" enterkeyhint="search">
         <button class="bh-search-btn" type="submit" aria-label="Buscar"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></button></form>
       <p class="sr" id="search-status" aria-live="polite"></p>
       <ul class="results" id="search-results"></ul>
@@ -350,7 +350,7 @@ import WaFab from '../../../components/WaFab.astro';
 
 <WaFab />
 
-<script src="/assets/js/site.js?v=27" defer></script>
+<script src="/assets/js/site.js?v=29" defer></script>
 <a class="bh-sticky" href="/servicios/planes-y-horarios/">Ver horarios disponibles</a>
 <script>(function(){var b=document.querySelector('.bh-sticky'),t=document.querySelector('.bh-ticker');if(!b||!t)return;function u(){b.classList.toggle('is-on',t.getBoundingClientRect().bottom<0);}window.addEventListener('scroll',u,{passive:true});u();})();</script>
 <script src="/assets/js/guias.js?v=4" defer></script>
