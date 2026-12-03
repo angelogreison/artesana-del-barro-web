@@ -2145,7 +2145,7 @@ body.home-bauhaus .bh-track .blog-card img{max-width:100%;height:auto}
 
 /* Buscador: el botón ocupa exactamente la altura del campo (todos los tamaños) */
 body.home-bauhaus .infobar .bh-search form .bh-search-btn{top:0!important;bottom:0!important;height:auto!important;min-height:0!important;margin:0!important;width:48px!important;min-width:0!important;box-sizing:border-box}
-
+
 
 /* Móvil: tarjetas de guías parejas: etiqueta en una línea, título en máximo dos líneas, misma altura */
 @media (max-width:767px){
