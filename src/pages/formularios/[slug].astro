@@ -1,0 +1,101 @@
+---
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import WaFab from '../../components/WaFab.astro';
+
+export function getStaticPaths() {
+  const forms = {
+  'arrepentimiento-y-baja': {
+    title: 'Botón de arrepentimiento y de baja',
+    description: 'Usá este formulario para revocar tu compra dentro de los 10 días corridos desde que contrataste, o para dar de baja tu plan.',
+    src: 'https://docs.google.com/forms/d/e/1FAIpQLSfwcPjso6r0vCYK-Eug0G4tahZJSoIgbyOZxYMb0b3NSxlqqw/viewform?embedded=true',
+    height: 2656,
+  },
+  'inscripcion-y-lista-de-espera': {
+    title: 'Inscripción y lista de espera',
+    description: 'Completá este formulario para inscribirte en el taller o anotarte en la lista de espera de una clase.',
+    src: 'https://docs.google.com/forms/d/e/1FAIpQLSc_2N-3LJi2xo3if-7LSAW6xaHB7lzH3qI6YMIpVi8gb1RDbw/viewform?embedded=true',
+    height: 5236,
+  },
+  'verano': {
+    title: 'Plan Verano',
+    description: 'Completá este formulario para anotarte al Plan Verano.',
+    src: 'https://docs.google.com/forms/d/e/1FAIpQLSe9So4TAtNsvmHtvhAYEKA2gLYouSNOLtN6oRWsqSwfiI5MaA/viewform?embedded=true',
+    height: 3431,
+  },
+  'sugerencias': {
+    title: 'Experiencia, opiniones y sugerencias',
+    description: 'Contanos cómo fue tu experiencia en el taller y qué podemos mejorar.',
+    src: 'https://docs.google.com/forms/d/e/1FAIpQLSfwg6RNaF6Sc4h5E8JfYOKWeASWNhwGrXFbyFv0aXYLXcnz1w/viewform?embedded=true',
+    height: 2851,
+  },
+  };
+  return Object.keys(forms).map((slug) => ({ params: { slug }, props: { slug, f: forms[slug] } }));
+}
+
+const { slug, f } = Astro.props;
+const pageUrl = `https://artesanadelbarro.com.ar/formularios/${slug}/`;
+---
+<!DOCTYPE html>
+<html lang="es">
+<head><link rel="preconnect" href="https://www.googletagmanager.com"><link rel="preconnect" href="https://connect.facebook.net"><link rel="preconnect" href="https://www.google.com">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<meta name="supported-color-schemes" content="light">
+<meta name="theme-color" content="#FFF7E8">
+<meta name="robots" content="noindex, nofollow">
+<title>{f.title} · Artesana del Barro</title>
+<meta name="description" content={f.description}>
+<link rel="canonical" href={pageUrl}>
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Artesana del Barro">
+<meta property="og:title" content={`${f.title} · Artesana del Barro`}>
+<meta property="og:description" content={f.description}>
+<meta property="og:url" content={pageUrl}>
+<meta property="og:locale" content="es_AR">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="preload" href="/assets/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/fonts.css?v=1">
+<link rel="stylesheet" href="/assets/css/home-bauhaus.css?v=377">
+<link rel="dns-prefetch" href="https://docs.google.com">
+
+</head>
+<body class="home-bauhaus interior legal-page sin-sticky">
+<!-- Google Tag Manager (noscript) --><noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KHZP79KC" title="Google Tag Manager" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><!-- End Google Tag Manager (noscript) -->
+<noscript><img height="1" width="1" alt="" style="display:none" src="https://www.facebook.com/tr?id=1002053692646882&ev=PageView&noscript=1"></noscript>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<Header />
+
+<main id="contenido" tabindex="-1">
+<section class="hero hero-solo" aria-labelledby="h1">
+  <div class="hero-left">
+    <div class="hero-media"><img src="/assets/blog-opiniones-del-taller--hero.webp" alt="Grupo de personas trabajando en una mesa larga de madera, con estantes y bolsas de material al fondo" width="1450" height="688" decoding="async"></div>
+    <div class="hero-copy">
+      <nav class="crumbs" aria-label="Migas"><ol><li><a href="/">Inicio</a></li><li>{f.title}</li></ol></nav>
+      <p class="hero-label">Formulario</p>
+      <h1 id="h1">{f.title}</h1>
+      <p class="hero-subtext">{f.description}</p>
+    </div>
+  </div>
+</section>
+<section class="bh-bg-1" aria-labelledby="t-form"><div class="bh-text-block">
+  <h2 id="t-form" class="sr">Formulario</h2>
+  <iframe src={f.src} width="640" height={f.height} frameborder="0" marginheight="0" marginwidth="0" title={f.title} style="display:block;width:100%;max-width:640px;margin:0 auto;border:0">Cargando…</iframe>
+</div></section>
+<section class="cta" aria-labelledby="t-fin"><div class="cta-content"><h2 id="t-fin">¿Tenés dudas?</h2><p>Escribinos por WhatsApp y te respondemos lo antes posible.</p><div class="cta-buttons"><a class="btn btn-primary" href="https://wa.me/5491156206435?text=%C2%A1Hola%20Mariana!%20Tengo%20una%20consulta." target="_blank" rel="noopener noreferrer">Escribir por WhatsApp</a></div></div></section>
+</main>
+<Footer />
+
+<WaFab />
+
+<script src="/assets/js/site.js?v=27" defer></script>
+
+</body>
+</html>
