@@ -462,7 +462,7 @@
         contacto: {
           nombre: 'Artesana del Barro',
           titular: 'Mariana Virginia Parra Corrales',
-          direccion: 'Otamendi 79, Caballito (límite con Almagro), Ciudad Autónoma de Buenos Aires',
+          direccion: 'Otamendi 79, Caballito, límite con Almagro, C1405BQA Cdad. Autónoma de Buenos Aires, Argentina',
           whatsapp: '+54 9 11 5620-6435',
           email: 'artesanadelbarro@gmail.com',
           horarios: 'Lunes a viernes de 9:00 a 20:30; sábados hasta las 17:00; domingos cerrado'
